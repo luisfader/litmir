@@ -196,3 +196,7 @@ body { overscroll-behavior: none; }
 }
 .btn.soplo[hidden] { display: none; }
 @keyframes soplo { 50% { box-shadow: 0 0 0 8px rgba(77,212,255,.25); transform: scale(1.04); } }
+
+/* Dentro de una novela (?embed=1) */
+.embed .game-bar a, .embed #lang { display: none; }
+.embed .game-bar h1 { visibility: hidden; }

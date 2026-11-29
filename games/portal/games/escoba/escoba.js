@@ -44,8 +44,18 @@
     if ([15, 21, 30].includes(p.target)) S.target = p.target;
   } catch (e) {}
 
+  // ?diff=easy|normal|hard fija la dificultad (rival elegido desde una novela)
+  let lockDiff = false;
+  try {
+    const q = new URLSearchParams(location.search).get("diff");
+    if (["easy", "normal", "hard"].includes(q)) { S.diff = q; lockDiff = true; }
+  } catch (e) {}
+
   function savePrefs() {
-    try { localStorage.setItem(PREFS, JSON.stringify({ diff: S.diff, target: S.target })); } catch (e) {}
+    try {
+      const old = JSON.parse(localStorage.getItem(PREFS) || "{}");
+      localStorage.setItem(PREFS, JSON.stringify({ diff: lockDiff ? old.diff : S.diff, target: S.target }));
+    } catch (e) {}
   }
 
   /* ───────────── Reglas ───────────── */
@@ -571,9 +581,9 @@
       h = `<div class="fan">${fan}</div>
         <h2>${t("title")}</h2>
         <p class="sub">${t("startSub")}</p>
-        <div class="opt"><span>${t("difficulty")}</span><div class="chips">
+        ${lockDiff ? "" : `<div class="opt"><span>${t("difficulty")}</span><div class="chips">
           ${["easy", "normal", "hard"].map((d) => chip(t(d), "diff", d, S.diff === d)).join("")}
-        </div></div>
+        </div></div>`}
         <div class="opt"><span>${t("target")}</span><div class="chips">
           ${[15, 21, 30].map((n) => chip(`${n} ${t("points")}`, "target", n, S.target === n)).join("")}
         </div></div>
@@ -593,7 +603,7 @@
       if (over) {
         const youWon = S.score.p > S.score.c;
         title = t(youWon ? "youWinMatch" : "cpuWinsMatch");
-        icon = `<div class="winner">${youWon ? "🏆" : "🤖"}</div>`;
+        icon = `<div class="winner">${youWon ? "🏆" : t("cpuIcon")}</div>`;
       }
       h = `${icon}<h2>${title}</h2>
         <table class="score-table">

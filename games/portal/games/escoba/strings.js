@@ -1,6 +1,7 @@
 I18N.add({
   /* ───────────────────────── ESPAÑOL ───────────────────────── */
   es: {
+    cpuIcon: "🤖",
     pageTitle: "Escoba de 15 · LitFader",
     title: "Escoba de 15",
     you: "Tú", cpu: "Computadora",

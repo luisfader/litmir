@@ -59,6 +59,14 @@
   <script src="../../js/i18n.js"></script>
   <script src="strings.js"></script>
   <script src="cards.js"></script>
+  <script>
+    /* ?embed=1 — dentro de una novela (sin «volver» ni idioma); ?skin=<novela> — baraja y rival de esa novela */
+    (function () {
+      var q = new URLSearchParams(location.search), s = q.get("skin");
+      if (q.get("embed") === "1") document.documentElement.classList.add("embed");
+      if (s && /^[a-z0-9-]+$/.test(s)) document.write('<script src="../../../../novels/' + s + '/escoba-skin.js"><\/script>');
+    })();
+  </script>
   <script src="escoba.js"></script>
 </body>
 </html>
