@@ -30,6 +30,8 @@ Sección propia (`#/rasskazy`, «Рассказы» en ruso), en el menú latera
 4. Opcional: una portada (`"cover": "novels/<nombre-corto>/cover.jpg"`). Sin portada, el sitio genera una.
 5. Clasificación por edad: `"rating": "12+"` o `"16+"`, o `"adult": true` para 18+ (muestra un aviso antes de entrar). Toda novela debe tener una de las dos.
 
+**Ícono de ilustraciones (🖼):** en el índice de capítulos, los capítulos que tienen al menos una imagen llevan 🖼. Sale de `"img": true` en cada capítulo de `novels/catalog.json`, que se pone solo con `python3 tools/ilustraciones.py`. Correrlo cada vez que se agregan o quitan ilustraciones.
+
 Formato del texto: párrafos separados por una línea en blanco, `*cursiva*`, `**negrita**`, `***` para un cambio de escena. Para poner una música dentro de un capítulo: `!audio[Texto que va debajo](novels/<novela>/music/archivo.mp3)` en un párrafo propio; muestra un reproductor y, al darle play, pausa la banda sonora.
 
 Servicios de Meta (prohibida en Rusia): no nombrarlos en las novelas; usar los nombres inventados. Alfabeto latino: Guatsap (WhatsApp), Instadram (Instagram), Feisbut (Facebook). Cirílico: Гуатсап, Инстадрам, Фейсбут.

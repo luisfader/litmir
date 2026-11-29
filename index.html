@@ -451,6 +451,7 @@ article.chapter h3{font-family:var(--sans);font-size:.72em;letter-spacing:.12em;
 .lock{font-size:.8em;opacity:.7}
 .toc li.extra a{font-style:italic;color:var(--muted)}
 .toc .note-mus{color:var(--accent);font-size:.9em;margin-left:4px;cursor:help}
+.toc .note-img{font-size:.85em;margin-left:4px;cursor:help;opacity:.85}
 .langs{flex-wrap:wrap;justify-content:flex-end}
 
 /* ───────── Lesson / final test ───────── */
@@ -2100,6 +2101,8 @@ function coverHTML(n){
     <span class="ca">${esc(author(n))}</span><span class="ct">${esc(n.title)}</span><span class="ca">${esc(n.year||"")}</span>${badge}</div>`;
 }
 const chapterTitle = (n, c, i) => c.title || (UI[n.lang].chapter + " " + i);
+// Tooltip of the 🖼 icon in the chapter index (chapters with "img": true in catalog.json, set by tools/ilustraciones.py)
+const ILLUS_T = {es:"Capítulo ilustrado", ru:"Глава с иллюстрациями", it:"Capitolo illustrato", en:"Illustrated chapter", fr:"Chapitre illustré", tr:"Resimli bölüm", pt:"Capítulo ilustrado", cs:"Ilustrovaná kapitola", sr:"Илустровано поглавље", eo:"Ilustrita ĉapitro", isv:"Ilustrovana glava", de:"Illustriertes Kapitel", pl:"Rozdział z ilustracjami", bg:"Илюстрована глава"};
 // Numbered chapters only count entries without a label (prefaces/appendices have one)
 function chapterNo(n, i){ let k = 0; for (let j = 0; j < i; j++) if (!n.chapters[j].label) k++; return k; }
 // URL segment for chapter at position i: story chapters use the number shown to readers ("Глава 25" → /25), extras use /extra-N.
@@ -2838,7 +2841,7 @@ function novelPage(n){
         <button type="button" class="btn ghost" id="share-toggle" aria-expanded="false" aria-controls="share-box">⤴ ${esc(sht(0, n.lang))}</button></div>
       ${shareBoxHTML(n)}
       ${n.gamebook ? "" : `<div class="toc" data-auth-dep><h2>${esc(t("contents"))}</h2><ol>
-        ${chs.map((c,i) => `<li class="${done.includes(i+1)?"done":""} ${c.label?"extra":""}"><a href="${chapterHref(n, i+1)}"><span class="n">${c.type === "quiz" ? "★" : c.label ? "·" : chapterNo(n, i+1)}</span><span>${esc(chapterTitle(n, c, chapterNo(n, i+1)))}${(()=>{const songs=(n.soundtrack||[]).filter(tk=>(tk.chapters||[]).includes(c.file)).map(tk=>tk.title);return songs.length?` <span class="note-mus" title="${esc(songs.join(" · "))}" aria-label="${esc(songs.join(", "))}">♪</span>`:"";})()}${(!signedIn() && chapterLocked(n, i+1)) || (pwLocked(n, i+1) && !pwOpen(n)) ? ' <span class="lock" aria-hidden="true">🔒</span>' : ""}</span></a></li>`).join("")}
+        ${chs.map((c,i) => `<li class="${done.includes(i+1)?"done":""} ${c.label?"extra":""}"><a href="${chapterHref(n, i+1)}"><span class="n">${c.type === "quiz" ? "★" : c.label ? "·" : chapterNo(n, i+1)}</span><span>${esc(chapterTitle(n, c, chapterNo(n, i+1)))}${(()=>{const songs=(n.soundtrack||[]).filter(tk=>(tk.chapters||[]).includes(c.file)).map(tk=>tk.title);return songs.length?` <span class="note-mus" title="${esc(songs.join(" · "))}" aria-label="${esc(songs.join(", "))}">♪</span>`:"";})()}${c.img ? ` <span class="note-img" title="${esc(ILLUS_T[n.lang] || ILLUS_T.en)}" aria-label="${esc(ILLUS_T[n.lang] || ILLUS_T.en)}">🖼</span>` : ""}${(!signedIn() && chapterLocked(n, i+1)) || (pwLocked(n, i+1) && !pwOpen(n)) ? ' <span class="lock" aria-hidden="true">🔒</span>' : ""}</span></a></li>`).join("")}
       </ol></div>`}
       ${sagaHTML(n)}
     </div>
