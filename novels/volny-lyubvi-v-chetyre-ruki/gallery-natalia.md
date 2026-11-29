@@ -1,0 +1,11 @@
+::: gallery
+![Прямой взгляд](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/01.jpg)
+![У бархатного занавеса](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/02.jpg)
+![Профиль в золотом свете](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/03.jpg)
+![У рояля](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/04.jpg)
+![У окна над Мадридом](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/05.jpg)
+![На лестнице театра](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/06.jpg)
+![Смех в гримёрке](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/07.jpg)
+![В круге света](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/08.jpg)
+![Отблески на перламутре](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/09.jpg)
+![Перед выходом на сцену](novels/volny-lyubvi-v-chetyre-ruki/gallery-natalia/10.jpg)
