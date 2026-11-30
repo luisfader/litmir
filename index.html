@@ -4000,12 +4000,16 @@ function bjReplay(box, R, X, D, n){
     const src = V && X.opened(V.at) ? X.dir + V.img : X.img(c);
     return `<img class="bj-m ${cls}" src="${esc(src)}" alt="${esc(X.name(c))}" title="${esc(X.name(c))} · ${c.r.escoba}">`; };
   const draw = () => {
-    const done = R.steps.slice(0, k), played = done.map(s => s.play), taken = done.flatMap(s => s.take);
-    const st = R.steps[k], table = R.table.filter(id => !taken.includes(id)), hand = R.hand.filter(id => !played.includes(id));
+    /* шаг: {play?, take:[], by?: "rival", t}; без take карта ложится на стол, без play — остатки со стола забирает Луис */
+    const st = R.steps[k]; let table = [...R.table], hand = [...R.hand], taken = [];
+    R.steps.slice(0, k).forEach(s => { const tk = s.take || [];
+      if (s.play && !s.by) hand = hand.filter(id => id !== s.play);
+      if (tk.length) { table = table.filter(id => !tk.includes(id)); if (!s.by) taken.push(...(s.play ? [s.play] : []), ...tk); }
+      else if (s.play) table.push(s.play); });
     const text = k === 0 ? R.start : R.steps[k - 1].t;
-    box.innerHTML = `<div class="bj-zone"><small>${esc(R.tableLabel)}</small><div class="bj-tbl">${table.map(id => mini(id, st && st.take.includes(id) ? "hl" : "")).join("") || "<em>—</em>"}</div></div>
-      <div class="bj-zone"><small>${esc(R.handLabel)}</small><div class="bj-tbl">${hand.map(id => mini(id, st && st.play === id ? "hl" : "")).join("") || "<em>—</em>"}</div></div>
-      ${taken.length ? `<div class="bj-zone"><small>${esc(R.takenLabel)}</small><div class="bj-tbl sm">${[...played, ...taken].map(id => mini(id)).join("")}</div></div>` : ""}
+    box.innerHTML = `<div class="bj-zone"><small>${esc(R.tableLabel)}</small><div class="bj-tbl">${table.map(id => mini(id, st && (st.take || []).includes(id) ? "hl" : "")).join("") || "<em>—</em>"}</div></div>
+      <div class="bj-zone"><small>${esc(R.handLabel)}</small><div class="bj-tbl">${hand.map(id => mini(id, st && !st.by && st.play === id ? "hl" : "")).join("") || "<em>—</em>"}</div></div>
+      ${taken.length ? `<div class="bj-zone"><small>${esc(R.takenLabel)}</small><div class="bj-tbl sm">${taken.map(id => mini(id)).join("")}</div></div>` : ""}
       <p class="bj-rt">${wgInline(text)}</p>${k === R.steps.length ? `<p class="bj-fin">${wgInline(R.final)}</p>` : ""}
       <button type="button" class="bj-go">${esc(k < R.steps.length ? R.next : R.again)}</button>`;
     box.querySelector(".bj-go").onclick = () => { k = k < R.steps.length ? k + 1 : 0; draw(); };
