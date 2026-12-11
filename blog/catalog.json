@@ -5,7 +5,8 @@
       "lang": "es",
       "title": "Hoy es el Día Mundial del Tango: Carlos Gardel, el zorzal que le cantó al mundo",
       "date": "2026-12-11",
-      "excerpt": "Cada 11 de diciembre se celebra el Día Internacional del Tango, en honor a Carlos Gardel (1890) y Julio De Caro (1899). Un repaso por la vida del Morocho del Abasto: del Abasto a Hollywood, del tango instrumental al tango canción y al final en Medellín."
+      "excerpt": "Cada 11 de diciembre se celebra el Día Internacional del Tango, en honor a Carlos Gardel (1890) y Julio De Caro (1899). Un repaso por la vida del Morocho del Abasto: del Abasto a Hollywood, del tango instrumental al tango canción y al final en Medellín.",
+      "image": "blog/img/dia-mundial-del-tango-carlos-gardel.svg"
     },
     {"slug": "klyuchevye-momenty-predchuvstvie-2", "lang": "ru", "title": "Десять ключевых моментов «Предчувствия 2» — без спойлеров финала", "date": "2026-11-08", "excerpt": "Чайка там, где нет моря, предложение на площади, ночные переговоры под белым флагом и скрипка, заставившая всех забыть о войне. Десять сцен, ради которых стоит прочитать роман, — без спойлеров финала.", "image": "novels/predchuvstvie-2/cover-v2.jpg"},
     {"slug": "entrevista-novelas-de-mendoza", "lang": "es", "title": "«Las acequias son las venas de la ciudad»: Luis Fader habla de sus novelas de Mendoza", "date": "2026-11-02", "excerpt": "Reinas extranjeras, un zorro que quizá sea Roca, un padre presidente y las ganas de volver: ocho preguntas sobre la Mendoza de sus novelas.", "image": "novels/el-misterio-de-los-fader/cover.jpg"},
@@ -13,7 +14,7 @@
     {"slug": "intervista-romanzi-di-mendoza", "lang": "it", "title": "«Le acequie sono le vene della città»: Roberto Fader racconta i suoi romanzi su Mendoza", "date": "2026-11-02", "excerpt": "Regine straniere, una volpe che forse è Roca, un padre presidente e la voglia di tornare: otto domande sulla Mendoza dei suoi romanzi.", "image": "novels/ladro-di-cuori-3/cover.jpg"},
     {"slug": "interview-novels-of-mendoza", "lang": "en", "title": "\"The acequias are the city's veins\": Robert Fader on his Mendoza novels", "date": "2026-11-02", "excerpt": "Foreign queens, a fox who may be Roca, a father turned president and the wish to return: eight questions about the Mendoza of his novels.", "image": "novels/el-misterio-de-los-fader/cover.jpg"},
     {"slug": "rozhovor-romany-o-mendoze", "lang": "cs", "title": "„Acequie jsou žíly města“: Robert Fader o svých románech z Mendozy", "date": "2026-11-02", "excerpt": "Královny z ciziny, liška, která je možná Roca, otec prezidentem a touha vrátit se: osm otázek o Mendoze v jeho románech.", "image": "novels/kralovna-vinobrani/cover.jpg"},
-    {"slug": "intervju-romani-o-mendozi", "lang": "sr", "title": "„Асекије су вене града“: Роберт Фадер о својим романима о Мендози", "date": "2026-11-02", "excerpt": "Краљице странкиње, лисац који је можда Рока, отац председник и жеља за повратком: осам питања о Мендози из његових романа.", "image": "novels/divlji-chas-malbec/cover.jpg"},
+    {"slug": "intervju-romani-o-mendozi", "lang": "sr", "title": "„Асекије су вене града“: Роберт Фадер о својим романима о Мендози", "date": "2026-11-02", "excerpt": "Краљице странкиње, лисац који је можда Рока, отац председник жеља повратка: осам питања о Мендоси у његовим романима.", "image": "novels/divlji-chas-malbec/cover.jpg"},
     {
       "slug": "intervista-natalia-stregoneria-veneziana",
       "lang": "it",
@@ -71,7 +72,7 @@
       "lang": "it",
       "title": "Scrivere per dire al mondo che esisto: cinque domande a Roberto Fader",
       "date": "2026-10-21",
-      "excerpt": "Cinque risposte sulla vocazione di scrivere, l'ispirazione inattesa, l'ottimismo e il sogno di vedere i propri libri in libreria."
+      "excerpt": "Cinque risposte sulla vocazione di scrivere, la spontanea ispirazione, l'ottimismo e il sogno di vedere i suoi libri in libreria."
     },
     {
       "slug": "cinco-preguntas-al-escritor-2026",
@@ -99,21 +100,21 @@
       "lang": "cs",
       "title": "Píšu, abych světu řekl, že existuji: pět otázek pro Roberta Fadera",
       "date": "2026-10-21",
-      "excerpt": "Pět odpovědí o potřebě psát, nečekané inspiraci, optimismu a snu vidět své knihy v knihkupectví."
+      "excerpt": "Pet odgovorov o potrebě pisanja, inspiraciji, optimizmu i snu o knigah v knigarni."
     },
     {
       "slug": "cinco-preguntas-al-escritor-2026",
       "lang": "sr",
       "title": "Пишем да кажем свету да постојим: пет питања за Роберта Фадера",
       "date": "2026-10-21",
-      "excerpt": "Пет одговора о потреби за писањем, спонтаној инспирацији, оптимизму и сну о књигама у књижари."
+      "excerpt": "Пет одговора о потреби писања, спонтаној инспирацији, оптимизму и сну о књигама у књижари."
     },
     {
       "slug": "cinco-preguntas-al-escritor-2026",
       "lang": "tr",
       "title": "Dünyaya var olduğumu söylemek için yazıyorum: Robert Fader'e beş soru",
       "date": "2026-10-21",
-      "excerpt": "Yazma ihtiyacı, beklenmedik ilham, umut ve kitaplarını kitabevinde görme hayali üzerine beş yanıt."
+      "excerpt": "Yazma ihtiyacı, beklenmedik ilham, umut ve kitaplarını kitapçıda görme hayali üzerine beş yanıt."
     },
     {
       "slug": "cinco-preguntas-al-escritor-2026",
@@ -134,7 +135,7 @@
       "lang": "isv",
       "title": "Pisati, da by skazati světu, že ja jesm: pet pytanj Robertu Faderu",
       "date": "2026-10-21",
-      "excerpt": "Pet odgovorov o potrebě pisanja, inspiraciji, optimizmu i snu o knigah v knigarni."
+      "excerpt": "Pet odgovorov o potrebě pisanja, inspiraciji, optimizmu i snu o knigarni."
     },
     {
       "slug": "cinco-preguntas-al-escritor-2026",
