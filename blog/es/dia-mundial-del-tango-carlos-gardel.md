@@ -6,7 +6,7 @@
 
 ## Por qué se celebra el 11 de diciembre
 
-El Día Nacional del Tango se instituyó en Buenos Aires en 1977, mediante una ordenanza municipal que eligió esta fecha precisamente porque coincide con los aniversarios de Gardel y de De Caro, el violinista y compositor que dio al tango instrumentalesu elegancia y su profundidad. Con los años, la fecha cruzó fronteras y se convirtió en el **Día Internacional del Tango**, celebrado hoy con milongas, conciertos y homenajes en ciudades tan lejanas como Tokio, Helsinki, Estambul y, por supuesto, Buenos Aires, donde el tango es patio y lengua.
+El Día Nacional del Tango se instituyó en Buenos Aires en 1977, mediante una ordenanza municipal que eligió esta fecha precisamente porque coincide con los aniversarios de Gardel y de De Caro, el violinista y compositor que dio al tango instrumental su elegancia y su profundidad. Con los años, la fecha cruzó fronteras y se convirtió en el **Día Internacional del Tango**, celebrado hoy con milongas, conciertos y homenajes en ciudades tan lejanas como Tokio, Helsinki, Estambul y, por supuesto, Buenos Aires, donde el tango es patio y lengua.
 
 ## El Morocho del Abasto
 
@@ -18,7 +18,7 @@ Ahí, en los últimos años del siglo XIX, el joven Carlitos empezó a cantar. L
 
 En 1917, Gardel grabó *Mi noche triste*, de Samuel Castriota y Pascual Contursi. Fue la primera vez que un tango se cantó con una letra de verdad, con una historia de amor y abandono que la gente podía reconocer como propia: un hombre que vuelve a un cuarto vacío y recuerda a la mujer que se fue. Ese momento marca el nacimiento del **tango canción**, y Gardel fue a la vez su rostro y su voz. Hasta entonces, el tango era sobre todo instrumental; después de Gardel, sería sobre todo canto.
 
-A partir de ahí, la carrera fue meteórica. Cantó en los teatros más importantes de Buenos Aires, hizo giras por España y Francia, filmó películas para la Paramount en Joinville, cerca de París, y más tarde en Hollywood. Su voz —un barítono suave, cálida, con ese fraseo único que parecía abrazar cada sílaba y apurar cada— se convirtió en la voz misma del tango. Donde cantaba Gardel, cantaba el Río de la Plata.
+A partir de ahí, la carrera fue meteórica. Cantó en los teatros más importantes de Buenos Aires, hizo giras por España y Francia, filmó películas para la Paramount en Joinville, cerca de París, y más tarde en Hollywood. Su voz —un barítono suave, cálida, con ese fraseo único que parecía abrazar cada sílaba y apurar cada silencio— se convirtió en la voz misma del tango. Donde cantaba Gardel, cantaba el Río de la Plata.
 
 ## Las canciones que no envejecen
 
