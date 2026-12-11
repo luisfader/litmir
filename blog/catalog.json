@@ -1,5 +1,12 @@
 {
   "posts": [
+    {
+      "slug": "dia-mundial-del-tango-carlos-gardel",
+      "lang": "es",
+      "title": "Hoy es el Día Mundial del Tango: Carlos Gardel, el zorzal que le cantó al mundo",
+      "date": "2026-12-11",
+      "excerpt": "Cada 11 de diciembre se celebra el Día Internacional del Tango, en honor a Carlos Gardel (1890) y Julio De Caro (1899). Un repaso por la vida del Morocho del Abasto: del Abasto a Hollywood, del tango instrumental al tango canción y al final en Medellín."
+    },
     {"slug": "klyuchevye-momenty-predchuvstvie-2", "lang": "ru", "title": "Десять ключевых моментов «Предчувствия 2» — без спойлеров финала", "date": "2026-11-08", "excerpt": "Чайка там, где нет моря, предложение на площади, ночные переговоры под белым флагом и скрипка, заставившая всех забыть о войне. Десять сцен, ради которых стоит прочитать роман, — без спойлеров финала.", "image": "novels/predchuvstvie-2/cover-v2.jpg"},
     {"slug": "entrevista-novelas-de-mendoza", "lang": "es", "title": "«Las acequias son las venas de la ciudad»: Luis Fader habla de sus novelas de Mendoza", "date": "2026-11-02", "excerpt": "Reinas extranjeras, un zorro que quizá sea Roca, un padre presidente y las ganas de volver: ocho preguntas sobre la Mendoza de sus novelas.", "image": "novels/el-misterio-de-los-fader/cover.jpg"},
     {"slug": "intervyu-romany-o-mendose", "lang": "ru", "title": "«Асекии — это вены города»: Роберт Фадер о своих романах про Мендосу", "date": "2026-11-02", "excerpt": "Королевы-иностранки, лис, который, возможно, и есть Рока, отец-президент и желание вернуться: восемь вопросов о Мендосе в его романах.", "image": "novels/tajna-semi-fader/cover.jpg"},
@@ -165,7 +172,7 @@
       "lang": "ia",
       "title": "«Tu me ha attendite»: interview con Natalia, le violoncellista del sonios",
       "date": "2026-10-21",
-      "excerpt": "Illa non ha ancora arrivate a Nostre Utopia. Natalia parla del sonios de Robert, de Katerina e del question: pote on salvar le mundo e le personas que on ama?",
+      "excerpt": "Illa non ha ankoraŭ arrivate al Nia Utopio. Natalia parla del sonios de Robert, de Katerina e del question: pote on salvar le mundo e le personas que on ama?",
       "image": "novels/le-presentimento/cover.jpg"
     },
     {
