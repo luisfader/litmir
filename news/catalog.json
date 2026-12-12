@@ -1130,6 +1130,22 @@
     9,
     10
    ]
+  },
+  {
+   "slug": "orologio-tredici",
+   "lang": "it",
+   "date": "2026-12-13",
+   "order": 66,
+   "section": "Sinea",
+   "title": "L'orologio di Sinea suona tredici volte: la città vince il Gioco del Tempo",
+   "deck": "Dieci giorni di indovinelli, un mercato velocissimo, un parco congelato e una chiave dormita per cento anni sotto il bancone di una gelateria. Il Custode del Tempo era il nipote dell'orologiaio. Ora Sinea avrà la Festa delle Tredici Campanelle.",
+   "novels": [
+    "la-citta-triste-il-gioco-del-tempo"
+   ],
+   "ch": [
+    1,
+    9
+   ]
   }
  ]
 }
