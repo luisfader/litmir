@@ -1,0 +1,207 @@
+{
+  "art": "city",
+  "theme": "sinea",
+  "intro": "Un anno dopo la storia de La città triste, il Grande Orologio di Sinea suona tredici rintocchi e comincia il Gioco del Tempo. Tocca un luogo per scoprire che cosa succede lì. I luoghi si aprono man mano che leggi, capitolo dopo capitolo.",
+  "home": "piazza",
+  "legend": "Tutti i luoghi del Gioco del Tempo",
+  "labels": [
+    {
+      "x": 520,
+      "y": 470,
+      "t": "Centro"
+    },
+    {
+      "x": 760,
+      "y": 690,
+      "t": "Periferia"
+    }
+  ],
+  "places": [
+    {
+      "id": "orologio",
+      "icon": "🕰",
+      "name": "Il Grande Orologio",
+      "x": 600,
+      "y": 300,
+      "at": "01.md",
+      "sub": "La torre di Piazza Grande, il cuore del gioco",
+      "what": "Ha cento anni, due lancette nere e dodici campane. Ma una notte d'inverno suona tredici rintocchi: il Gioco del Tempo è cominciato.",
+      "who": "Il gatto della piazza, due turisti notturni e tutta Sinea che alza gli occhi.",
+      "secrets": [
+        {
+          "at": "06.md",
+          "text": "Il Grande Orologio è un regalo del Maestro Zeno, che lo costruì in dieci anni per ridere, con l'amore, alla città stanca."
+        },
+        {
+          "at": "08.md",
+          "text": "Sopra le campane c'è una stanza segreta con mille orologi da taschino: qui vive Zeno il Giovane, il Custode del Tempo."
+        }
+      ]
+    },
+    {
+      "id": "mercato",
+      "icon": "🛒",
+      "name": "Il mercato dei cento colori",
+      "x": 330,
+      "y": 500,
+      "at": "02.md",
+      "sub": "Il posto più allegro della città, oggi velocissimo",
+      "what": "Il primo scherzo del Gioco: qui il tempo va veloce. Un venditore taglia il prosciutto come un razzo, un cane insegue una bici come un treno e una festa di compleanno finisce prima di cominciare.",
+      "who": "Franco, Chiara, il fruttivendolo veloce e il bambino del compleanno saltato.",
+      "secrets": [
+        {
+          "at": "02.md",
+          "text": "Il primo indovinello («Corro sempre ma non mi stanco...») ha come risposta proprio il Grande Orologio. Risolto, il tempo torna normale."
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "icon": "🏠",
+      "name": "Il palazzo del presidente",
+      "x": 180,
+      "y": 640,
+      "at": "01.md",
+      "sub": "Dove Franco e Chiara sentono la tredicesima campanella",
+      "what": "Franco e Chiara vivono qui, tra riunioni, leggi sulla felicità e sveglie che ormai suonano in modo sospetto.",
+      "who": "Franco, Chiara e i biglietti dorati del Custode.",
+      "secrets": [
+        {
+          "at": "03.md",
+          "text": "Il secondo indovinello arriva qui, dentro il cappotto di Franco senza che nessuno lo metta: «Tutti mi prendono, ma nessuno mi tiene...». La risposta è il tempo."
+        }
+      ]
+    },
+    {
+      "id": "laboratorio",
+      "icon": "🕯",
+      "name": "Il laboratorio di Marco",
+      "x": 860,
+      "y": 300,
+      "at": "03.md",
+      "sub": "Il vecchio seminterrato del Risatomat, con una scala a rotelle",
+      "what": "Bussi tre colpi leggeri, uno forte, due leggeri. Qui Marco ha trovato nella soffitta il libro antico «Le regole del Gioco del Tempo», con la pagina più importante strappata.",
+      "who": "Marco, Franco e Chiara.",
+      "secrets": [
+        {
+          "at": "09.md",
+          "text": "Marco costruisce qui la macchina per lucidare le campane: prima spruzza coriandoli, poi funziona benissimo."
+        }
+      ]
+    },
+    {
+      "id": "parco",
+      "icon": "🌳",
+      "name": "Il Parco degli Istanti",
+      "x": 470,
+      "y": 640,
+      "at": "04.md",
+      "sub": "Il quartiere dove il tempo si congela",
+      "what": "Qui il tempo si ferma del tutto: un gelato che non si scioglie, un palloncino rosso fermo in aria e tre piccioni bloccati in volo. Si sveglia solo quando la città ricorda insieme il giorno del Risatomat.",
+      "who": "Il signore del giornale, la bambina del gelato, i tre piccioni indignati e tutti i cittadini che raccontano i ricordi.",
+      "secrets": [
+        {
+          "at": "04.md",
+          "text": "L'indovinello numero tre dice: «Il tempo si ferma quando non ricordi». La risposta della città: il ricordo più forte è la risata del Risatomat."
+        }
+      ]
+    },
+    {
+      "id": "gelateria",
+      "icon": "🍦",
+      "name": "La gelateria di Ottavio",
+      "x": 760,
+      "y": 470,
+      "at": "04.md",
+      "sub": "L'antica bottega del Maestro Zeno, oggi piena di gelati",
+      "what": "Ottavio, il gelataio ex presidente, offre i coni durante il gioco. Non sa che sotto il suo bancone, in una scatola di legno con la lettera «Z», dorme da cento anni la chiave della torre.",
+      "who": "Ottavio, i clienti e (senza saperlo) la chiave a forma di cucù.",
+      "secrets": [
+        {
+          "at": "07.md",
+          "text": "La chiave a forma di cucù, d'argento e ottone, con due piccole ali: è nascosta qui, dove cento anni fa il tempo felice di Sinea ha cominciato a battere."
+        },
+        {
+          "at": "10.md",
+          "text": "Accanto alla gelateria Zeno il Giovane apre la bottega «ZENO & ZENO, dal 1900». Qui Franco fa costruire l'anello con due lancette intrecciate."
+        }
+      ]
+    },
+    {
+      "id": "stazione",
+      "icon": "🚂",
+      "name": "La Vecchia Stazione",
+      "x": 880,
+      "y": 560,
+      "at": "05.md",
+      "sub": "Il posto che la città ha dimenticato, oltre la periferia",
+      "what": "Chiusa da cent'anni, con l'edera sulle colonne e l'orologio fermo sulle 13:00. Dietro due manifesti antichi c'è una porta che non è mai esistita: un corridoio di fotografie racconta la Sinea di una volta.",
+      "who": "Franco, Chiara e Marco, più mille foto di una città grigia e poi felice.",
+      "secrets": [
+        {
+          "at": "05.md",
+          "text": "In fondo al corridoio c'è il quaderno del Maestro Zeno, la frase «Senza memoria non c'è felicità» e una porticina di ferro chiusa con una serratura a forma di cucù."
+        },
+        {
+          "at": "08.md",
+          "text": "La chiave cucù apre la porticina: dietro c'è una scala a chiocciola che sale fino alla stanza segreta del Custode."
+        }
+      ]
+    },
+    {
+      "id": "archivio",
+      "icon": "📚",
+      "name": "L'Archivio della Città",
+      "x": 240,
+      "y": 330,
+      "at": "06.md",
+      "sub": "Il posto dove Sinea custodisce la sua memoria",
+      "what": "La signora Tempesta, con le sue tre penne nel taschino, apre qui i documenti sulla famiglia Zeno: il Maestro, il figlio Alfredo e il nipote partito settant'anni fa.",
+      "who": "La signora Tempesta, Franco, Chiara e Marco.",
+      "secrets": [
+        {
+          "at": "09.md",
+          "text": "Per la Festa delle Tredici Campanelle l'Archivio apre la mostra «Cento anni di Sinea», con la coda che arriva fino in Piazza Grande."
+        }
+      ]
+    },
+    {
+      "id": "piazza",
+      "icon": "⛲",
+      "name": "Piazza Grande",
+      "x": 500,
+      "y": 400,
+      "at": "08.md",
+      "sub": "Il cuore di Sinea, palcoscenico della prova finale",
+      "what": "Il decimo giorno tutta la città si ritrova qui per rispondere alla domanda più difficile: «Che cosa è il tempo, se nessuno lo condivide?». E per abbracciare il vecchio Custode.",
+      "who": "Diecimila cittadini, il fornaio, la maestra, il vecchio maestro di musica, Zeno il Giovane, Franco e Chiara.",
+      "secrets": [
+        {
+          "at": "09.md",
+          "text": "Qui nasce la Festa delle Tredici Campanelle: ogni anno, per una notte, la tredicesima ora si passa scambiandosi un ricordo."
+        },
+        {
+          "at": "10.md",
+          "text": "Il giorno della Festa del Sole, alle otto e ventitré minuti, un rintocco suonato a mano accompagna la proposta di matrimonio di Franco."
+        }
+      ]
+    },
+    {
+      "id": "teatro",
+      "icon": "🎭",
+      "name": "Il Teatro delle Risate",
+      "x": 300,
+      "y": 300,
+      "at": "09.md",
+      "sub": "Il teatro che ora racconta anche il passato",
+      "what": "Per la festa Luca il comico sale sul palco con un cappotto pieno di orologi di cartapesta: lo spettacolo racconta la storia del Maestro Zeno e del suo regalo.",
+      "who": "Luca il comico e tutto il pubblico di Sinea.",
+      "secrets": [
+        {
+          "at": "09.md",
+          "text": "Luca propone di chiamare la festa «La Notte dell'Orologio Ubriaco». Il Consiglio dice di no."
+        }
+      ]
+    }
+  ]
+}
