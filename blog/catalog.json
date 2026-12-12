@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "chto-takoe-radio-fader",
+      "lang": "ru",
+      "title": "Что такое Radio Fader: круглосуточное радио вселенной Фадера",
+      "date": "2026-12-13",
+      "excerpt": "Музыка и подкасты Роберта Фадера — круглосуточно и по фиксированной сетке, как настоящее радио: все слушатели слышат одно и то же в один и тот же момент. Шесть станций, от «Ночной волны» до танго 1905–1923 годов."
+    },
+    {
       "slug": "dia-mundial-del-tango-carlos-gardel",
       "lang": "es",
       "title": "Hoy es el Día Mundial del Tango: Carlos Gardel, el zorzal que le cantó al mundo",
@@ -14,7 +21,7 @@
     {"slug": "intervista-romanzi-di-mendoza", "lang": "it", "title": "«Le acequie sono le vene della città»: Roberto Fader racconta i suoi romanzi su Mendoza", "date": "2026-11-02", "excerpt": "Regine straniere, una volpe che forse è Roca, un padre presidente e la voglia di tornare: otto domande sulla Mendoza dei suoi romanzi.", "image": "novels/ladro-di-cuori-3/cover.jpg"},
     {"slug": "interview-novels-of-mendoza", "lang": "en", "title": "\"The acequias are the city's veins\": Robert Fader on his Mendoza novels", "date": "2026-11-02", "excerpt": "Foreign queens, a fox who may be Roca, a father turned president and the wish to return: eight questions about the Mendoza of his novels.", "image": "novels/el-misterio-de-los-fader/cover.jpg"},
     {"slug": "rozhovor-romany-o-mendoze", "lang": "cs", "title": "„Acequie jsou žíly města“: Robert Fader o svých románech z Mendozy", "date": "2026-11-02", "excerpt": "Královny z ciziny, liška, která je možná Roca, otec prezidentem a touha vrátit se: osm otázek o Mendoze v jeho románech.", "image": "novels/kralovna-vinobrani/cover.jpg"},
-    {"slug": "intervju-romani-o-mendozi", "lang": "sr", "title": "„Асекије су вене града“: Роберт Фадер о својим романима о Мендози", "date": "2026-11-02", "excerpt": "Краљице странкиње, лисац који је можда Рока, отац председник жеља повратка: осам питања о Мендоси у његовим романима.", "image": "novels/divlji-chas-malbec/cover.jpg"},
+    {"slug": "intervju-romani-o-mendozi", "lang": "sr", "title": "„Асекије су вене града“: Роберт Фадер о својим романима о Мендози", "date": "2026-11-02", "excerpt": "Краљице странке, лисац који је можда Рока, отац председник жеља повратка: осам питања о Мендоси у његовим романима.", "image": "novels/divlji-chas-malbec/cover.jpg"},
     {
       "slug": "intervista-natalia-stregoneria-veneziana",
       "lang": "it",
