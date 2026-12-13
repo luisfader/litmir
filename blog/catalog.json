@@ -1,11 +1,19 @@
 {
   "posts": [
     {
+      "slug": "que-es-radio-fader",
+      "lang": "es",
+      "title": "Qué es Radio Fader: la radio las 24 horas del universo de Fader",
+      "date": "2026-12-13",
+      "excerpt": "Música y podcasts de Robert Fader — las veinticuatro horas, con programación fija, como una radio de verdad: en cada momento todos los oyentes escuchan lo mismo. Seis emisoras, desde la Ola nocturna hasta el tango de 1905–1923. Una palabra personal del autor.",
+      "image": "blog/img/chto-takoe-radio-fader.png"
+    },
+    {
       "slug": "chto-takoe-radio-fader",
       "lang": "ru",
       "title": "Что такое Radio Fader: круглосуточное радио вселенной Фадера",
       "date": "2026-12-13",
-      "excerpt": "Музыка и подкасты Роберта Фадера — круглосуточно и по фиксированной сетке, как настоящее радио: все слушатели слышат одно и то же в один и тот же момент. Шесть станций, от «Ночной волны» до танго 1905–1923 годов.",
+      "excerpt": "Музыка и подкасты Роберта Фадера — круглосуточно и по фиксированной сетке, как настоящее радио: все слушатели слышат одно и то же в один и тот же момент. Шесть станций, от «Ночной волны» до танго 1905–1923 годов. Личное слово автора: проект, который помогает соединить музыкальный и литературный миры.",
       "image": "blog/img/chto-takoe-radio-fader.png"
     },
     {
