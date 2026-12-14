@@ -30,7 +30,7 @@
       "secrets": [
         {
           "at": "06.md",
-          "text": "Il Grande Orologio è un regalo del Maestro Zeno, che lo costruì in dieci anni per ridere, con l'amore, alla città stanca."
+          "text": "Il Grande Orologio è un regalo del Maestro Zeno, che lo costruì in dieci anni per far ridere di nuovo la città stanca."
         },
         {
           "at": "08.md",
@@ -67,8 +67,8 @@
       "who": "Franco, Chiara e i biglietti dorati del Custode.",
       "secrets": [
         {
-          "at": "03.md",
-          "text": "Il secondo indovinello arriva qui, dentro il cappotto di Franco senza che nessuno lo metta: «Tutti mi prendono, ma nessuno mi tiene...». La risposta è il tempo."
+          "at": "01.md",
+          "text": "Qui, una sera, sul portone, Franco trova il primo biglietto dorato: «Il Gioco del Tempo è cominciato»."
         }
       ]
     },
@@ -135,7 +135,7 @@
       "y": 560,
       "at": "05.md",
       "sub": "Il posto che la città ha dimenticato, oltre la periferia",
-      "what": "Chiusa da cent'anni, con l'edera sulle colonne e l'orologio fermo sulle 13:00. Dietro due manifesti antichi c'è una porta che non è mai esistita: un corridoio di fotografie racconta la Sinea di una volta.",
+      "what": "Chiusa da cent'anni, con l'edera sulle colonne e l'orologio fermo sulle 13:00. Tra due manifesti antichi c'è una porta che non è mai esistita: un corridoio di fotografie racconta la Sinea di una volta.",
       "who": "Franco, Chiara e Marco, più mille foto di una città grigia e poi felice.",
       "secrets": [
         {
