@@ -1,0 +1,253 @@
+{
+  "host": {
+    "name": "Lucrezia",
+    "img": "novels/l-incubo-di-marcella/img/lucrezia.jpg",
+    "show": "A tavola con Lucrezia · Radio Fader, la domenica alle 18:00",
+    "link": "https://luisfader.github.io/radiofader/it/",
+    "linkLabel": "Ascolta Radio Fader"
+  },
+  "intro": "Ciao, ragazzi! Sono Lucrezia, la cuoca di Radio Fader. Marcella ama la pasta… e io amo Marcella! In questo quaderno ci sono le ricette che piacciono a lei. Ma attenzione: una ricetta si apre solo quando leggi il suo capitolo. Leggi, cucina e… buon appetito!",
+  "ui": {
+    "count": "Ricette aperte: {k} su {t}",
+    "serves": "Persone",
+    "time": "Tempo",
+    "level": "Difficoltà",
+    "says": "Lucrezia dice",
+    "ingredients": "Ingredienti",
+    "steps": "Preparazione",
+    "secret": "Il segreto della ricetta",
+    "words": "Le parole della cucina",
+    "inNovel": "Nel romanzo",
+    "soon": "In arrivo",
+    "soonText": "Questa ricetta arriva con i prossimi capitoli del romanzo. Lucrezia sta già scaldando l'acqua…",
+    "tap": "Tocca un passo quando è fatto."
+  },
+  "recipes": [
+    {
+      "id": "spaghetti",
+      "icon": "🍝",
+      "title": "Spaghetti al pomodoro",
+      "at": "01.md",
+      "lucrezia": "È il piatto che Marcella vuole quel giovedì sera, quando a Roma non c'è più pasta. È il piatto più semplice d'Italia. Ma semplice non vuol dire facile!",
+      "serves": "2",
+      "time": "30 minuti",
+      "level": "Facile",
+      "ingredients": [
+        "200 g di spaghetti",
+        "400 g di pomodori pelati (una lattina)",
+        "2 cucchiai di olio extravergine d'oliva",
+        "1 spicchio d'aglio",
+        "3 foglie di basilico fresco",
+        "sale grosso per l'acqua",
+        "un po' di sale fino per il sugo",
+        "parmigiano grattugiato"
+      ],
+      "steps": [
+        "Metti sul fuoco una pentola con 2 litri d'acqua.",
+        "In una padella metti l'olio e l'aglio. Fuoco basso, un minuto.",
+        "Aggiungi i pomodori pelati e un po' di sale. Schiaccia i pomodori con la forchetta. Cuoci 15 minuti.",
+        "Quando l'acqua bolle, metti il sale grosso: una manciata.",
+        "Metti gli spaghetti. Cuoci un minuto meno del tempo scritto sul pacco.",
+        "Assaggia uno spaghetto: deve essere al dente.",
+        "Scola la pasta. Tieni un po' dell'acqua della pasta in una tazza.",
+        "Metti la pasta nella padella con il sugo. Gira, gira, gira per un minuto. Se è troppo asciutta, aggiungi un po' d'acqua della pasta.",
+        "Spegni il fuoco. Metti il basilico e il parmigiano. Subito in tavola!"
+      ],
+      "secret": {
+        "at": "04.md",
+        "text": "È la regola di Marcella nella sfida contro il Barone Fusillo: prima l'acqua bolle, poi il sale. E l'acqua deve essere «salata come il mare»! Mai la pasta nell'acqua fredda: è l'errore del Barone."
+      },
+      "words": [
+        {"w": "al dente", "d": "pasta cotta, ma ancora un po' dura quando la mordi"},
+        {"w": "scolare", "d": "togliere l'acqua dalla pasta"},
+        {"w": "scotta", "d": "pasta cotta troppo, molle come una spugna"}
+      ]
+    },
+    {
+      "id": "carbonara",
+      "icon": "🥓",
+      "title": "La vera carbonara romana",
+      "at": "05.md",
+      "lucrezia": "Sabato sera c'è la «cena per tutti» nel negozio del signor Luigi. Il Barone cucina la pasta, Marcella lo aiuta. Io, per una cena a Roma, preparo sempre lei: la carbonara! Ne parlo spesso anche alla radio.",
+      "serves": "2",
+      "time": "25 minuti",
+      "level": "Media",
+      "ingredients": [
+        "200 g di spaghetti o rigatoni",
+        "100 g di guanciale",
+        "3 tuorli d'uovo",
+        "50 g di pecorino romano grattugiato",
+        "pepe nero",
+        "sale grosso per l'acqua"
+      ],
+      "steps": [
+        "Metti sul fuoco l'acqua per la pasta. Quando bolle, metti il sale: poco, perché il pecorino è già salato.",
+        "Taglia il guanciale a pezzetti.",
+        "Metti il guanciale in una padella, senza olio. Fuoco medio, 8–10 minuti: deve diventare croccante. Poi spegni il fuoco.",
+        "In una ciotola metti i tuorli, il pecorino e tanto pepe. Mescola: è una crema.",
+        "Cuoci la pasta al dente. Tieni una tazza d'acqua della pasta.",
+        "Metti la pasta nella padella con il guanciale. Il fuoco è spento!",
+        "Aggiungi la crema di uova e due cucchiai d'acqua della pasta. Mescola veloce: la crema diventa lucida e morbida.",
+        "Ancora un po' di pecorino e di pepe sopra. Buon appetito!"
+      ],
+      "secret": {
+        "at": "05.md",
+        "text": "Fuoco spento quando metti le uova! Se la padella è troppo calda, la carbonara diventa una frittata. E niente panna, niente aglio, niente cipolla: a Roma la carbonara è così, semplice."
+      },
+      "words": [
+        {"w": "il guanciale", "d": "carne di maiale, la parte della guancia"},
+        {"w": "il tuorlo", "d": "la parte gialla dell'uovo"},
+        {"w": "grattugiato", "d": "formaggio in piccoli pezzi, come la neve"}
+      ]
+    },
+    {
+      "id": "granita",
+      "icon": "🍋",
+      "title": "Granita al limone",
+      "at": "06.md",
+      "lucrezia": "Con un nome come «Contessa Granita», questa ricetta è obbligatoria! La granita è fredda come il regno di ghiaccio sotto la Fontana di Trevi. Ma è buona, perché si scioglie in bocca.",
+      "serves": "4",
+      "time": "15 minuti + 3 ore nel freezer",
+      "level": "Facile",
+      "ingredients": [
+        "500 ml di acqua",
+        "150 g di zucchero",
+        "3 limoni (il succo)",
+        "la scorza grattugiata di 1 limone (se vuoi)"
+      ],
+      "steps": [
+        "In un pentolino metti l'acqua e lo zucchero. Scalda e gira, fino a quando lo zucchero si scioglie.",
+        "Spegni il fuoco e aspetta: l'acqua deve diventare fredda.",
+        "Spremi i limoni. Aggiungi il succo (e la scorza) all'acqua con lo zucchero.",
+        "Metti tutto in un contenitore basso e largo. Poi nel freezer.",
+        "Ogni 30 minuti apri il freezer e gratta il ghiaccio con una forchetta.",
+        "Dopo circa 3 ore la granita è pronta: tanti piccoli cristalli di ghiaccio.",
+        "Servi subito, in un bicchiere freddo."
+      ],
+      "secret": {
+        "at": "07.md",
+        "text": "Marcella lo dice alla Contessa: il gelato buono si scioglie, ed è bello così. Anche la granita: non è una pietra, è un momento. Si mangia subito, insieme agli amici."
+      },
+      "words": [
+        {"w": "spremere", "d": "premere un limone o un'arancia per avere il succo"},
+        {"w": "la scorza", "d": "la pelle gialla del limone"},
+        {"w": "grattare", "d": "passare la forchetta sul ghiaccio per fare piccoli pezzi"}
+      ]
+    },
+    {
+      "id": "gelato",
+      "icon": "🍓",
+      "title": "Gelato alla fragola (senza macchina)",
+      "at": "07.md",
+      "lucrezia": "È il gelato rosa di Marcella, quello che fa piangere il Barone e la Contessa. Marcella non ha una macchina enorme: ha pazienza. Anche voi potete farlo a casa, con il freezer.",
+      "serves": "4",
+      "time": "20 minuti + 4 ore nel freezer",
+      "level": "Facile",
+      "ingredients": [
+        "250 g di fragole fresche",
+        "200 ml di panna fresca",
+        "100 ml di latte",
+        "80 g di zucchero",
+        "il succo di mezzo limone"
+      ],
+      "steps": [
+        "Lava le fragole e togli le foglie verdi. Tagliale a pezzi.",
+        "Frulla le fragole con lo zucchero e il succo di limone.",
+        "In una ciotola fredda monta la panna: deve essere morbida, non troppo dura.",
+        "Aggiungi le fragole e il latte alla panna. Mescola piano, dal basso verso l'alto.",
+        "Metti tutto in un contenitore e poi nel freezer.",
+        "Ogni 30 minuti, per 2 ore, mescola bene con un cucchiaio. Così il gelato resta cremoso.",
+        "Dopo 4 ore il gelato è pronto. Toglilo dal freezer 10 minuti prima di mangiarlo."
+      ],
+      "secret": {
+        "at": "07.md",
+        "text": "Nel romanzo Marcella gira la crema in una ciotola piena di ghiaccio: è un modo antico, lento e bellissimo. Il segreto è lo stesso: girare con pazienza. E il gelato buono si scioglie… al momento giusto: in bocca!"
+      },
+      "words": [
+        {"w": "frullare", "d": "fare una crema con il frullatore"},
+        {"w": "montare la panna", "d": "girarla veloce, fino a quando diventa alta e morbida"},
+        {"w": "cremoso", "d": "morbido e liscio, come una crema"}
+      ]
+    },
+    {
+      "id": "lievito",
+      "icon": "🫙",
+      "title": "Il lievito madre della signora Rosa",
+      "at": "08.md",
+      "lucrezia": "La signora Rosa ha un barattolo magico: il lievito madre di sua nonna, vecchio di cento anni. Non è magia, ragazzi: è farina, acqua e tanto tempo. Ecco come nasce.",
+      "serves": "1 barattolo",
+      "time": "10–15 giorni",
+      "level": "Media (ci vuole pazienza!)",
+      "ingredients": [
+        "farina tipo 0 (circa 100 g ogni giorno)",
+        "acqua tiepida (circa 50 ml ogni giorno)",
+        "1 cucchiaino di miele (solo il primo giorno)",
+        "un barattolo di vetro pulito"
+      ],
+      "steps": [
+        "Primo giorno: in una ciotola mescola 100 g di farina, 50 ml di acqua e il miele. Impasta: è una pallina morbida.",
+        "Metti la pallina nel barattolo. Chiudi piano, senza stringere. Lascia il barattolo in cucina, non al freddo.",
+        "Ogni giorno fai il «rinfresco»: togli metà dell'impasto e aggiungi 100 g di farina e 50 ml d'acqua. Impasta di nuovo.",
+        "Guarda il barattolo: piano piano compaiono piccole bolle. Il lievito è vivo!",
+        "Dopo 10–15 giorni, se l'impasto diventa grande il doppio in 4 ore, il lievito madre è pronto.",
+        "Poi tienilo nel frigorifero. Una volta alla settimana fai il rinfresco."
+      ],
+      "secret": {
+        "at": "10.md",
+        "text": "«Il lievito madre è vivo. Bisogna parlare con lui», dice la signora Rosa. Marcella gli dice: «Ciao, lievito». Molte famiglie italiane lo regalano a figli e nipoti: così un lievito può avere cento anni, come quello della nonna di Rosa."
+      },
+      "words": [
+        {"w": "il lievito", "d": "quello che fa crescere il pane e la pizza"},
+        {"w": "il rinfresco", "d": "il «pranzo» del lievito: farina e acqua nuove"},
+        {"w": "il barattolo", "d": "un contenitore di vetro con il tappo"}
+      ]
+    },
+    {
+      "id": "pizza",
+      "icon": "🍕",
+      "title": "Pizza margherita con il lievito madre",
+      "at": "10.md",
+      "lucrezia": "La pizza della sfida contro Pizzatron! È un po' ovale, un po' storta… e buonissima. Il forno di Gennaro la cuoce in novanta secondi. Il nostro forno di casa è più lento, ma va bene così: oggi impariamo ad aspettare.",
+      "serves": "2 pizze",
+      "time": "30 minuti + 12 ore di riposo",
+      "level": "Media",
+      "ingredients": [
+        "300 g di farina tipo 0 o 00",
+        "200 ml di acqua",
+        "80 g di lievito madre (rinfrescato il giorno prima)",
+        "7 g di sale (un cucchiaino)",
+        "200 g di pomodori pelati",
+        "1 mozzarella (fior di latte, 200 g)",
+        "basilico fresco",
+        "olio extravergine d'oliva"
+      ],
+      "steps": [
+        "In una ciotola grande sciogli il lievito madre nell'acqua.",
+        "Aggiungi la farina, un po' alla volta. Alla fine metti il sale.",
+        "Impasta con le mani per 10 minuti, piano e con amore, come dice Gennaro. L'impasto deve essere liscio e morbido.",
+        "Copri la ciotola con un panno pulito. Aspetta 10 ore, in cucina.",
+        "Dividi l'impasto in 2 palline. Copri e aspetta ancora 2 ore.",
+        "Accendi il forno al massimo (250 °C) con la teglia dentro, per 30 minuti.",
+        "Apri una pallina con le mani, dal centro verso il bordo. Non usare il mattarello!",
+        "Metti i pomodori schiacciati con un po' di sale. Cuoci 6–7 minuti nella teglia calda.",
+        "Aggiungi la mozzarella a pezzi e cuoci ancora 3–4 minuti.",
+        "Fuori dal forno: basilico e un filo d'olio. Mangiala subito, insieme!"
+      ],
+      "secret": {
+        "at": "10.md",
+        "text": "Il tempo è un ingrediente. È quello che il Professor Bullone ha dimenticato: l'impasto deve riposare. E non hai il lievito madre? Va bene anche un pezzetto piccolo (2 g) di lievito di birra. Ma il riposo, quello no: non si salta mai!"
+      },
+      "words": [
+        {"w": "impastare", "d": "lavorare la farina e l'acqua con le mani"},
+        {"w": "l'impasto", "d": "la palla morbida di farina, acqua, lievito e sale"},
+        {"w": "il bordo", "d": "la parte esterna della pizza, alta e dorata"}
+      ]
+    },
+    {
+      "id": "caffe",
+      "icon": "☕",
+      "title": "Il caffè con la moka",
+      "soon": true
+    }
+  ]
+}

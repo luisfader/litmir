@@ -34,6 +34,8 @@ Sección propia (`#/rasskazy`, «Рассказы» en ruso), en el menú latera
 
 **Sección «reloj» (`"style": "clock"`):** un JSON con `hours` (12 personajes o lugares: `icon`, `name`, `short`, `kind` person/place, `at`, `what`, `secrets`) y un `bell` opcional en el centro. Se abre en el orden de lectura, con la misma regla que el mapa; la aguja de las horas señala la última hora descubierta. Ejemplo: `novels/la-citta-triste-il-gioco-del-tempo/orologio.json`.
 
+**Sección «recetario» (`"style": "ricettario"`):** un JSON con `host` (quién presenta: nombre, imagen, programa, enlace), `intro` y `recipes` (cada una con `icon`, `title`, `at`, `lucrezia`, `serves`, `time`, `level`, `ingredients`, `steps`, `secret` {at, text} y `words`; o `soon: true` para una receta «en camino»). Cada receta se abre con su capítulo, con la misma regla que el mapa. Ejemplo: `novels/l-incubo-di-marcella/ricette.json`.
+
 Formato del texto: párrafos separados por una línea en blanco, `*cursiva*`, `**negrita**`, `***` para un cambio de escena. Para poner una música dentro de un capítulo: `!audio[Texto que va debajo](novels/<novela>/music/archivo.mp3)` en un párrafo propio; muestra un reproductor y, al darle play, pausa la banda sonora.
 
 Servicios de Meta (prohibida en Rusia): no nombrarlos en las novelas; usar los nombres inventados. Alfabeto latino: Guatsap (WhatsApp), Instadram (Instagram), Feisbut (Facebook). Cirílico: Гуатсап, Инстадрам, Фейсбут.

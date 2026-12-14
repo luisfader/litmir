@@ -1099,6 +1099,30 @@ body.tr-lock{overflow:hidden}
 .oc-chip{border:1px solid #d9c49a;background:#fffaf0;color:#2b2118;border-radius:99px;padding:5px 11px;cursor:pointer;font:inherit;font-size:.92em;display:inline-flex;gap:6px;align-items:center}
 .oc-chip.lk{color:#9a8a6c;background:#f1e7d2}.oc-chip.on{border-color:#d0467f;color:#a8507a;font-weight:600}
 @media (prefers-reduced-motion: reduce){.oc-hand{transition:none}}
+.rc{background:#fbf5ea;color:#2e241b;border-radius:18px;padding:14px;border:1px solid #e6d3b3}
+.rc-hero{display:grid;gap:12px}.rc-hero img{width:100%;border-radius:14px;display:block;aspect-ratio:3/2;object-fit:cover}
+.rc-title{font-size:1.3em;font-weight:700;color:#a3462a}.rc-show{color:#4f6b2e;font-weight:600;font-size:.92em;margin:.2em 0 .4em}.rc-hi p{line-height:1.55;margin:.3em 0 .6em}
+.rc-radio{display:inline-block;background:#4f6b2e;color:#fff;border-radius:99px;padding:6px 14px;text-decoration:none;font-weight:600;font-size:.92em}
+.rc-count{margin:14px 0 8px;font-weight:600;color:#4f6b2e;display:flex;align-items:center;gap:10px}.rc-bar{flex:1;height:8px;background:#ead9bb;border-radius:99px;overflow:hidden}.rc-bar i{display:block;height:100%;background:#c0603c;border-radius:99px}
+.rc-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x mandatory}
+.rc-tab{flex:0 0 auto;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:4px;width:96px;padding:8px 6px;border:1px solid #e0c9a3;background:#fffaf2;border-radius:14px;cursor:pointer;font:inherit;color:#2e241b}
+.rc-ti{font-size:28px;line-height:1}.rc-tt{font-size:.78em;line-height:1.2;text-align:center}
+.rc-tab.lk{background:#f1e6d2;color:#93826a}.rc-tab.on{border-color:#c0603c;box-shadow:0 0 0 2px #c0603c inset;color:#a3462a;font-weight:600}
+.rc-card{margin-top:8px;background:#fffdf8;border:1px solid #e0c9a3;border-radius:16px;padding:16px;box-shadow:0 6px 18px rgba(90,60,20,.10)}
+.rc-head{display:flex;align-items:center;gap:12px}.rc-head h3{margin:0;font-size:1.25em;color:#a3462a}.rc-big{font-size:40px}
+.rc-say{display:flex;gap:10px;align-items:flex-start;background:#eef3e4;border-radius:14px;padding:10px;margin:12px 0}.rc-av{width:52px;height:52px;border-radius:50%;overflow:hidden;flex:0 0 auto;border:2px solid #4f6b2e}.rc-av img{width:220%;margin-left:-58%;margin-top:-1%;display:block}.rc-say b{color:#4f6b2e}.rc-say p{margin:.2em 0 0;line-height:1.5}
+.rc-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.rc-meta div{background:#fbf1e1;border-radius:12px;padding:8px;text-align:center;display:flex;flex-direction:column;gap:2px}.rc-meta small{color:#7a6650}.rc-meta b{font-size:.9em}
+.rc-card h4{margin:16px 0 6px;color:#4f6b2e}.rc-ing{list-style:none;padding:0;margin:0;display:grid;gap:4px}.rc-ing label{display:flex;gap:8px;align-items:baseline;cursor:pointer}
+.rc-ing input{accent-color:#c0603c;transform:translateY(2px)}.rc-ing input:checked+span{text-decoration:line-through;color:#9a8a74}
+.rc-hint{font-size:.85em;color:#7a6650;margin:0 0 6px}.rc-steps{padding-left:1.4em;margin:0;display:grid;gap:6px}.rc-steps li{line-height:1.5;cursor:pointer;border-radius:8px;padding:2px 4px}
+.rc-steps li.ok{color:#9a8a74;text-decoration:line-through}.rc-steps li.ok::marker{content:"✓  ";color:#4f6b2e}
+.rc-sec{margin-top:14px;border:1px dashed #c0603c;border-radius:12px;padding:10px;background:#fff6ee}.rc-sec p{margin:.4em 0 0;line-height:1.5}.rc-sec.lk{border-color:#cdbb9c;background:#f6eee0;color:#7a6650}
+.rc-reveal{margin-left:8px;border:1px solid #c0603c;background:#fff;color:#a3462a;border-radius:99px;padding:3px 12px;cursor:pointer;font:inherit;font-size:.9em}
+.rc-words{margin:0;display:grid;gap:6px}.rc-words div{display:flex;gap:8px;flex-wrap:wrap}.rc-words dt{font-weight:700;color:#a3462a}.rc-words dd{margin:0}
+.rc-novel{margin:14px 0 0;font-size:.92em;color:#6d5a44}.rc-novel a,.rc-lk a{color:#a3462a;font-weight:600}
+.rc-lk{text-align:center;padding:10px}.rc-lk div{font-size:36px}.rc-lk h3{margin:.2em 0;color:#a3462a}
+@media (min-width:720px){.rc-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}}
+
 @media (max-width:520px){.mp{padding:0 8px 20px;border-radius:14px}.mp-hero{margin:0 -8px 12px}.mp-title{font-size:21px}.mp-intro{font-size:13.5px}}
 @media (max-width:520px){.wg{padding:14px 10px 20px;border-radius:14px}.wg-v{font-size:15.5px}}
 
@@ -3650,6 +3674,55 @@ function exClock(n, sec, D, pane){
   pick(B && B.open ? H.length : Math.max(0, lastOpen - 1), false);
   const face = pane.querySelector(".oc-face"); requestAnimationFrame(() => requestAnimationFrame(() => face.classList.add("go")));
 }
+/* Ricettario (sec.style "ricettario"): novels/<slug>/<file>.json —
+   {host:{name,img,show,link,linkLabel}, intro, ui:{…}, recipes:[{id,icon,title,at,lucrezia,serves,time,level,ingredients[],steps[],secret:{at,text},words:[{w,d}]} | {id,icon,title,soon:true}]}.
+   Ogni ricetta si apre con il suo capitolo (stessa regola della mappa); il segreto si apre con secret.at. */
+function exRicettario(n, sec, D, pane){
+  const T = MP_T[n.lang] || MP_T.ru, U = D.ui || {}, Hs = D.host || {};
+  const done = new Set(store.get("done:" + n.slug, [])), last = store.get("last:" + n.slug, 0) || 0;
+  const posOf = f => f ? n.chapters.findIndex(x => x.file === f) + 1 : 0;
+  const story = i => { const c = n.chapters[i - 1]; return !!c && !c.label && !c.ending; };
+  let streak = 0, nextStory = 0;
+  for (let i = 1; i <= n.chapters.length; i++) { if (!story(i)) continue; if (done.has(i)) streak = i; else { nextStory = i; break; } }
+  const firstStory = n.chapters.findIndex((c, i) => story(i + 1)) + 1;
+  const reach = nextStory && last === nextStory ? nextStory : streak;
+  const isOpen = f => { const p = posOf(f); return p <= 1 || p <= firstStory || p <= reach; };
+  const ref = p => { const c = n.chapters[p - 1]; return [chapterNo(n, p), c ? c.title : ""]; };
+  const R = (D.recipes || []).map(r => ({...r, open: !r.soon && isOpen(r.at), pos: posOf(r.at)}));
+  const real = R.filter(r => !r.soon), k = real.filter(r => r.open).length;
+  const fill = (s, o) => String(s || "").replace(/\{(\w)\}/g, (m, x) => o[x] ?? m);
+  const tabs = R.map((r, i) => `<button type="button" class="rc-tab${r.open ? "" : " lk"}" data-i="${i}" aria-label="${esc(r.open ? r.title : r.soon ? (U.soon || "") : T.unk)}"><span class="rc-ti">${r.open ? r.icon : r.soon ? "⏳" : "🔒"}</span><span class="rc-tt">${esc(r.open ? r.title : r.soon ? (U.soon || "…") : T.unk)}</span></button>`).join("");
+  const body = r => {
+    if (r.soon) return `<div class="rc-lk"><div aria-hidden="true">${r.icon || "⏳"}</div><h3>${esc(U.soon || "")}</h3><p>${esc(U.soonText || "")}</p></div>`;
+    if (!r.open) { const [no, t] = ref(r.pos), go = nextStory || r.pos, [gno] = ref(go);
+      return `<div class="rc-lk"><div aria-hidden="true">🔒</div><p>${esc(T.lock(no, t))}</p><a href="${chapterHref(n, go)}">${esc(T.go)} · ${esc(String(gno))} →</a></div>`; }
+    const s = r.secret, sOpen = s && isOpen(s.at), [no, t] = ref(r.pos);
+    const meta = [[U.serves, r.serves, "👥"], [U.time, r.time, "⏱"], [U.level, r.level, "🥄"]].filter(x => x[1]).map(([l, v, ic]) => `<div><span aria-hidden="true">${ic}</span><small>${esc(l || "")}</small><b>${esc(v)}</b></div>`).join("");
+    return `<div class="rc-head"><span class="rc-big" aria-hidden="true">${r.icon}</span><h3>${esc(r.title)}</h3></div>
+      ${r.lucrezia ? `<div class="rc-say">${Hs.img ? `<span class="rc-av"><img src="${esc(Hs.img)}" alt="" loading="lazy"></span>` : ""}<div><b>${esc(U.says || "")}</b><p>${wgInline(r.lucrezia)}</p></div></div>` : ""}
+      ${meta ? `<div class="rc-meta">${meta}</div>` : ""}
+      <h4>🧺 ${esc(U.ingredients || "")}</h4><ul class="rc-ing">${(r.ingredients || []).map(x => `<li><label><input type="checkbox"> <span>${wgInline(x)}</span></label></li>`).join("")}</ul>
+      <h4>👩‍🍳 ${esc(U.steps || "")}</h4>${U.tap ? `<p class="rc-hint">${esc(U.tap)}</p>` : ""}<ol class="rc-steps">${(r.steps || []).map(x => `<li tabindex="0">${wgInline(x)}</li>`).join("")}</ol>
+      ${s ? (sOpen ? `<div class="rc-sec"><b>🔐 ${esc(U.secret || T.sec)}</b><button type="button" class="rc-reveal">${esc(T.open)}</button><p hidden>${wgInline(s.text)}</p></div>`
+        : (() => { const [sn, st] = ref(posOf(s.at)); return `<div class="rc-sec lk">🔒 <b>${esc(U.secret || T.sec)}</b><p>${esc(T.secLk(sn, st))}</p></div>`; })()) : ""}
+      ${(r.words || []).length ? `<h4>📒 ${esc(U.words || "")}</h4><dl class="rc-words">${r.words.map(w => `<div><dt>${esc(w.w)}</dt><dd>${wgInline(w.d)}</dd></div>`).join("")}</dl>` : ""}
+      ${r.pos ? `<p class="rc-novel">📖 ${esc(U.inNovel || T.first)}: <a href="${chapterHref(n, r.pos)}">${esc(`${no}. ${t}`)}</a></p>` : ""}`;
+  };
+  pane.innerHTML = `<div class="rc" lang="${esc(n.lang)}">
+    <div class="rc-hero">${Hs.img ? `<img src="${esc(Hs.img)}" alt="${esc(Hs.name || "")}">` : ""}
+      <div class="rc-hi"><div class="rc-title">${esc(sec.icon || "📒")} ${esc(sec.title)}</div>${Hs.show ? `<div class="rc-show">${esc(Hs.show)}</div>` : ""}
+      ${D.intro ? `<p>${wgInline(D.intro)}</p>` : ""}${Hs.link ? `<a class="rc-radio" href="${esc(Hs.link)}" target="_blank" rel="noopener">📻 ${esc(Hs.linkLabel || Hs.link)}</a>` : ""}</div></div>
+    <div class="rc-count">${esc(fill(U.count, {k, t: real.length}))}<span class="rc-bar"><i style="width:${real.length ? Math.round(k / real.length * 100) : 0}%"></i></span></div>
+    <div class="rc-tabs" role="tablist">${tabs}</div>
+    <div class="rc-card" aria-live="polite"></div></div>`;
+  const card = pane.querySelector(".rc-card");
+  const pick = (i, scroll) => { pane.querySelectorAll(".rc-tab").forEach(b => b.classList.toggle("on", +b.dataset.i === i)); card.innerHTML = body(R[i]);
+    card.querySelectorAll(".rc-reveal").forEach(b => b.onclick = () => { b.hidden = true; b.nextElementSibling.hidden = false; });
+    card.querySelectorAll(".rc-steps li").forEach(li => { const tg = () => li.classList.toggle("ok"); li.onclick = tg; li.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tg(); } }; });
+    if (scroll) card.scrollIntoView({block:"nearest", behavior:"smooth"}); };
+  pane.querySelectorAll(".rc-tab").forEach(b => b.onclick = () => pick(+b.dataset.i, true));
+  const lastOpen = R.reduce((a, r, i) => r.open ? i : a, 0); pick(lastOpen, false);
+}
 async function exSection(n, sec, pane){
   pane.innerHTML = `<div class="loading">…</div>`;
   let md = "*—*";
@@ -3660,6 +3733,7 @@ async function exSection(n, sec, pane){
   if (sec.style === "map") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { const M = mapHTML(D, sec, n); pane.innerHTML = M.html; setupMap(pane, M); return; } }
   if (sec.style === "chess-puzzles" || sec.style === "trivia") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exQuizRun(n, sec, D, pane, sec.style === "trivia" ? "trivia" : "chess"); return; } }
   if (sec.style === "chess-play") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exChessPlay(n, D, pane); return; } }
+  if (sec.style === "ricettario") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exRicettario(n, sec, D, pane); return; } }
   if (sec.style === "clock") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exClock(n, sec, D, pane); return; } }
   if (sec.style === "magic-piano") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exMagicPiano(n, D, pane); return; } }
   if (sec.style === "piano-game") { let D; try { D = JSON.parse(md); } catch(e) { D = null; } if (D) { exPiano(n, D, pane); return; } }
