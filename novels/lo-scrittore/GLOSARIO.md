@@ -1,205 +1,176 @@
 # Glosario — Lo scrittore
 
-Vocabulario por capítulos. Nivel A2-B1.
+Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 
-## Capitolo 1 — L'incarico
+## Capítulo 1 — L'incarico
 
 | Italiano | Español |
 |---|---|
+| l'incarico | el encargo |
 | il giornale | el periódico |
 | il direttore | el director |
-| l'incarico | el encargo |
 | la notizia | la noticia |
-| strano / strana | raro / extraño |
-| la creatura | la criatura |
-| il testimone | el testigo |
-| la strega | la bruja |
-| il drago | el dragón |
-| la bestia | la bestia |
+| strano | extraño |
 | il paese | el pueblo |
-| indagare | investigar |
+| credere | creer |
 
-## Capitolo 2 — Il fornaio Bruno
+## Capítulo 2 — Il fornaio
 
 | Italiano | Español |
 |---|---|
 | il fornaio | el panadero |
 | il pane | el pan |
-| il forno | el horno |
-| il biglietto | el billete / la nota |
-| la parola | la palabra |
-| la farina | la harina |
-| raccontare | contar |
-| la notte | la noche |
+| il negozio | la tienda |
+| la strega | la bruja |
 | volare | volar |
-| spaventato | asustado |
+| la finestra | la ventana |
+| il testimone | el testigo |
+| la parola | la palabra |
+| il biglietto | el papelito / la nota |
 
-## Capitolo 3 — La maestra Rosa
+## Capítulo 3 — L'insegnante
 
 | Italiano | Español |
 |---|---|
-| la maestra | la maestra |
+| l'insegnante | el/la profesor(a) |
 | la scuola | la escuela |
-| gli alunni | los alumnos |
-| disegnare | dibujar |
-| il disegno | el dibujo |
-| la finestra | la ventana |
-| credere | creer |
-| la fantasia | la fantasía |
-| scrivere | escribir |
+| il drago | el dragón |
+| il cielo | el cielo |
+| la piazza | la plaza |
+| la paura | el miedo |
+| gridare | gritar |
 
-## Capitolo 4 — Il pescatore Gianni
+## Capítulo 4 — Il pescatore
 
 | Italiano | Español |
 |---|---|
 | il pescatore | el pescador |
 | il lago | el lago |
 | la barca | la barca |
-| la rete | la red |
-| il pesce | el pez |
-| nuotare | nadar |
+| il mostro | el monstruo |
 | l'acqua | el agua |
-| il fondo | el fondo |
-| profondo | profundo |
+| nuotare | nadar |
+| la bestia | la bestia |
 
-## Capitolo 5 — Il farmacista Aldo
+## Capítulo 5 — Il farmacista
 
 | Italiano | Español |
 |---|---|
 | il farmacista | el farmacéutico |
 | la medicina | la medicina |
 | la pozione | la poción |
-| la ricetta | la receta |
-| il veleno | el veneno |
+| la polvere | el polvo |
 | guarire | curar |
-| la mano | la mano |
-| tremare | temblar |
-| la verità | la verdad |
+| il rimedio | el remedio |
 
-## Capitolo 6 — La signora Marta
+## Capítulo 6 — La signora Marta
 
 | Italiano | Español |
 |---|---|
-| la panchina | el banco (de parque) |
 | il parco | el parque |
-| antico | antiguo |
-| il ricordo | el recuerdo |
-| il nonno | el abuelo |
-| la penna | la pluma / el bolígrafo |
+| la panchina | el banco (de parque) |
+| la magia | la magia |
 | il segreto | el secreto |
-| sussurrare | susurrar |
+| la storia | la historia |
+| il nonno | el abuelo |
 
-## Capitolo 7 — Il bibliotecario Ottavio
+## Capítulo 7 — Il bibliotecario
 
 | Italiano | Español |
 |---|---|
 | la biblioteca | la biblioteca |
 | il libro | el libro |
-| lo scaffale | la estantería |
-| lo scrittore | el escritor |
-| la storia | la historia |
-| il personaggio | el personaje |
-| cercare | buscar |
-| la copertina | la portada |
-| prestare (un libro) | prestar |
+| il vecchio libro | el libro antiguo |
+| la pagina | la página |
+| la penna | la pluma / el bolígrafo |
+| la calligrafia | la caligrafía |
+| il castello | el castillo |
 
-## Capitolo 8 — La confessione di Ernesto
+## Capítulo 8 — La confessione
 
 | Italiano | Español |
 |---|---|
-| confessare | confesar |
+| lo scrittore | el escritor |
+| la confessione | la confesión |
 | la magia nera | la magia negra |
-| l'incantesimo | el hechizo |
-| dare vita a | dar vida a |
-| perdere il controllo | perder el control |
-| la colpa | la culpa |
-| il rimorso | el remordimiento |
-| la paura | el miedo |
+| scrivere | escribir |
 | le parole | las palabras |
+| la vita | la vida |
+| perdere il controllo | perder el control |
 
-## Capitolo 9 — I lupi saltarini
+## Capítulo 9 — I lupi saltarini
 
 | Italiano | Español |
 |---|---|
 | il lupo | el lobo |
 | saltare | saltar |
+| la foresta | el bosque |
 | la macchina | el coche |
 | la strada | la carretera |
-| il bosco | el bosque |
 | scappare | escapar |
-| inseguire | perseguir |
-| il motore | el motor |
 | il cuore | el corazón |
-| battito | latido |
+| il batticuore | el palpitación del corazón |
 
-## Capitolo 10 — Il castello
+## Capítulo 10 — Il castello
 
 | Italiano | Español |
 |---|---|
-| il castello | el castillo |
 | la torre | la torre |
-| il ponte levatoio | el puente levadizo |
 | la porta | la puerta |
 | la prigione | la prisión |
 | la chiave | la llave |
 | la candela | la vela |
-| buio | oscuro |
-| la scala | la escalera |
+| il muro | la muro / la pared |
 
-## Capitolo 11 — Morwenna
+## Capítulo 11 — Morwenna
 
 | Italiano | Español |
 |---|---|
 | l'anello | el anillo |
 | lo zaffiro | el zafiro |
-| la solitudine | la soledad |
+| il potere | el poder |
 | l'amore | el amor |
-| prigioniero | prisionero |
 | la promessa | la promesa |
 | il finale | el final |
 | arrendersi | rendirse |
-| la lacrima | la lágrima |
 
-## Capitolo 12 — Il nonno Aurelio
+## Capítulo 12 — Il nonno
 
 | Italiano | Español |
 |---|---|
-| il nonno | el abuelo |
-| giovane | joven |
-| vecchio | viejo |
-| il passato | el pasado |
-| la lettera | la carta |
-| perdonare | perdonar |
+| il nonno Aurelio | el abuelo Aurelio |
+| libero | libre |
 | parlare | hablar |
-| libero / libera | libre |
+| perdonare | perdonar |
 
-## Capitolo 13 — Il bacio
+## Capítulo 13 — Il bacio
 
 | Italiano | Español |
 |---|---|
 | il bacio | el beso |
 | baciare | besar |
-| la guancia | la mejilla |
-| sorridere | sonreír |
-| il sorriso | la sonrisa |
-| tenero | tierno |
-| il tramonto | el atardecer |
 | felice | feliz |
+| la notte | la noche |
+| le stelle | las estrellas |
 
-## Capitolo 14 — Il rifugio
+## Capítulo 14 — Il rifugio
 
 | Italiano | Español |
 |---|---|
 | il rifugio | el refugio |
 | il sottosuolo | el subsuelo |
-| nascondersi | esconderse |
-| la grotta | la gruta |
-| proteggere | proteger |
+| la città | la ciudad |
+| abitare | habitar / vivir |
 | l'ultima pagina | la última página |
-| l'inizio | el comienzo |
-| la fine | el final |
-| insieme | juntos |
+| il futuro | el futuro |
 
 ---
 
-*Fine del glosario.*
+## Frases útiles de la novela
+
+| Italiano | Español |
+|---|---|
+| La penna del nonno è nel castello. | La pluma del abuelo está en el castillo. |
+| Dobbiamo parlare. | Tenemos que hablar. |
+| Credo a ogni parola. | Creo cada palabra. |
+| Andiamo! | ¡Vamos! |
