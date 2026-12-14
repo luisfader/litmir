@@ -1,12 +1,12 @@
 {
   "host": {
-    "name": "Lucrezia",
-    "img": "novels/l-incubo-di-marcella/img/lucrezia.jpg",
+    "name": "Lucrezia Schmidt",
+    "img": "characters/img/lucrezia-schmidt-1.jpg",
     "show": "A tavola con Lucrezia · Radio Fader, la domenica alle 18:00",
     "link": "https://luisfader.github.io/radiofader/it/",
     "linkLabel": "Ascolta Radio Fader"
   },
-  "intro": "Ciao, ragazzi! Sono Lucrezia, la cuoca di Radio Fader. Marcella ama la pasta… e io amo Marcella! In questo quaderno ci sono le ricette che piacciono a lei. Ma attenzione: una ricetta si apre solo quando leggi il suo capitolo. Leggi, cucina e… buon appetito!",
+  "intro": "Ciao, ragazzi! Sono Lucrezia, la cuoca di Radio Fader. Sì, proprio io: quella del treno fantasma! Marcella ama la pasta… e io amo Marcella! In questo quaderno ci sono le ricette che piacciono a lei. Ma attenzione: una ricetta si apre solo quando leggi il suo capitolo. Leggi, cucina e… buon appetito!",
   "ui": {
     "count": "Ricette aperte: {k} su {t}",
     "serves": "Persone",

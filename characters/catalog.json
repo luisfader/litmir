@@ -4652,21 +4652,36 @@
    "name": "Lucrecia Schmidt",
    "langs": [
     "ru",
-    "es"
+    "es",
+    "it"
    ],
-   "role": "Pastelera alemana del tren fantasma.",
+   "role": "Pastelera alemana del tren fantasma; cocinera de Radio Fader y de las recetas de Marcella.",
    "novels": [
     "prizrachnyj-poezd",
-    "el-tren-fantasma"
+    "el-tren-fantasma",
+    "l-incubo-di-marcella"
    ],
    "localizations": {
     "ru": {
      "name": "Лукреция Шмидт",
-     "description": "Немецкая кондитер двадцати восьми лет в фартуке с пятнами какао. Удивительно устойчива к абсурду и на любую опасность отвечает кулинарными комментариями. Сестра Роберта."
+     "description": "Немецкая кондитер двадцати восьми лет в фартуке с пятнами какао. Удивительно устойчива к абсурду и на любую опасность отвечает кулинарными комментариями. Сестра Роберта.",
+     "images": [
+      "characters/img/lucrezia-schmidt-1.jpg"
+     ]
     },
     "es": {
      "name": "Lucrecia Schmidt",
-     "description": "La famosa pastelera alemana que desapareció el año pasado. Espera a Marcos con los brazos abiertos y, al final, se lleva el tren con Alessio."
+     "description": "La famosa pastelera alemana que desapareció el año pasado. Espera a Marcos con los brazos abiertos y, al final, se lleva el tren con Alessio.",
+     "images": [
+      "characters/img/lucrezia-schmidt-1.jpg"
+     ]
+    },
+    "it": {
+     "name": "Lucrezia Schmidt",
+     "description": "Pasticciera tedesca di ventotto anni, con il grembiule sempre macchiato di cacao. È sopravvissuta al treno fantasma e davanti a qualsiasi pericolo risponde con un commento di cucina. La domenica sera conduce «A tavola con Lucrezia» su Radio Fader e nelle «Ricette di Marcella» insegna, capitolo dopo capitolo, i piatti preferiti di Marcella.",
+     "images": [
+      "characters/img/lucrezia-schmidt-1.jpg"
+     ]
     }
    }
   },
