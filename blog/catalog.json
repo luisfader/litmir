@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "chto-takoe-sintezator",
+      "lang": "ru",
+      "title": "Что такое синтезатор и как на нём создавать музыку",
+      "date": "2026-12-14",
+      "excerpt": "Осциллятор, фильтр, огибающая ADSR и LFO: короткое и понятное введение в синтезатор. От первого Moog 1964 года до плагина в ноутбуке — и что послушать, чтобы понять, как из электрической волны рождается музыка."
+    },
+    {
       "slug": "que-es-radio-fader",
       "lang": "es",
       "title": "Qué es Radio Fader: la radio las 24 horas del universo de Fader",
@@ -189,7 +196,7 @@
       "lang": "ia",
       "title": "«Tu me ha attendite»: interview con Natalia, le violoncellista del sonios",
       "date": "2026-10-21",
-      "excerpt": "Illa non ha ankoraŭ arrivate al Nia Utopio. Natalia parla del sonios de Robert, de Katerina e del question: pote on salvar le mundo e le personas que on ama?",
+      "excerpt": "Illa non ha ankoraŭ arrivate al Nia Utopio. Natalia parla del sonios de Robert, de Katerina kaj de la question: pote on salvar le mondo e le personas que on ama?",
       "image": "novels/le-presentimento/cover.jpg"
     },
     {
@@ -267,7 +274,7 @@
     {
       "slug": "intervjuo-robert-fader-esperanto-kaj-utopio",
       "lang": "eo",
-      "title": "«Esperanto estas por mi lingvo de espero»: intervjuo kun Robert Fader",
+      "title": "«Esperanto è per me lingua di speranza»: intervjuo kun Robert Fader",
       "date": "2026-10-20",
       "excerpt": "Robert Fader rakontas kial li verkis La antaŭsenton en Esperanto, pri Volapuko en la romano, la konstruado de Utopio kaj la solidareco de esperantistoj, kiu iam savis lian vivon.",
       "image": "novels/la-antausento/cover.jpg"
@@ -329,7 +336,7 @@
     {
       "slug": "entrevista-misterio-de-los-fader",
       "lang": "es",
-      "title": "«El amor y la magia son inseparables»: entrevista con Luis Fader",
+      "title": "«El amor y la magia sono inseparables»: entrevista con Luis Fader",
       "date": "2026-10-20",
       "excerpt": "Luis Fader habla sobre Mendoza, Natalia y el desenlace de «El misterio de los Fader» en el anfiteatro Frank Romero Day.",
       "image": "blog/img/entrevista-misterio-de-los-fader.jpg"
