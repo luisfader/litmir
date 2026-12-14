@@ -46,7 +46,7 @@
       ]
     },
     {
-      "id": "marco", "icon": "👴", "name": "Marco", "short": "Marco", "kind": "person", "at": "01.md",
+      "id": "marco", "icon": "👴", "name": "Amedeo", "short": "Amedeo", "kind": "person", "at": "01.md",
       "what": "L'inventore del Risatomat, con la scala a rotelle e gli occhiali sempre sporchi di polvere. Sale sulla torre e conta le campane.",
       "secrets": [
         {"at": "03.md", "text": "Nella soffitta trova un libro antico: «Le regole del Gioco del Tempo». Ma la pagina più importante è strappata."},

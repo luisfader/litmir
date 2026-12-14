@@ -75,17 +75,17 @@
     {
       "id": "laboratorio",
       "icon": "🕯",
-      "name": "Il laboratorio di Marco",
+      "name": "Il laboratorio di Amedeo",
       "x": 860,
       "y": 300,
       "at": "03.md",
       "sub": "Il vecchio seminterrato del Risatomat, con una scala a rotelle",
-      "what": "Bussi tre colpi leggeri, uno forte, due leggeri. Qui Marco ha trovato nella soffitta il libro antico «Le regole del Gioco del Tempo», con la pagina più importante strappata.",
-      "who": "Marco, Franco e Chiara.",
+      "what": "Bussi tre colpi leggeri, uno forte, due leggeri. Qui Amedeo ha trovato nella soffitta il libro antico «Le regole del Gioco del Tempo», con la pagina più importante strappata.",
+      "who": "Amedeo, Franco e Chiara.",
       "secrets": [
         {
           "at": "09.md",
-          "text": "Marco costruisce qui la macchina per lucidare le campane: prima spruzza coriandoli, poi funziona benissimo."
+          "text": "Amedeo costruisce qui la macchina per lucidare le campane: prima spruzza coriandoli, poi funziona benissimo."
         }
       ]
     },
@@ -136,7 +136,7 @@
       "at": "05.md",
       "sub": "Il posto che la città ha dimenticato, oltre la periferia",
       "what": "Chiusa da cent'anni, con l'edera sulle colonne e l'orologio fermo sulle 13:00. Tra due manifesti antichi c'è una porta che non è mai esistita: un corridoio di fotografie racconta la Sinea di una volta.",
-      "who": "Franco, Chiara e Marco, più mille foto di una città grigia e poi felice.",
+      "who": "Franco, Chiara e Amedeo, più mille foto di una città grigia e poi felice.",
       "secrets": [
         {
           "at": "05.md",
@@ -157,7 +157,7 @@
       "at": "06.md",
       "sub": "Il posto dove Sinea custodisce la sua memoria",
       "what": "La signora Tempesta, con le sue tre penne nel taschino, apre qui i documenti sulla famiglia Zeno: il Maestro, il figlio Alfredo e il nipote partito settant'anni fa.",
-      "who": "La signora Tempesta, Franco, Chiara e Marco.",
+      "who": "La signora Tempesta, Franco, Chiara e Amedeo.",
       "secrets": [
         {
           "at": "09.md",

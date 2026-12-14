@@ -18,7 +18,7 @@ Franco, ora presidente, e Chiara, la sua vicepresidente, devono vincere dieci in
 
 ## Continuità
 
-Seguito diretto de **La città triste** (novels/la-citta-triste). Tornano Franco, Chiara, Marco, Luca il comico e Ottavio, il presidente cattivo diventato gelataio. La storia appartiene alla serie «Storie di Sinea».
+Seguito diretto de **La città triste** (novels/la-citta-triste). Tornano Franco, Chiara, Amedeo, Luca il comico e Ottavio, il presidente cattivo diventato gelataio. La storia appartiene alla serie «Storie di Sinea».
 
 ## Tema
 

@@ -1222,7 +1222,7 @@
   },
   {
    "id": "marco-inventore",
-   "name": "Marco (inventor)",
+   "name": "Amedeo (inventor)",
    "langs": [
     "it"
    ],
@@ -1232,7 +1232,7 @@
    ],
    "localizations": {
     "it": {
-     "name": "Marco",
+     "name": "Amedeo",
      "description": "Vecchio inventore ed ex collega di Franco, licenziato perché sorrideva troppo. Nel suo nascondiglio costruisce macchine strampalate per far ridere la gente."
     }
    }

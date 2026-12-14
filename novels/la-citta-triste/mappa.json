@@ -30,7 +30,7 @@
    "secrets": [
     {
      "at": "06.md",
-     "text": "Anche Marco lavorava qui. Lo hanno licenziato perché sorrideva troppo."
+     "text": "Anche Amedeo lavorava qui. Lo hanno licenziato perché sorrideva troppo."
     }
    ]
   },
@@ -99,13 +99,13 @@
   {
    "id": "laboratorio",
    "icon": "🕯",
-   "name": "Il laboratorio di Marco",
+   "name": "Il laboratorio di Amedeo",
    "x": 860,
    "y": 300,
    "at": "06.md",
    "sub": "Dietro una vecchia porta di legno, sotto terra",
    "what": "Si bussa in un modo strano: tre colpi leggeri, uno forte, due leggeri. Sotto c'è un seminterrato pieno di libri e oggetti strani. La polizia non lo conosce.",
-   "who": "Marco, un vecchio collega di Franco, Franco e Chiara.",
+   "who": "Amedeo, un vecchio collega di Franco, Franco e Chiara.",
    "secrets": [
     {
      "at": "07.md",
@@ -122,7 +122,7 @@
    "at": "08.md",
    "sub": "Il cuore di Sinea",
    "what": "Il presidente parla alla gente da un palco. Franco e Chiara arrivano in mezzo alla piazza con il Risatomat nello zaino.",
-   "who": "Franco, Chiara, Marco, il presidente e tutta la città.",
+   "who": "Franco, Chiara, Amedeo, il presidente e tutta la città.",
    "secrets": [
     {
      "at": "08.md",
