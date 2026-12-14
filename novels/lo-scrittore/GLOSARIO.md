@@ -1,6 +1,6 @@
 # Glosario — Lo scrittore
 
-Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
+Vocabulario de la novela por capítulos (nivel A2-B1). Italiano → Español.
 
 ## Capítulo 1 — L'incarico
 
@@ -13,34 +13,38 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | strano | extraño |
 | il paese | el pueblo |
 | credere | creer |
+| la strega | la bruja |
+| il drago | el dragón |
+| la bestia | la bestia |
 
-## Capítulo 2 — Il fornaio
+## Capítulo 2 — Il fornaio Bruno
 
 | Italiano | Español |
 |---|---|
 | il fornaio | el panadero |
 | il pane | el pan |
 | il negozio | la tienda |
-| la strega | la bruja |
 | volare | volar |
 | la finestra | la ventana |
 | il testimone | el testigo |
 | la parola | la palabra |
-| il biglietto | el papelito / la nota |
+| il biglietto | el papelito |
+| la notte | la noche |
+| la verità | la verdad |
 
-## Capítulo 3 — L'insegnante
+## Capítulo 3 — L'insegnante Rosa
 
 | Italiano | Español |
 |---|---|
 | l'insegnante | el/la profesor(a) |
 | la scuola | la escuela |
-| il drago | el dragón |
 | il cielo | el cielo |
 | la piazza | la plaza |
 | la paura | el miedo |
 | gridare | gritar |
+| la fantasia | la imaginación |
 
-## Capítulo 4 — Il pescatore
+## Capítulo 4 — Il pescatore Gianni
 
 | Italiano | Español |
 |---|---|
@@ -50,9 +54,10 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | il mostro | el monstruo |
 | l'acqua | el agua |
 | nuotare | nadar |
-| la bestia | la bestia |
+| la rete | la red |
+| il fondo | el fondo |
 
-## Capítulo 5 — Il farmacista
+## Capítulo 5 — Il farmacista Aldo
 
 | Italiano | Español |
 |---|---|
@@ -62,31 +67,33 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | la polvere | el polvo |
 | guarire | curar |
 | il rimedio | el remedio |
+| le orme | las huellas |
 
 ## Capítulo 6 — La signora Marta
 
 | Italiano | Español |
 |---|---|
 | il parco | el parque |
-| la panchina | el banco (de parque) |
+| la panchina | el banco |
 | la magia | la magia |
 | il segreto | el secreto |
 | la storia | la historia |
 | il nonno | el abuelo |
+| sussurrare | susurrar |
 
-## Capítulo 7 — Il bibliotecario
+## Capítulo 7 — Il bibliotecario Ottavio
 
 | Italiano | Español |
 |---|---|
 | la biblioteca | la biblioteca |
 | il libro | el libro |
-| il vecchio libro | el libro antiguo |
 | la pagina | la página |
-| la penna | la pluma / el bolígrafo |
+| la penna | la pluma |
 | la calligrafia | la caligrafía |
 | il castello | el castillo |
+| il racconto | el cuento |
 
-## Capítulo 8 — La confessione
+## Capítulo 8 — La confessione di Ernesto
 
 | Italiano | Español |
 |---|---|
@@ -104,14 +111,15 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 |---|---|
 | il lupo | el lobo |
 | saltare | saltar |
-| la foresta | el bosque |
+| la foresta / il bosco | el bosque |
 | la macchina | el coche |
 | la strada | la carretera |
 | scappare | escapar |
 | il cuore | el corazón |
-| il batticuore | el palpitación del corazón |
+| il batticuore | las palpitaciones |
+| inseguire | perseguir |
 
-## Capítulo 10 — Il castello
+## Capítulo 10 — Il castello e la trappola
 
 | Italiano | Español |
 |---|---|
@@ -120,9 +128,11 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | la prigione | la prisión |
 | la chiave | la llave |
 | la candela | la vela |
-| il muro | la muro / la pared |
+| il muro | el muro / la pared |
+| la trappola | la trampa |
+| prigioniero | prisionero |
 
-## Capítulo 11 — Morwenna
+## Capítulo 11 — Il trucco letterario
 
 | Italiano | Español |
 |---|---|
@@ -133,15 +143,17 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | la promessa | la promesa |
 | il finale | el final |
 | arrendersi | rendirse |
+| la lacrima | la lágrima |
 
-## Capítulo 12 — Il nonno
+## Capítulo 12 — Il nonno Aurelio
 
 | Italiano | Español |
 |---|---|
 | il nonno Aurelio | el abuelo Aurelio |
-| libero | libre |
+| libero / libera | libre |
 | parlare | hablar |
 | perdonare | perdonar |
+| il passato | el pasado |
 
 ## Capítulo 13 — Il bacio
 
@@ -150,8 +162,9 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | il bacio | el beso |
 | baciare | besar |
 | felice | feliz |
-| la notte | la noche |
 | le stelle | las estrellas |
+| la guancia | la mejilla |
+| il tramonto | el atardecer |
 
 ## Capítulo 14 — Il rifugio
 
@@ -160,17 +173,16 @@ Vocabulario de la novela, ordenado por capítulo (nivel A2-B1).
 | il rifugio | el refugio |
 | il sottosuolo | el subsuelo |
 | la città | la ciudad |
-| abitare | habitar / vivir |
+| abitare | vivir / habitar |
 | l'ultima pagina | la última página |
 | il futuro | el futuro |
+| insieme | juntos |
 
----
-
-## Frases útiles de la novela
+## Frases útiles
 
 | Italiano | Español |
 |---|---|
 | La penna del nonno è nel castello. | La pluma del abuelo está en el castillo. |
 | Dobbiamo parlare. | Tenemos que hablar. |
-| Credo a ogni parola. | Creo cada palabra. |
 | Andiamo! | ¡Vamos! |
+| Non avere paura. | No tengas miedo. |
