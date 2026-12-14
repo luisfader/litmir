@@ -14,6 +14,7 @@ Franco, ora presidente, e Chiara, la sua vicepresidente, devono vincere dieci in
 - **Capitolo 11**: test finale con soluzioni (appendice)
 - **Capitolo 12**: guida dei personaggi (appendice)
 - **mappa.json**: la mappa interattiva del Gioco del Tempo
+- **orologio.json**: «L'orologio del romanzo» (sezione `style: "clock"`): dodici ore, una per ogni personaggio o luogo che appare. Le lancette avanzano mentre si legge; al centro, la tredicesima campanella si apre con il capitolo 9
 
 ## Continuità
 

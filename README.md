@@ -32,6 +32,8 @@ Sección propia (`#/rasskazy`, «Рассказы» en ruso), en el menú latera
 
 **Ícono de ilustraciones (🖼):** en el índice de capítulos, los capítulos que tienen al menos una imagen llevan 🖼. Sale de `"img": true` en cada capítulo de `novels/catalog.json`, que se pone solo con `python3 tools/ilustraciones.py`. Correrlo cada vez que se agregan o quitan ilustraciones.
 
+**Sección «reloj» (`"style": "clock"`):** un JSON con `hours` (12 personajes o lugares: `icon`, `name`, `short`, `kind` person/place, `at`, `what`, `secrets`) y un `bell` opcional en el centro. Se abre en el orden de lectura, con la misma regla que el mapa; la aguja de las horas señala la última hora descubierta. Ejemplo: `novels/la-citta-triste-il-gioco-del-tempo/orologio.json`.
+
 Formato del texto: párrafos separados por una línea en blanco, `*cursiva*`, `**negrita**`, `***` para un cambio de escena. Para poner una música dentro de un capítulo: `!audio[Texto que va debajo](novels/<novela>/music/archivo.mp3)` en un párrafo propio; muestra un reproductor y, al darle play, pausa la banda sonora.
 
 Servicios de Meta (prohibida en Rusia): no nombrarlos en las novelas; usar los nombres inventados. Alfabeto latino: Guatsap (WhatsApp), Instadram (Instagram), Feisbut (Facebook). Cirílico: Гуатсап, Инстадрам, Фейсбут.
