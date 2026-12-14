@@ -1,188 +1,104 @@
-# Glosario — Lo scrittore
+# Lo scrittore — Glosario
 
-Vocabulario de la novela por capítulos (nivel A2-B1). Italiano → Español.
+*Vocabolario per lettori di livello A2-B1. Le parole sono elencate nell'ordine in cui appaiono nel romanzo.*
 
-## Capítulo 1 — L'incarico
+## Capitoli 1–3
 
-| Italiano | Español |
+| Italiano | Spiegazione semplice |
 |---|---|
-| l'incarico | el encargo |
-| il giornale | el periódico |
-| il direttore | el director |
-| la notizia | la noticia |
-| strano | extraño |
-| il paese | el pueblo |
-| credere | creer |
-| la strega | la bruja |
-| il drago | el dragón |
-| la bestia | la bestia |
+| il giornalista / la giornalista | chi lavora per un giornale e scrive articoli |
+| il direttore | il capo del giornale |
+| l'incarico (m.) | il lavoro che qualcuno ti chiede di fare |
+| il paese | qui: un piccolo paese, un villaggio |
+| strano | diverso dal normale, misterioso |
+| la creatura | un essere vivente, reale o magico |
+| la strega | donna con poteri magici |
+| il drago | grande animale magico che vola e sputa fuoco |
+| la bestia | animale grande, feroce e pericoloso |
+| il testimone | persona che ha visto qualcosa |
+| il panificio | il negozio dove si fa e si vende il pane |
+| il fornaio | chi fa il pane |
+| l'impasto (m.) | miscela di farina e acqua per fare il pane |
+| la farina | polvere bianca per fare pane e pasta |
+| raccontare | dire una storia |
 
-## Capítulo 2 — Il fornaio Bruno
+## Capitoli 4–6
 
-| Italiano | Español |
+| Italiano | Spiegazione semplice |
 |---|---|
-| il fornaio | el panadero |
-| il pane | el pan |
-| il negozio | la tienda |
-| volare | volar |
-| la finestra | la ventana |
-| il testimone | el testigo |
-| la parola | la palabra |
-| il biglietto | el papelito |
-| la notte | la noche |
-| la verità | la verdad |
+| la maestra | insegnante di scuola |
+| l'aula (f.) | la stanza dove si fa lezione |
+| il pescatore | chi pesca pesci per lavoro |
+| il lago | grande quantità di acqua circondata da terra |
+| il farmacista | chi vende medicine in farmacia |
+| la pozione | liquido magico con effetti speciali |
+| l'erba (f.) | pianta piccola, usata anche in medicina |
+| la parola | unità della lingua, scritta o detta |
+| il biglietto | qui: piccolo pezzo di carta con un messaggio |
+| la panchina | sedile di legno o ferro nel parco |
+| il parco | giardino pubblico in città |
+| la biblioteca | luogo pubblico dove si leggono e prendono in prestito libri |
+| il bibliotecario | chi lavora in biblioteca |
+| lo scaffale | mobile con ripiani per i libri |
 
-## Capítulo 3 — L'insegnante Rosa
+## Capitoli 7–9
 
-| Italiano | Español |
+| Italiano | Spiegazione semplice |
 |---|---|
-| l'insegnante | el/la profesor(a) |
-| la scuola | la escuela |
-| il cielo | el cielo |
-| la piazza | la plaza |
-| la paura | el miedo |
-| gridare | gritar |
-| la fantasia | la imaginación |
+| lo scrittore | chi scrive libri, romanzi, racconti |
+| la magia | potere soprannaturale |
+| nero | qui: magia nera = magia cattiva e pericolosa |
+| la pagina | foglio di un libro |
+| la penna | strumento per scrivere con l'inchiostro |
+| il nonno | il padre del padre o della madre |
+| la verità | ciò che è vero, non è una bugia |
+| il segreto | cosa che non si dice a nessuno |
+| confessare | dire la verità su qualcosa di nascosto |
+| la macchina | l'automobile |
+| la foresta | grande area con molti alberi |
+| il sentiero | strada piccola nel bosco o in montagna |
+| il lupo | animale selvatico simile a un cane |
+| saltare | muoversi con un salto, staccarsi da terra |
+| i lupi saltarini | i lupi magici del romanzo: saltano molto in alto |
+| la paura | sentimento quando c'è un pericolo |
+| fuggire | scappare via |
 
-## Capítulo 4 — Il pescatore Gianni
+## Capitoli 10–12
 
-| Italiano | Español |
+| Italiano | Spiegazione semplice |
 |---|---|
-| il pescatore | el pescador |
-| il lago | el lago |
-| la barca | la barca |
-| il mostro | el monstruo |
-| l'acqua | el agua |
-| nuotare | nadar |
-| la rete | la red |
-| il fondo | el fondo |
+| il castello | grande edificio antico con mura e torri |
+| la torre | costruzione alta e stretta |
+| la porta | apertura per entrare e uscire |
+| la prigione | luogo dove si tengono le persone chiuse |
+| prigioniero | persona che non può andare via |
+| il seme | qui: l'anello con una pietra blu; anche: parte della pianta da cui nasce una nuova pianta |
+| l'anello (m.) | gioiello per le dita |
+| la pietra | qui: pietra preziosa; anche: roccia piccola |
+| la gabbia | struttura che chiude dentro animali o persone |
+| la chiave | oggetto che apre una porta o una gabbia |
+| convincere | far cambiare idea a qualcuno |
+| il finale | la fine di una storia |
+| la promessa | dire che farai sicuramente una cosa |
+| arrendersi | smettere di combattere, accettare di perdere |
+| innamorarsi | iniziare ad amare qualcuno |
+| il bacio | quando due persone si baciano |
+| bacare (baciare) | toccare qualcuno con le labbra per amore |
 
-## Capítulo 5 — Il farmacista Aldo
+## Capitoli 13–14
 
-| Italiano | Español |
+| Italiano | Spiegazione semplice |
 |---|---|
-| il farmacista | el farmacéutico |
-| la medicina | la medicina |
-| la pozione | la poción |
-| la polvere | el polvo |
-| guarire | curar |
-| il rimedio | el remedio |
-| le orme | las huellas |
+| il rifugio | luogo sicuro dove si è protetti |
+| il sottosuolo | lo spazio sotto la terra |
+| nascondere | mettere qualcosa dove non si vede |
+| la notizia | informazione nuova, per esempio per un giornale |
+| l'articolo (m.) | testo scritto per un giornale |
+| la libertà | poter fare ciò che si vuole |
+| la pace | situazione senza guerra o lotta |
+| il finale felice | la fine buona di una storia |
+| vivere insieme | vivere nella stessa casa, come coppia o famiglia |
 
-## Capítulo 6 — La signora Marta
+---
 
-| Italiano | Español |
-|---|---|
-| il parco | el parque |
-| la panchina | el banco |
-| la magia | la magia |
-| il segreto | el secreto |
-| la storia | la historia |
-| il nonno | el abuelo |
-| sussurrare | susurrar |
-
-## Capítulo 7 — Il bibliotecario Ottavio
-
-| Italiano | Español |
-|---|---|
-| la biblioteca | la biblioteca |
-| il libro | el libro |
-| la pagina | la página |
-| la penna | la pluma |
-| la calligrafia | la caligrafía |
-| il castello | el castillo |
-| il racconto | el cuento |
-
-## Capítulo 8 — La confessione di Ernesto
-
-| Italiano | Español |
-|---|---|
-| lo scrittore | el escritor |
-| la confessione | la confesión |
-| la magia nera | la magia negra |
-| scrivere | escribir |
-| le parole | las palabras |
-| la vita | la vida |
-| perdere il controllo | perder el control |
-
-## Capítulo 9 — I lupi saltarini
-
-| Italiano | Español |
-|---|---|
-| il lupo | el lobo |
-| saltare | saltar |
-| la foresta / il bosco | el bosque |
-| la macchina | el coche |
-| la strada | la carretera |
-| scappare | escapar |
-| il cuore | el corazón |
-| il batticuore | las palpitaciones |
-| inseguire | perseguir |
-
-## Capítulo 10 — Il castello e la trappola
-
-| Italiano | Español |
-|---|---|
-| la torre | la torre |
-| la porta | la puerta |
-| la prigione | la prisión |
-| la chiave | la llave |
-| la candela | la vela |
-| il muro | el muro / la pared |
-| la trappola | la trampa |
-| prigioniero | prisionero |
-
-## Capítulo 11 — Il trucco letterario
-
-| Italiano | Español |
-|---|---|
-| l'anello | el anillo |
-| lo zaffiro | el zafiro |
-| il potere | el poder |
-| l'amore | el amor |
-| la promessa | la promesa |
-| il finale | el final |
-| arrendersi | rendirse |
-| la lacrima | la lágrima |
-
-## Capítulo 12 — Il nonno Aurelio
-
-| Italiano | Español |
-|---|---|
-| il nonno Aurelio | el abuelo Aurelio |
-| libero / libera | libre |
-| parlare | hablar |
-| perdonare | perdonar |
-| il passato | el pasado |
-
-## Capítulo 13 — Il bacio
-
-| Italiano | Español |
-|---|---|
-| il bacio | el beso |
-| baciare | besar |
-| felice | feliz |
-| le stelle | las estrellas |
-| la guancia | la mejilla |
-| il tramonto | el atardecer |
-
-## Capítulo 14 — Il rifugio
-
-| Italiano | Español |
-|---|---|
-| il rifugio | el refugio |
-| il sottosuolo | el subsuelo |
-| la città | la ciudad |
-| abitare | vivir / habitar |
-| l'ultima pagina | la última página |
-| il futuro | el futuro |
-| insieme | juntos |
-
-## Frases útiles
-
-| Italiano | Español |
-|---|---|
-| La penna del nonno è nel castello. | La pluma del abuelo está en el castillo. |
-| Dobbiamo parlare. | Tenemos que hablar. |
-| Andiamo! | ¡Vamos! |
-| Non avere paura. | No tengas miedo. |
+*Fine del glosario. Buona lettura!*
