@@ -20,6 +20,8 @@ Franco, ora presidente, e Chiara, la sua vicepresidente, devono vincere dieci in
 
 Seguito diretto de **La città triste** (novels/la-citta-triste). Tornano Franco, Chiara, Amedeo, Luca il comico e Ottavio, il presidente cattivo diventato gelataio. La storia appartiene alla serie «Storie di Sinea».
 
+**Nomi:** nella versione italiana l'inventore si chiama **Amedeo**; nella versione russa (Грустный город, Карнавал Синеи, Тайна в библиотеке) si chiama **Мартино**. È una scelta voluta: le versioni non devono essere un calco l'una dell'altra. Non unificare i nomi.
+
 ## Tema
 
 Il tempo è un regalo: si perde quando lo tieni solo per te, cresce quando lo condividi. E senza memoria non c'è felicità.
