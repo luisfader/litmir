@@ -2,8 +2,6 @@
 
 *24 oktobro 2026 · Esperanto · Intervjuo*
 
-![La Antaŭsento — romano de Robert Fader](novels/la-antausento/cover.jpg)
-
 **Kial verkisto, kiu jam laboras en pluraj lingvoj, ekinteresiĝas pri Esperanto?** En ĉi tiu intervjuo Robert Fader parolas pri sia unua renkonto kun la internacia lingvo, pri ĝia signifo por homaj rilatoj kaj pri la estonteco, kiun li deziras por ĝi.
 
 **— Kiel vi unuafoje malkovris Esperanton?**
