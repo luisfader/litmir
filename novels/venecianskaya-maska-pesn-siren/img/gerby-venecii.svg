@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="812" viewBox="0 0 800 812" role="img" aria-labelledby="tit desc" xml:lang="ru">
+<title id="tit">Четыре венецианских герба</title>
+<desc id="desc">Сравнение гербовых фигур. Дольфин — три золотых дельфина. Каппелло — шляпа переменных цветов. Чиконья — серебряный аист. Тьеполо — серебряный головной убор дожа.</desc>
+<defs>
+  <linearGradient id="azure" x2="0.85" y2="1"><stop stop-color="#215f9a"/><stop offset="1" stop-color="#103869"/></linearGradient>
+  <linearGradient id="silver" x2="0.28" y2="1"><stop stop-color="#ffffff"/><stop offset=".65" stop-color="#f4f4ed"/><stop offset="1" stop-color="#d2dee5"/></linearGradient>
+  <linearGradient id="gold" x2=".22" y2="1"><stop stop-color="#fff3ac"/><stop offset=".56" stop-color="#ffd36a"/><stop offset="1" stop-color="#e9a443"/></linearGradient>
+  <path id="shape" d="M-120 0H120V81Q120 197 0 257Q-120 197-120 81Z"/>
+  <g id="shield">
+    <use xlink:href="#shape" transform="translate(0 6)" fill="#d4c6a9"/>
+    <use xlink:href="#shape" fill="url(#azure)" stroke="#17304f" stroke-width="7"/>
+    <use xlink:href="#shape" fill="none" stroke="#f3cf86" stroke-width="2.8"/>
+  </g>
+  <g id="dolphin" stroke="#10355e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-106 22L-88 12C-87-7-63-22-32-24Q-17-37 12-29Q-1-26-3-19C26-14 40 1 61 5Q83 10 92-5Q96-14 88-26Q108-24 110-10Q120-22 135-19Q117-9 114 4C107 23 72 26 39 19C21 15 0 10-13 13L-33 28Q-43 30-34 13C-60 12-80 32-103 29Q-109 29-106 22Z" fill="url(#gold)" transform="scale(.86 1)"/>
+    <path d="M-81 19Q-54 5-33 4M-22 3Q10 1 31 12Q58 22 76 14M-49-9Q-57-2-47 4M-27 4L-29 12M-8 3L-12 13M80-6L88 2" fill="none" stroke-width="1.7"/>
+    <circle cx="-64" cy="-1" r="3" fill="#10355e" stroke="none"/>
+    <path d="M-54-12Q-39-21-19-19" fill="none" stroke="#fff5c3" stroke-width="3"/>
+  </g>
+  <g id="diamond" fill="#ac7c35"><path d="M0-12L4-4L12 0L4 4L0 12L-4 4L-12 0L-4-4Z"/></g>
+</defs>
+<rect width="800" height="812" fill="#fcf8ee"/>
+<g fill="none" stroke="#c7a86f" stroke-width="1.2">
+  <path d="M400 35V386M400 426V777M45 406H380M420 406H755"/>
+</g>
+<use xlink:href="#diamond" transform="translate(400 406)"/>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold" fill="#173454" text-anchor="middle">
+  <g transform="translate(202 47)">
+    <use xlink:href="#shield"/>
+    <use xlink:href="#dolphin" transform="translate(-10 49) scale(.91 1)"/>
+    <use xlink:href="#dolphin" transform="translate(-9 115) scale(.82 .94)"/>
+    <use xlink:href="#dolphin" transform="translate(-6 176) scale(.6 .8)"/>
+    <text y="315">Dolfin</text>
+  </g>
+  <g transform="translate(598 47)" stroke-linejoin="round">
+    <use xlink:href="#shield"/>
+    <path fill="url(#silver)" d="M-118 2H118V81Q118 96 115 110H-115Q-118 96-118 81Z"/>
+    <g stroke="#0a335c" stroke-width="2.5">
+      <path d="M-96 110Q-90 98-59 86L-48 53Q-46 33 0 34Q46 33 48 53L59 86Q90 98 96 110Z" fill="url(#azure)"/>
+      <path d="M-96 110H96C91 132 34 137 0 137C-34 137-91 132-96 110Z" fill="url(#silver)"/>
+      <path d="M-58 86Q0 103 58 86M-54 76Q0 93 54 76" stroke="#7097b0" fill="none"/>
+      <path d="M-39 57Q-35 45-6 44" stroke="#82a8ca" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g fill="#c9353b" stroke-linecap="round">
+      <path d="M-61 116C-56 134 53 160 43 181M61 116C56 134-53 160-43 181" fill="none" stroke="#520f28" stroke-width="8"/>
+      <path d="M-61 116C-56 134 53 160 43 181M61 116C56 134-53 160-43 181" fill="none" stroke="#ed4b43" stroke-width="5"/>
+      <path d="M-43 179L-53 199L-32 201Z M43 179L53 199L32 201Z" stroke="#942535" stroke-width="2" fill="#eb4441"/>
+      <circle cx="-43" cy="181" r="5" fill="#ff6154"/><circle cx="43" cy="181" r="5" fill="#ff6154"/>
+    </g>
+    <text y="315">Cappello</text>
+  </g>
+  <g transform="translate(202 445)" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#shield"/>
+    <g fill="url(#silver)" stroke="#123758" stroke-width="2.6">
+      <path d="M4 132L4 172L5 209L-12 216L4 214L18 217M-10 134L-17 172L-51 152L-61 155" fill="none" stroke="#eef5fb" stroke-width="6"/>
+      <path d="M-19 168Q-18 159-13 147M-61 154L-69 161M-55 153L-49 160" fill="none" stroke="#edf4f9" stroke-width="4"/>
+      <circle cx="-60" cy="170" r="13.2" fill="url(#silver)"/>
+      <path d="M-51 53L-88 67L-55 42L-46 44Z"/>
+      <path d="M-56 46C-55 22-18 23-19 46C-20 64-39 80-29 92C-2 82 24 79 42 100Q55 113 69 151L51 146L56 156L30 146Q20 155 2 153L-4 148Q-40 145-50 118C-61 91-35 65-39 52Q-42 50-56 54Z"/>
+      <path d="M-24 109Q-4 78 25 98Q39 107 56 142Q45 141 36 135L41 144Q31 142 23 137Q10 143-2 138Q-16 132-24 109Z" fill="#e1e9ed" stroke="#476583"/>
+      <path d="M-16 112Q-5 103 7 110Q17 118 26 132M-16 119Q-3 116 7 128M-1 99Q19 96 37 128M-43 110Q-38 126-26 128" stroke="#879fb4" stroke-width="2.4" fill="none"/>
+      <circle cx="-44" cy="40" r="3" fill="#173454" stroke="none"/>
+    </g>
+    <text y="315">Cicogna</text>
+  </g>
+  <g transform="translate(598 445)" stroke-linejoin="round">
+    <use xlink:href="#shield"/>
+    <g stroke="#0a3052" stroke-width="3">
+      <path d="M-80 135C-84 95-76 79-47 73C-20 68-4 70 27 48C45 35 59 29 69 30C63 50 66 64 74 87Q83 111 74 144Q25 157-80 135Z" fill="url(#silver)"/>
+      <path d="M-76 107Q-53 93-9 93Q52 92 65 37M-60 105Q-6 97 20 85Q46 74 61 47M58 67Q64 103 40 122" fill="none" stroke="#91a9bc" stroke-width="2.5"/>
+      <path d="M-82 123Q0 91 82 123L78 172Q0 145-78 172Z" fill="url(#silver)"/>
+      <path d="M-78 130Q0 100 78 130M-76 164Q0 137 76 164" fill="none" stroke="#819db5" stroke-width="2"/>
+      <path d="M-73 146L-60 130L-42 139L-26 122L-8 134L10 120L26 136L41 125L59 142L74 133M-73 138L-58 150L-42 134L-26 144L-8 127L10 141L26 128L41 145L59 132L74 149" fill="none" stroke="#6b8aa7" stroke-width="2.2"/>
+    </g>
+    <text y="315">Tiepolo</text>
+  </g>
+</g>
+</svg>
