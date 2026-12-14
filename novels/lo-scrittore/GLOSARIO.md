@@ -1,104 +1,316 @@
-# Lo scrittore — Glosario
+# Glosario — Lo scrittore
 
-*Vocabolario per lettori di livello A2-B1. Le parole sono elencate nell'ordine in cui appaiono nel romanzo.*
+Vocabulario de las 14 capítulos, ordenado alfabéticamente. Italiano → español.
 
-## Capitoli 1–3
+## A
 
-| Italiano | Spiegazione semplice |
-|---|---|
-| il giornalista / la giornalista | chi lavora per un giornale e scrive articoli |
-| il direttore | il capo del giornale |
-| l'incarico (m.) | il lavoro che qualcuno ti chiede di fare |
-| il paese | qui: un piccolo paese, un villaggio |
-| strano | diverso dal normale, misterioso |
-| la creatura | un essere vivente, reale o magico |
-| la strega | donna con poteri magici |
-| il drago | grande animale magico che vola e sputa fuoco |
-| la bestia | animale grande, feroce e pericoloso |
-| il testimone | persona che ha visto qualcosa |
-| il panificio | il negozio dove si fa e si vende il pane |
-| il fornaio | chi fa il pane |
-| l'impasto (m.) | miscela di farina e acqua per fare il pane |
-| la farina | polvere bianca per fare pane e pasta |
-| raccontare | dire una storia |
+- **a causa di** — a causa de, debido a
+- **accettare** — aceptar
+- **accorgersi (si accorge)** — darse cuenta
+- **affascinante** — fascinante, encantador
+- **albero (pl. alberi)** — árbol
+- **aldilà** — más allá
+- **avventura** — aventura
 
-## Capitoli 4–6
+## B
 
-| Italiano | Spiegazione semplice |
-|---|---|
-| la maestra | insegnante di scuola |
-| l'aula (f.) | la stanza dove si fa lezione |
-| il pescatore | chi pesca pesci per lavoro |
-| il lago | grande quantità di acqua circondata da terra |
-| il farmacista | chi vende medicine in farmacia |
-| la pozione | liquido magico con effetti speciali |
-| l'erba (f.) | pianta piccola, usata anche in medicina |
-| la parola | unità della lingua, scritta o detta |
-| il biglietto | qui: piccolo pezzo di carta con un messaggio |
-| la panchina | sedile di legno o ferro nel parco |
-| il parco | giardino pubblico in città |
-| la biblioteca | luogo pubblico dove si leggono e prendono in prestito libri |
-| il bibliotecario | chi lavora in biblioteca |
-| lo scaffale | mobile con ripiani per i libri |
+- **bastare (basta!)** — bastar (¡basta!)
+- **battere (il cuore batte)** — latir (el corazón late)
+- **bosco** — bosque
+- **brivido** — escalofrío
+- **bugia** — mentira
 
-## Capitoli 7–9
+## C
 
-| Italiano | Spiegazione semplice |
-|---|---|
-| lo scrittore | chi scrive libri, romanzi, racconti |
-| la magia | potere soprannaturale |
-| nero | qui: magia nera = magia cattiva e pericolosa |
-| la pagina | foglio di un libro |
-| la penna | strumento per scrivere con l'inchiostro |
-| il nonno | il padre del padre o della madre |
-| la verità | ciò che è vero, non è una bugia |
-| il segreto | cosa che non si dice a nessuno |
-| confessare | dire la verità su qualcosa di nascosto |
-| la macchina | l'automobile |
-| la foresta | grande area con molti alberi |
-| il sentiero | strada piccola nel bosco o in montagna |
-| il lupo | animale selvatico simile a un cane |
-| saltare | muoversi con un salto, staccarsi da terra |
-| i lupi saltarini | i lupi magici del romanzo: saltano molto in alto |
-| la paura | sentimento quando c'è un pericolo |
-| fuggire | scappare via |
+- **caccia** — caza
+- **caminetto** — chimenea
+- **camminare** — caminar
+- **candela** — vela
+- **cantare** — cantar
+- **castello** — castillo
+- **cattivo** — malo, malvado
+- **cavaliere** — caballero
+- **chiave** — llave
+- **chiedere (chiede)** — pedir, preguntar
+- **cielo** — cielo
+- **città** — ciudad
+- **coinquilino** — compañero de piso
+- **compagno** — compañero
+- **compiere** — cumplir, realizar
+- **confortare** — confortar
+- **consegna** — entrega, reparto
+- **coraggio** — valor, coraje
+- **correre (corre)** — correr
+- **creatura** — criatura
+- **crescere (cresciuto)** — crecer (crecido)
+- **cugino** — primo
 
-## Capitoli 10–12
+## D
 
-| Italiano | Spiegazione semplice |
-|---|---|
-| il castello | grande edificio antico con mura e torri |
-| la torre | costruzione alta e stretta |
-| la porta | apertura per entrare e uscire |
-| la prigione | luogo dove si tengono le persone chiuse |
-| prigioniero | persona che non può andare via |
-| il seme | qui: l'anello con una pietra blu; anche: parte della pianta da cui nasce una nuova pianta |
-| l'anello (m.) | gioiello per le dita |
-| la pietra | qui: pietra preziosa; anche: roccia piccola |
-| la gabbia | struttura che chiude dentro animali o persone |
-| la chiave | oggetto che apre una porta o una gabbia |
-| convincere | far cambiare idea a qualcuno |
-| il finale | la fine di una storia |
-| la promessa | dire che farai sicuramente una cosa |
-| arrendersi | smettere di combattere, accettare di perdere |
-| innamorarsi | iniziare ad amare qualcuno |
-| il bacio | quando due persone si baciano |
-| bacare (baciare) | toccare qualcuno con le labbra per amore |
+- **dare la caccia** — dar caza, perseguir
+- **davvero** — de verdad
+- **decidere (decide)** — decidir
+- **dentro** — dentro
+- **dentro a** — dentro de
+- **descrivere (descritto)** — describir (descrito)
+- **destino** — destino
+- **destra (a destra)** — derecha (a la derecha)
+- **di nuovo** — de nuevo
+- **dietro** — detrás
+- **dimenticare (dimenticato)** — olvidar (olvidado)
+- **dolce** — dulce
+- **domani** — mañana
+- **domanda** — pregunta
+- **dovere (deve)** — deber (debe)
+- **dubbio** — duda
 
-## Capitoli 13–14
+## E
 
-| Italiano | Spiegazione semplice |
-|---|---|
-| il rifugio | luogo sicuro dove si è protetti |
-| il sottosuolo | lo spazio sotto la terra |
-| nascondere | mettere qualcosa dove non si vede |
-| la notizia | informazione nuova, per esempio per un giornale |
-| l'articolo (m.) | testo scritto per un giornale |
-| la libertà | poter fare ciò che si vuole |
-| la pace | situazione senza guerra o lotta |
-| il finale felice | la fine buona di una storia |
-| vivere insieme | vivere nella stessa casa, come coppia o famiglia |
+- **entrare (entra)** — entrar
+- **entrambi** — ambos
+- **errore** — error
+- **esempio (per esempio)** — ejemplo (por ejemplo)
+- **essere (è, sono)** — ser/estar (es, son)
+
+## F
+
+- **facile** — fácil
+- **falò** — hoguera
+- **favola** — cuento (infantil), fábula
+- **fermo (restare fermo)** — quieto, parado (quedarse quieto)
+- **festa** — fiesta
+- **fiaba** — cuento de hadas
+- **fidarsi (non ti fidare)** — fiarse (no te fíes)
+- **finestra** — ventana
+- **forse** — quizás
+- **fortuna (fortunato)** — suerte (afortunado)
+- **forza** — fuerza
+- **fotografare (fotografa)** — fotografiar
+- **freddo** — frío
+- **fronte (sulla fronte)** — frente (en la frente)
+- **fuoco** — fuego
+
+## G
+
+- **gatto** — gato
+- **giallo** — amarillo; novela policíaca
+- **già** — ya
+- **giardino** — jardín
+- **giovane** — joven
+- **giornale** — periódico
+- **giornalista** — periodista
+- **giorno (tutti i giorni)** — día (todos los días)
+- **girare (gira)** — girar
+- **giù** — abajo
+- **giusto** — justo, correcto
+- **guanto** — guante
+- **guerra** — guerra
+
+## I
+
+- **idea** — idea
+- **ieri** — ayer
+- **improvviso (all'improvviso)** — repentino (de repente)
+- **incontrare (incontra)** — encontrar (a alguien)
+- **indizio** — pista, indicio
+- **inferno** — infierno
+- **informazione** — información
+- **inverno** — invierno
+- **insonnia** — insomnio
+- **intelligente** — inteligente
+- **invece** — en cambio, sin embargo
+- **isola** — isla
+
+## L
+
+- **lago** — lago
+- **lampo (come un lampo)** — relámpago (como un rayo)
+- **lanciarsi (si lancia)** — lanzarse
+- **latte** — leche
+- **lento** — lento
+- **letto** — cama
+- **libro** — libro
+- **libreria** — librería
+- **lontano** — lejos
+- **luce** — luz
+- **lupo (pl. lupi)** — lobo
+n
+- **lupi saltarini** — lobos saltarines
+
+## M
+
+- **mago** — mago
+- **male (avere male)** — mal, dolor (tener dolor)
+- **mano (in mano)** — mano (en la mano)
+- **mattina (la mattina)** — mañana (por la mañana)
+- **mente** — mente
+- **meraviglioso** — maravilloso
+- **metà** — mitad
+- **mettere (mette)** — poner
+- **miracolo** — milagro
+- **modo (in un certo modo)** — modo, manera (de cierta forma)
+- **mondo** — mundo
+- **montagna** — montaña
+- **morire (morto)** — morir (muerto)
+
+## N
+
+
+- **nascondere (nascosto)** — esconder (escondido)
+- **natura** — naturaleza
+- **necessario** — necesario
+- **nemico** — enemigo
+- ** notte** — noche
+- **notizia** — noticia
+- **nuovo (di nuovo)** — nuevo (de nuevo)
+
+## O
+
+- **occasione** — ocasión
+- **occhi (pl.)** — ojos
+- **odio** — odio
+- **ombra** — sombra
+- **ora (adesso)** — ahora
+- **ospedale** — hospital
+- **ostrogo** — desconcertante, extraño
+- **ottimo** — óptimo, muy bueno
+
+## P
+
+- **paese** — pueblo, país
+- **paura (aver paura)** — miedo (tener miedo)
+- **penna** — pluma (estilográfica)
+- **pensare (pensa)** — pensar
+- **pericolo (pericoloso)** — peligro (peligroso)
+- **pesce** — pescado
+- **petto** — pecho
+- **pianto (piangere)** — llanto (llorar)
+- **piede (a piedi)** — pie (a pie)
+- **piano (a piano piano)** — despacio (muy despacio)
+- **piazza** — plaza
+- **piove (piovere)** — llueve (llover)
+- **più** — más
+- **poco (un po')** — poco (un poco)
+- **poesia** — poesía
+- **profondo** — profundo
+- **promessa** — promesa
+- **prossimo** — próximo, siguiente
+
+## Q
+
+- **quadrato (quadrato d'oro)** — cuadrado (cuadrado de oro)
+- **quasi** — casi
+- **questione** — cuestión, asunto
+- **quieto** — quieto
+n
+## R
+
+- **raccontare (racconta)** — contar, relatar
+- **ragazza** — chica
+- **ragione (aver ragione)** — razón (tener razón)
+- **rapido** — rápido
+- **raccolta** — colección, recopilación
+- **restare (resta)** — quedar(se)
+- **ricco** — rico
+- **ricordo** — recuerdo
+- **ridere (ride)** — reír
+-- **risata** — risa
+- **rispondere (risponde)** — responder
+- **ritorno** — regreso
+- **rompere (rotto)** — romper (roto)
+- **rosso** — rojo
+- **rumore** — ruido
+- **russa (russa l'aria)** — susurra (susurra el aire)
+
+## S
+
+- **sacco** — saco
+- **salire (sale)** — subir
+-- **salvare (salva)** — salvar
+- **sangue** — sangre
+- **sapere (sa, non lo so)** — saber (sabe, no lo sé)
+- **scappare (scappa)** — escapar
+- **scavare (scava)** — cavar
+- **scelta** — elección
+- **scritto (scrivere)** — escrito (escribir)
+- **scrittore** — escritor
+- **scrivania** — escritorio
+- **secolo** — siglo
+- **sembrare (sembra)** — parecer (parece)
+- **senza** — sin
+- **serata** — velada, noche
+- **serra (serrare)** — invernadero (cerrar)
+- **servizio** — reportaje, servicio
+- **sogno** — sueño
+- **soldi** — dinero
+- **sole** — sol
+- **solitudine** — soledad
+- **soprattutto** — sobre todo
+- **sotto** — debajo, bajo
+- **spirito** — espíritu
+- **storia** — historia
+- **strega** — bruja
+- **strada** — calle, camino
+- **stretto** — estrecho, apretado
+- **stupendo** — estupendo
+- **succedere (succede)** — suceder, ocurrir
+
+## T
+
+- **tardi (troppo tardi)** — tarde (demasiado tarde)
+- **tariffa** — tarifa
+- **temere (teme)** — temer
+- **tempesta** — tormenta
+- **tempio** — templo
+- **tempo (tempo libero)** — tiempo (tiempo libre)
+- **terra** — tierra
+- **terrore** — terror
+- **tipografia** — imprenta
+- **toccare (tocca)** — tocar
+- **tornare (torna)** — volver
+- **trovare (trova)** — encontrar
+- **tutto (tutti)** — todo (todos)
+
+## U
+
+- **ufficio** — oficina
+- **ultima pagina** — última página
+- **uomo** — hombre
+- **urlo (urlare)** — grito (gritar)
+
+## V
+
+- **vecchio** — viejo
+- **vendere (vende)** — vender
+- **venire (viene)** — venir
+- **vento** — viento
+- **verità** — verdad
+- **verso** — hacia
+- **vicino (vicino a)** — cerca (cerca de)
+- **vittima** — víctima
+- **vita** — vida
+- **vivere (vive)** — vivir
+- **volare (vola)** — volar
+- **volere (vuole)** — querer
+- **volontà** — voluntad
+- **voce** — voz
+
+## Nombres propios y criaturas del relato
+
+- **Carla Sabatini** — la periodista protagonista
+- **Ernesto Vadi** — el escritor
+- **Morwenna** — la strega del castello
+- **Aurelio Vadi** — el abuelo de Ernesto, dueño original de la pluma
+- **Bruno** — el panadero
+- **Rosa** — la maestra
+- **Gianni** — el pescador
+- **Aldo** — el farmacéutico
+- **Marta** — la anciana del parque
+- **Ottavio** — el bibliotecario
+- **Sinea** — el pequeño pueblo donde ocurre todo
+-- **lupi saltarini** — "lobos saltarines", las criaturas que persiguen a Carla y Ernesto en el bosque
+- **La penna del nonno è nel castello** — "La pluma del abuelo está en el castillo", la frase formada por todas las pistas
 
 ---
 
-*Fine del glosario. Buona lettura!*
+*Fin del glosario de "Lo scrittore"*
