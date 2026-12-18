@@ -10,23 +10,28 @@
   "chapters": [
     {
       "file": "01.md",
-      "title": "La vetrina senza Natalia"
+      "title": "La vetrina senza Natalia",
+      "img": true
     },
     {
       "file": "02.md",
-      "title": "Il mazzo grande"
+      "title": "Il mazzo grande",
+      "img": true
     },
     {
       "file": "03.md",
-      "title": "Il Portico degli Specchi"
+      "title": "Il Portico degli Specchi",
+      "img": true
     },
     {
       "file": "04.md",
-      "title": "Le domande della volpe"
+      "title": "Le domande della volpe",
+      "img": true
     },
     {
       "file": "05.md",
-      "title": "La lista degli assenti"
+      "title": "La lista degli assenti",
+      "img": true
     },
     {
       "file": "06.md",
@@ -112,5 +117,6 @@
       "icon": "🗺",
       "style": "map"
     }
-  ]
+  ],
+  "cover": "novels/onde-d-amore-5/cover.jpg"
 }
