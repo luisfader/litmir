@@ -1,0 +1,60 @@
+{
+  "slug": "onde-d-amore-6",
+  "lang": "it",
+  "title": "Onde d'amore 6: Il ritrovarsi con sé stessa",
+  "author": "Roberto Fader",
+  "genre": "Fantasy urbano · Musica · Avventura",
+  "year": 2026,
+  "rating": "12+",
+  "description": "Settembre, sei mesi dopo la notte degli specchi. Natalia suona ogni mattina nel Caffè della Lanterna, si saluta ogni mattina con la vetrina, e la vita è piena. Poi, una mattina d'oro stanco, la vetrina non la fa sparire: la fa comparire due volte. Nel riflesso della strada c'è una donna identica a lei, ferma, che la aspetta con la mano sul vetro. Non è la Raccolta: è il contrario esatto di marzo. Alicia di Sinea gira il mazzo piccolo al contrario — il Mago capovolto, il Giudizio al rovescio, l'Imperatrice con la faccia di Natalia — e la risposta è una sola: qualcuno ha fatto un incantesimo puntato su di lei, con il suo nome scritto nella sabbia della Galleria e una data: il 2027. Il testimone del contratto del '68, il mediatore con la firma a forma di stella, ha costruito per cinquantotto anni duecentodiciassette cornici vuote: l'albergo di chi non si guarda mai. E alla custode nuova, quella che tiene la porta, la clausola di sabbia dice una frase sola: «Chi tiene la porta, la possiede.» Sesta parte di «Onde d'amore». Italiano facile, livello B1.",
+  "chapters": [
+    {
+      "file": "01.md",
+      "title": "Lo specchio che guarda"
+    },
+    {
+      "file": "02.md",
+      "title": "Il treno delle sette e dieci"
+    },
+    {
+      "file": "03.md",
+      "title": "Il mazzo piccolo"
+    },
+    {
+      "file": "04.md",
+      "title": "Il contratto del '68"
+    },
+    {
+      "file": "05.md",
+      "title": "La cinquantatreesima cornice"
+    },
+    {
+      "file": "06.md",
+      "title": "Chi ha firmato per te"
+    },
+    {
+      "file": "07.md",
+      "title": "La lettera allo specchio"
+    },
+    {
+      "file": "08.md",
+      "title": "Il richiamo del custode"
+    },
+    {
+      "file": "09.md",
+      "title": "Il ritratto di adesso"
+    },
+    {
+      "file": "10.md",
+      "title": "Il corridoio di settembre"
+    },
+    {
+      "file": "11.md",
+      "title": "La firma cancellata"
+    },
+    {
+      "file": "12.md",
+      "title": "La donna nella vetrina"
+    }
+  ]
+}
