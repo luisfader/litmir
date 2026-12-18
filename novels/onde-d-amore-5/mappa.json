@@ -46,7 +46,7 @@
    "secrets": [
      {"at": "03.md", "text": "La Raccolta prende solo chi ha smesso di guardarsi: la soglia sono sette anni. L'immagine di Natalia è la cinquantatreesima."},
      {"at": "06.md", "text": "Sopra il camino la fotografia del '68: la giovane Orsolina e il fratello Tomaso con le ciotole di vetro. Lui non tornò dalla pozzanghera."},
-     {"at": "10.md", "text": "L'anello del Komtur viene fuso in uno specchietto tondo da taschino: «un vetro alla volta. Piccolo. Da tasca.""}
+     {"at": "10.md", "text": "L'anello del Komtur viene fuso in uno specchietto tondo da taschino: «un vetro alla volta. Piccolo. Da tasca.»"}
    ]},
   {"id": "galleria", "icon": "🖼", "name": "La Galleria dei Ritratti", "x": 700, "y": 200, "at": "09.md",
    "sub": "Dietro il panno grigio, il corridoio di sabbia",
@@ -78,8 +78,8 @@
    "what": "L'ufficio della sindaca Ginevra Altieri: la parete di vetro coperta da un lenzuolo «per farvi lavorare comodi», i registri delle sparizioni, la macchina blu che oggi ha girato mezza regione.",
    "who": "La sindaca, David, Natalia, Alicia, la volpe, Teodoro.",
    "secrets": [
-     {"at": "05.md", "text": "I numeri della sindaca: sedici, nove, sette: il ritmo cresce. «Non è più la Raccolta classica: la Raccolta passa. Questo spazza.""},
-     {"at": "06.md", "text": "David riconosce la firma del vecchio cerchio sull'anello: «Non è un gioiello, è una licenza.""}
+     {"at": "05.md", "text": "I numeri della sindaca: sedici, nove, sette: il ritmo cresce. «Non è più la Raccolta classica: la Raccolta passa. Questo spazza.»"},
+     {"at": "06.md", "text": "David riconosce la firma del vecchio cerchio sull'anello: «Non è un gioiello, è una licenza.»"}
    ]},
   {"id": "strada", "icon": "🕯", "name": "La strada antica", "x": 380, "y": 470, "at": "06.md",
    "sub": "Da Sinea alle montagne, dietro i vigneti",
