@@ -1,27 +1,116 @@
 {
- "slug": "onde-d-amore-5",
- "lang": "it",
- "title": "Onde d'amore 5: Il reincontro con te stessa",
- "author": "Roberto Fader",
- "genre": "Fantasy urbano · Musica · Avventura",
- "year": 2026,
- "rating": "12+",
- "description": "Marzo, un anno dopo il concerto delle cinque città. Natalia vive ancora a Città del Nord e suona ogni mattina nel Caffè della Lanterna, e ogni nota è ancora una lettera per Luis, che ormai è musica. Poi, una mattina di sole freddo, la vetrina del caffè smette di farla comparire: dove dovrebbe esserci Natalia c'è solo il vetro, pulito e vuoto. Non è la sola: in tutta la regione gli specchi si svegliano con dentro il nulla.\nNatalia chiama la sua amica Alicia di Sinea, quella che legge le carte e non si sbaglia mai, ma dice sempre di sbagliare, per modestia. La Luna capovolta, gli Amanti capovolta, la Forza senza faccia: qualcuno ha fatto un incantesimo, e il suo nome è la Raccolta. Dietro un panno grigio, nella bottega della restauratrice di specchi Orsolina, si apre la Galleria dei Ritratti: il corridoio dove dormono le immagini di chi ha smesso di guardarsi.\nMa la Galleria si sta allungando ogni notte, e le nuove cornici sono troppe: Bartolomeo, un ragazzo di diciannove anni, nipote di un nonno che non si guardava mai, ha preso l'anello con la stella del Komtur e spalanca le porte delle persone che la porta non l'avevano nemmeno aperta. Per riprendersi la propria immagine serve la cosa più difficile del mondo: un ritratto vero di sé, fatto da sé. E una canzone. Quinta parte di «Onde d'amore».\nItaliano facile, livello B1.",
- "chapters": [
-  {"file": "01.md", "title": "La vetrina senza Natalia"},
-  {"file": "02.md", "title": "Il mazzo grande"},
-  {"file": "03.md", "title": "Il Portico degli Specchi"},
-  {"file": "04.md", "title": "Le domande della volpe"},
-  {"file": "05.md", "title": "La lista degli assenti"},
-  {"file": "06.md", "title": "Bartolomeo"},
-  {"file": "07.md", "title": "La cosa fatta a otto anni"},
-  {"file": "08.md", "title": "La Galleria dei Ritratti"},
-  {"file": "09.md", "title": "Il corridoio delle cornici"},
-  {"file": "10.md", "title": "La canzone del mio nome"},
-  {"file": "11.md", "title": "L'alba della Galleria"},
-  {"file": "12.md", "title": "La porta che resta"}
- ],
- "sections": [
-  {"file": "mappa.json", "title": "La mappa: la Galleria e le cinque città", "icon": "🗺", "style": "map"}
- ]
+  "slug": "onde-d-amore-5",
+  "lang": "it",
+  "title": "Onde d'amore 5: Il reincontro con te stessa",
+  "author": "Roberto Fader",
+  "genre": "Fantasy urbano · Musica · Avventura",
+  "year": 2026,
+  "rating": "12+",
+  "description": "Marzo, un anno dopo il concerto delle cinque città. Natalia vive a Città del Nord e suona ogni mattina nel Caffè della Lanterna, e ogni nota è ancora una lettera per Luis, che ormai è musica. Poi, una mattina di sole freddo, la vetrina del caffè smette di farla comparire: dove dovrebbe esserci Natalia c'è solo il vetro, pulito e vuoto. In tutta la regione gli specchi si svegliano con dentro il nulla. L'amica Alicia di Sinea gira le carte, e dietro un panno grigio, nella bottega della restauratrice di specchi Orsolina, si apre la Galleria dei Ritratti: il corridoio dove dormono le immagini di chi ha smesso di guardarsi. Per riprendersi la propria immagine serve la cosa più difficile del mondo: un ritratto vero di sé, fatto da sé. E una canzone.\nSei mesi dopo, a settembre, la vetrina fa il contrario: mostra Natalia due volte. Nel riflesso c'è una donna identica a lei, che la aspetta con la mano sul vetro. Qualcuno ha scritto il nome di Natalia nella sabbia della Galleria, accanto a una data: il 2027. È il testimone del contratto del '68, il Mago con la firma a forma di stella, che per cinquantotto anni ha preparato duecentodiciassette cornici vuote: l'albergo di chi non si guarda mai.\nQuinta parte di «Onde d'amore». Italiano facile, livello B1.",
+  "chapters": [
+    {
+      "file": "01.md",
+      "title": "La vetrina senza Natalia"
+    },
+    {
+      "file": "02.md",
+      "title": "Il mazzo grande"
+    },
+    {
+      "file": "03.md",
+      "title": "Il Portico degli Specchi"
+    },
+    {
+      "file": "04.md",
+      "title": "Le domande della volpe"
+    },
+    {
+      "file": "05.md",
+      "title": "La lista degli assenti"
+    },
+    {
+      "file": "06.md",
+      "title": "Bartolomeo"
+    },
+    {
+      "file": "07.md",
+      "title": "La cosa fatta a otto anni"
+    },
+    {
+      "file": "08.md",
+      "title": "La Galleria dei Ritratti"
+    },
+    {
+      "file": "09.md",
+      "title": "Il corridoio delle cornici"
+    },
+    {
+      "file": "10.md",
+      "title": "La canzone del mio nome"
+    },
+    {
+      "file": "11.md",
+      "title": "L'alba della Galleria"
+    },
+    {
+      "file": "12.md",
+      "title": "La porta che resta"
+    },
+    {
+      "file": "13.md",
+      "title": "Lo specchio che guarda"
+    },
+    {
+      "file": "14.md",
+      "title": "Il treno delle sette e dieci"
+    },
+    {
+      "file": "15.md",
+      "title": "Il mazzo piccolo"
+    },
+    {
+      "file": "16.md",
+      "title": "Il contratto del '68"
+    },
+    {
+      "file": "17.md",
+      "title": "La cinquantatreesima cornice"
+    },
+    {
+      "file": "18.md",
+      "title": "Chi ha firmato per te"
+    },
+    {
+      "file": "19.md",
+      "title": "La lettera allo specchio"
+    },
+    {
+      "file": "20.md",
+      "title": "Il richiamo del custode"
+    },
+    {
+      "file": "21.md",
+      "title": "Il ritratto di adesso"
+    },
+    {
+      "file": "22.md",
+      "title": "Il corridoio di settembre"
+    },
+    {
+      "file": "23.md",
+      "title": "La firma cancellata"
+    },
+    {
+      "file": "24.md",
+      "title": "La donna nella vetrina"
+    }
+  ],
+  "sections": [
+    {
+      "file": "mappa.json",
+      "title": "La mappa: la Galleria e le cinque città",
+      "icon": "🗺",
+      "style": "map"
+    }
+  ]
 }
