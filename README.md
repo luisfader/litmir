@@ -18,6 +18,10 @@ novels/catalog.json         lista de novelas, títulos, descripciones y capítul
 novels/<novela>/            un archivo .md por capítulo (01.md, 02.md, …)
 ```
 
+## Reseñas
+
+Una novela puede mostrar reseñas de lectores y otros autores: en `novels/catalog.json`, `"reviews": [{"text": "…", "author": "…", "date": "…"}]` (`author` y `date` son opcionales). En `text`, cada línea es un párrafo, y una línea entera entre comillas («…» o "…") se muestra como cita de la novela. En la página de la novela, junto a las estrellas, aparece «💬 1 отзыв» / «💬 1 reseña», que lleva a la sección «Отзывы» / «Reseñas» debajo del índice de capítulos. Ahora: «Женщина из лепестков» (1 reseña, diciembre de 2026).
+
 ## Relatos cortos
 
 Sección propia (`#/rasskazy`, «Рассказы» en ruso), en el menú lateral y anunciada en la portada. Un relato es una entrada normal de `novels/catalog.json` con `"short": true`: no aparece en la lista de novelas de la portada, sino en esa sección. Los textos de la sección están en `SHORTS_T` en `index.html`; por ahora solo existe en ruso. Para abrirla en otro idioma, añadir ese idioma a `SHORTS_T`.

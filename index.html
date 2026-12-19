@@ -231,6 +231,16 @@ html,body{overflow-anchor:none}
 .notice{font-family:var(--sans);font-size:14px;background:var(--accent-soft);border-radius:8px;padding:12px 14px;margin-bottom:24px}
 .notice a{color:var(--accent);font-weight:600;cursor:pointer}
 .saga{margin:28px 0 0;min-width:0}
+.reviews{margin:32px 0 0}
+.reviews h2{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+.review{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:18px 20px;margin:0 0 14px;box-shadow:var(--shadow)}
+.review p{margin:0 0 10px;font-size:16px;line-height:1.55}
+.review p:last-of-type{margin-bottom:0}
+.review blockquote{margin:6px 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--accent-soft);font-style:italic;color:var(--muted);font-size:16px;line-height:1.55}
+.review footer{border:0;padding:0;background:none;text-align:right;margin-top:12px;font-family:var(--sans);font-size:13px;color:var(--muted)}
+.review footer b{color:var(--ink,inherit);font-weight:600}
+.rev-link{font-family:var(--sans);font-size:13px;color:var(--accent);text-decoration:none;margin-left:6px}
+.rev-link:hover{text-decoration:underline}
 .novel > div{min-width:0}
 .saga h2{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .saga .row{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
@@ -2844,6 +2854,20 @@ function loginGate(back){
 }
 
 const SAGA_W = {vec:"Saga",ru:"Цикл", es:"Saga", it:"Saga", en:"Series", de:"Reihe", fr:"Saga", tr:"Seri", pt:"Saga", cs:"Série", pl:"Cykl", sr:"Серијал", eo:"Serio", isv:"Serija", vo:"Saga", ia:"Serie", ld:"Seria"};
+/* Отзывы на роман: n.reviews = [{text, author?, date?}] в catalog.json.
+   В text абзацы разделяются переводом строки; строка в кавычках («…» или "…") — цитата из романа. */
+const REV_T = {ru:["Отзывы","отзыв","отзыва","отзывов"], es:["Reseñas","reseña","reseñas","reseñas"], it:["Recensioni","recensione","recensioni","recensioni"], en:["Reviews","review","reviews","reviews"], pt:["Resenhas","resenha","resenhas","resenhas"], fr:["Avis","avis","avis","avis"]};
+const revT = l => REV_T[l] || REV_T.en;
+function revCount(n){ const k = (n.reviews || []).length, T = revT(n.lang);
+  if (n.lang === "ru") { const a = k % 10, b = k % 100; return k + " " + (a === 1 && b !== 11 ? T[1] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? T[2] : T[3]); }
+  return k + " " + (k === 1 ? T[1] : T[2]); }
+function reviewsHTML(n){
+  const R = (n.reviews || []).filter(r => r && r.text); if (!R.length) return "";
+  const para = line => /^\s*[«"“].+[»"”]\s*$/.test(line) ? `<blockquote>${esc(line.trim())}</blockquote>` : `<p>${esc(line.trim())}</p>`;
+  return `<section class="reviews" id="reviews"><h2>${esc(revT(n.lang)[0])}</h2>${R.map(r => `<article class="review">
+    ${r.text.split(/\n+/).filter(x => x.trim()).map(para).join("")}
+    ${r.author || r.date ? `<footer>— ${r.author ? `<b>${esc(r.author)}</b>` : ""}${r.author && r.date ? ", " : ""}${r.date ? esc(r.date) : ""}</footer>` : ""}</article>`).join("")}</section>`;
+}
 function sagaHTML(n){
   const all = catalog.series || [], bySlug = Object.fromEntries(catalog.novels.map(x => [x.slug, x]));
   const mine = new Set([n.slug, ...Object.values(n.translations || {})]);
@@ -2913,7 +2937,7 @@ function novelPage(n){
     <div>
       <h1>${esc(n.title)}</h1>
       <div class="by">${esc(author(n))}${n.genre ? " · " + esc(n.genre) : ""}${n.year ? " · " + esc(n.year) : ""}${n.study ? ` <span class="pill study">${esc(t("study"))}</span>` : ""}${n.wip ? ` <span class="pill wip">${esc(t("wip"))}</span>` : ` <span class="pill done">✓ ${esc(t("done"))}</span>`}${n.adult ? ' <span class="pill adult">18+</span>' : ""}${!n.adult && n.rating ? ` <span class="pill">${esc(n.rating)}</span>` : ""}</div>
-      ${n.stars ? `<div class="by">${starsHTML(n, true)} <small>${esc(STARS_T[n.lang] || STARS_T.en)}</small></div>` : ""}
+      ${n.stars || (n.reviews || []).length ? `<div class="by">${n.stars ? `${starsHTML(n, true)} <small>${esc(STARS_T[n.lang] || STARS_T.en)}</small>` : ""}${(n.reviews || []).length ? `<a class="rev-link" href="#reviews" onclick="document.getElementById('reviews').scrollIntoView({behavior:'smooth'});return false">💬 ${esc(revCount(n))}</a>` : ""}</div>` : ""}
       ${n.description ? `<div class="desc">${esc(n.description)}</div>` : ""}
       ${n.study ? `<div class="notice">📖 ${esc(t("studyNote"))}</div>` : ""}
       ${n.wip ? `<div class="notice">✎ ${esc(t("wipNote"))}</div>` : ""}
@@ -2930,6 +2954,7 @@ function novelPage(n){
       ${n.gamebook ? "" : `<div class="toc" data-auth-dep><h2>${esc(t("contents"))}</h2><ol>
         ${chs.map((c,i) => `<li class="${done.includes(i+1)?"done":""} ${c.label?"extra":""}"><a href="${chapterHref(n, i+1)}"><span class="n">${c.type === "quiz" ? "★" : c.label ? "·" : chapterNo(n, i+1)}</span><span>${esc(chapterTitle(n, c, chapterNo(n, i+1)))}${(()=>{const songs=(n.soundtrack||[]).filter(tk=>(tk.chapters||[]).includes(c.file)).map(tk=>tk.title);return songs.length?` <span class="note-mus" title="${esc(songs.join(" · "))}" aria-label="${esc(songs.join(", "))}">♪</span>`:"";})()}${c.img ? ` <span class="note-img" title="${esc(ILLUS_T[n.lang] || ILLUS_T.en)}" aria-label="${esc(ILLUS_T[n.lang] || ILLUS_T.en)}">🖼</span>` : ""}${(!signedIn() && chapterLocked(n, i+1)) || (pwLocked(n, i+1) && !pwOpen(n)) ? ' <span class="lock" aria-hidden="true">🔒</span>' : ""}</span></a></li>`).join("")}
       </ol></div>`}
+      ${reviewsHTML(n)}
       ${sagaHTML(n)}
     </div>
   </section>`;
