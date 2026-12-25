@@ -1,0 +1,125 @@
+{
+  "intro": "Chi gioca, e in che posizione? Scegli una partita e tocca una maglia. I nomi appaiono man mano che leggi il romanzo.",
+  "teams": {
+    "leoni": {"name": "I Leoni", "icon": "🦁", "c1": "#f2c230", "c2": "#1d1d1d", "ink": "#1d1d1d"},
+    "leonesse": {"name": "Le Leonesse", "icon": "🦁", "c1": "#f2c230", "c2": "#1d1d1d", "ink": "#1d1d1d"},
+    "aquile": {"name": "Le Aquile", "icon": "🦅", "c1": "#1f4fa8", "c2": "#c9d3e0", "ink": "#ffffff"},
+    "avversarie": {"name": "Le avversarie", "icon": "⚽", "c1": "#8a2b2b", "c2": "#e8d9c4", "ink": "#ffffff"},
+    "unita": {"name": "La Squadra Unita", "icon": "🤝", "c1": "#1f4fa8", "c2": "#f2c230", "ink": "#ffffff"},
+    "grigia": {"name": "La Macchina Grigia", "icon": "⚙️", "c1": "#6e7781", "c2": "#3a4047", "ink": "#ffffff"}
+  },
+  "people": {
+    "fabio": {"name": "Fabio", "icon": "🧤", "at": "01.md", "text": "Il portiere dei Leoni. È forte, agile e molto orgoglioso.", "notes": [
+      {"at": "06.md", "text": "Non vuole più fare il portiere. Crea una nuova squadra con Carla e le sue amiche: le Leonesse. Ora è l'allenatore."},
+      {"at": "14.md", "text": "Capisce che il Consiglio lo ha usato come un burattino. Propone l'alleanza con le Aquile."},
+      {"at": "17.md", "text": "Diventa direttore sportivo del Centro Polisportivo Invincibile, insieme a Maria."}]},
+    "stella": {"name": "Stella", "icon": "⭐", "at": "02.md", "text": "La sorella di Fabio. Entra nelle Aquile come riserva: dice di essere «una buona difensora».", "notes": [
+      {"at": "03.md", "text": "Maria scopre che è la sorella di Fabio. Stella smette di spiare e diventa una vera Aquila."},
+      {"at": "05.md", "text": "Nella rivincita segna il primo gol."},
+      {"at": "14.md", "text": "Nell'alleanza diventa la regista: vede i passaggi che le altre non vedono."},
+      {"at": "16.md", "text": "Si fa male alla caviglia, ma resta in campo e segna il 2-2."},
+      {"at": "17.md", "text": "Diventa l'allenatrice delle Aquile Unite."}]},
+    "maria": {"name": "Maria", "icon": "🦅", "at": "02.md", "text": "L'attaccante delle Aquile. È intelligente: capisce subito le persone.", "notes": [
+      {"at": "05.md", "text": "È la capitana. Il suo segreto: «Non è la forza. È la squadra.»"},
+      {"at": "08.md", "text": "Prepara una trappola per Fabio: il bacio al ristorante e la foto."},
+      {"at": "10.md", "text": "Vanessa dice che l'Interpol la cerca. Maria scappa."},
+      {"at": "12.md", "text": "Enrico le dice la verità: nessuna Interpol la cerca."},
+      {"at": "16.md", "text": "Al 119' ruba la palla a Kruger e segna il 3-2."},
+      {"at": "17.md", "text": "Diventa direttrice sportiva del Centro, insieme a Fabio."}]},
+    "sofia": {"name": "Sofia", "icon": "🦅", "at": "03.md", "text": "Un'Aquila, amica di Maria.", "notes": [
+      {"at": "04.md", "text": "Ride e dice a Francesca: «Brava! Sei fortissima!»"},
+      {"at": "14.md", "text": "È una delle Aquile più fedeli di Maria."}]},
+    "elena": {"name": "Elena", "icon": "🦅", "at": "03.md", "text": "Un'Aquila, amica di Maria. Con Sofia ascolta i sospetti di Maria su Stella.", "notes": [
+      {"at": "14.md", "text": "È una delle Aquile più fedeli di Maria."}]},
+    "giulia": {"name": "Giulia", "icon": "🦅", "at": "14.md", "text": "Una delle Aquile più fedeli di Maria. Va con lei al vecchio magazzino, la notte dell'alleanza."},
+    "francesca": {"name": "Francesca", "icon": "📸", "at": "04.md", "text": "La ragazza di Fabio. Entra nelle Aquile per spiare Stella.", "notes": [
+      {"at": "05.md", "text": "Decide di restare con le Aquile. Nella rivincita segna il secondo gol."},
+      {"at": "08.md", "text": "Scatta la foto del bacio tra Fabio e Maria."},
+      {"at": "10.md", "text": "Il suo nome è nella lista delle Leonesse: per questo arriva la squalifica."},
+      {"at": "14.md", "text": "Nell'alleanza è il perno della difesa."},
+      {"at": "17.md", "text": "Trova la sua vocazione: allena i bambini di 5 e 6 anni."}]},
+    "carla": {"name": "Carla", "icon": "⚡", "at": "06.md", "text": "L'ex ragazza di Fabio. Gioca nella sua nuova squadra e chiama anche le sue amiche.", "notes": [
+      {"at": "07.md", "text": "Veloce, forte, con un tiro micidiale. È l'arma segreta di Fabio e torna la sua ragazza."},
+      {"at": "09.md", "text": "Dopo la foto del bacio lascia Fabio e passa alle Aquile di Maria."},
+      {"at": "14.md", "text": "Scopre che Vanessa l'ha ingannata. Nell'alleanza è la punta più veloce."},
+      {"at": "16.md", "text": "Segna l'1-1 dalla fascia sinistra."},
+      {"at": "17.md", "text": "Torna con Fabio e diventa la stella delle Aquile Unite."}]},
+    "portiera": {"name": "La portiera", "icon": "🧤", "at": "07.md", "text": "La portiera della nuova squadra di Fabio. Il romanzo non dice il suo nome. Para tutto.", "notes": [
+      {"at": "16.md", "text": "Una ragazza alta e tranquilla delle Leonesse. Nella finale para quasi tutto."}]},
+    "vanessa": {"name": "Vanessa", "icon": "🕶", "at": "09.md", "text": "Una bugiarda professionista e una stratega. Fabio le chiede aiuto.", "notes": [
+      {"at": "10.md", "text": "È una hacker: ha cambiato la lista delle giocatrici."},
+      {"at": "12.md", "text": "Appartiene alla mafia del calcio."},
+      {"at": "13.md", "text": "È una «risolutrice» del Consiglio: il suo lavoro è dividere le squadre."},
+      {"at": "17.md", "text": "Il Consiglio crolla e Vanessa perde tutto."}]},
+    "enrico": {"name": "Enrico", "icon": "🎩", "at": "12.md", "text": "Un uomo elegante. Dice di essere un agente della Polizia Calcistica.", "notes": [
+      {"at": "13.md", "text": "Lavorava nella contabilità del Consiglio. Ha detto no ai loro affari sporchi e ora li combatte."},
+      {"at": "17.md", "text": "Diventa un consulente sportivo rispettato."}]},
+    "kruger": {"name": "Kruger", "icon": "⚙️", "at": "15.md", "text": "La capitana della squadra del Consiglio: alta e muscolosa.", "notes": [
+      {"at": "16.md", "text": "Al 10' segna l'1-0 di testa. Al 119' Maria le ruba la palla."}]},
+    "arbitro": {"name": "L'arbitro", "icon": "🟥", "at": "09.md", "text": "Ferma il gioco e grida: «Squalifica!»"},
+    "arbitro2": {"name": "L'arbitro del Consiglio", "icon": "🟨", "at": "15.md", "text": "Un uomo dalla faccia lunga e senza espressione. Lo ha scelto il Consiglio.", "notes": [
+      {"at": "16.md", "text": "Lascia correre anche i falli più duri."}]}
+  },
+  "matches": [
+    {"id": "m1", "at": "01.md", "title": "La prima sfida", "score": "1 – 5", "place": "Il campo di periferia",
+      "note": "Le Aquile sfidano i Leoni e vincono 5 a 1.",
+      "home": {"team": "leoni", "players": [{"who": "fabio", "slot": 0, "pos": "Portiere"}]},
+      "away": {"team": "aquile", "players": [
+        {"who": "maria", "slot": 9, "pos": "Attaccante"},
+        {"who": "sofia", "slot": 5, "pos": "Centrocampista"},
+        {"who": "elena", "slot": 7, "pos": "Centrocampista"},
+        {"who": "giulia", "slot": 2, "pos": "Difensora"}]}},
+    {"id": "m2", "at": "05.md", "title": "La rivincita", "score": "0 – 4", "place": "Il campo di periferia",
+      "note": "Stella e Francesca giocano con le Aquile. Fabio non ci crede.",
+      "home": {"team": "leoni", "players": [{"who": "fabio", "slot": 0, "pos": "Portiere"}]},
+      "away": {"team": "aquile", "players": [
+        {"who": "maria", "slot": 9, "pos": "Attaccante · capitana"},
+        {"who": "francesca", "slot": 8, "pos": "Attaccante esterna"},
+        {"who": "stella", "slot": 3, "pos": "Difensora"},
+        {"who": "sofia", "slot": 5, "pos": "Centrocampista"},
+        {"who": "elena", "slot": 7, "pos": "Centrocampista"},
+        {"who": "giulia", "slot": 2, "pos": "Difensora"}]}},
+    {"id": "m3", "at": "07.md", "title": "La vendetta dell'allenatore", "score": "3 – 0", "place": "Il campo pieno di spettatori",
+      "note": "Fabio non gioca più: allena la sua nuova squadra.",
+      "home": {"team": "leonesse", "players": [
+        {"who": "portiera", "slot": 0, "pos": "Portiera"},
+        {"who": "carla", "slot": 9, "pos": "Attaccante"}]},
+      "away": {"team": "aquile", "players": [
+        {"who": "maria", "slot": 9, "pos": "Attaccante · capitana"},
+        {"who": "francesca", "slot": 8, "pos": "Attaccante esterna"},
+        {"who": "stella", "slot": 3, "pos": "Difensora"},
+        {"who": "sofia", "slot": 5, "pos": "Centrocampista"},
+        {"who": "elena", "slot": 7, "pos": "Centrocampista"},
+        {"who": "giulia", "slot": 2, "pos": "Difensora"}]},
+      "bench": [{"who": "fabio", "pos": "Allenatore delle Leonesse"}]},
+    {"id": "m4", "at": "09.md", "title": "La partita della squalifica", "score": "Sospesa", "place": "Il campo",
+      "note": "Carla ora gioca con le Aquile. Fabio guarda dalla tribuna, con Vanessa.",
+      "home": {"team": "aquile", "players": [
+        {"who": "maria", "slot": 9, "pos": "Attaccante · capitana"},
+        {"who": "carla", "slot": 10, "pos": "Attaccante esterna"},
+        {"who": "francesca", "slot": 8, "pos": "Attaccante esterna · squalificata"},
+        {"who": "stella", "slot": 3, "pos": "Difensora"},
+        {"who": "sofia", "slot": 5, "pos": "Centrocampista"},
+        {"who": "elena", "slot": 7, "pos": "Centrocampista"},
+        {"who": "giulia", "slot": 2, "pos": "Difensora"}]},
+      "away": {"team": "avversarie", "players": []},
+      "stands": [{"who": "fabio", "pos": "In tribuna"}, {"who": "vanessa", "pos": "In tribuna"}],
+      "ref": [{"who": "arbitro", "pos": "Arbitro"}]},
+    {"id": "m5", "at": "15.md", "title": "La sfida finale", "score": "– : –", "scoreAt": [{"at": "16.md", "score": "3 – 2 d.t.s."}], "place": "Lo stadio comunale",
+      "note": "Aquile e Leonesse giocano insieme, in una sola squadra, contro la squadra del Consiglio.",
+      "home": {"team": "unita", "players": [
+        {"who": "portiera", "slot": 0, "pos": "Portiera", "at": "16.md"},
+        {"who": "francesca", "slot": 2, "pos": "Difensora centrale · perno della difesa"},
+        {"who": "giulia", "slot": 3, "pos": "Difensora"},
+        {"who": "sofia", "slot": 5, "pos": "Centrocampista"},
+        {"who": "stella", "slot": 6, "pos": "Regista"},
+        {"who": "elena", "slot": 7, "pos": "Centrocampista"},
+        {"who": "carla", "slot": 8, "pos": "Punta · fascia sinistra"},
+        {"who": "maria", "slot": 9, "pos": "Attaccante · capitana"}]},
+      "away": {"team": "grigia", "players": [
+        {"who": "kruger", "slot": 2, "pos": "Capitana · centrocampista e difensora centrale"}]},
+      "bench": [{"who": "fabio", "pos": "Allenatore"}, {"who": "enrico", "pos": "In panchina", "at": "16.md"}],
+      "stands": [{"who": "vanessa", "pos": "In tribuna d'onore"}],
+      "ref": [{"who": "arbitro2", "pos": "Arbitro"}]}
+  ]
+}

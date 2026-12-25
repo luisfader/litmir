@@ -1,0 +1,3466 @@
+{
+ "lang": "es",
+ "covers": [
+  "novels/ondas-de-amor/cover.jpg",
+  "novels/lluvia-de-meteoritos/cover-v2.jpg",
+  "novels/el-misterio-de-los-fader/cover.jpg",
+  "novels/operacion-londres/cover.jpg",
+  "novels/el-tren-fantasma/cover.jpg",
+  "novels/el-tren/cover-v2.jpg",
+  "novels/amor-en-el-cosmos/cover.jpg",
+  "novels/la-ciudad-secreta/cover.jpg",
+  "novels/la-corazonada/cover-v5.jpg",
+  "novels/la-corazonada-2/cover.jpg",
+  "novels/anomalia/cover.jpg",
+  "novels/la-chica-del-retrato/cover.jpg",
+  "novels/el-impostor/cover.jpg",
+  "novels/las-coordenadas-del-amor/cover.jpg"
+ ],
+ "pool": [
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Arquitecto argentino elegante que dibuja los muros de la Utopía Turquesa. Ambicioso, sensible y celoso, compite con Robert. En La Corazonada 2 funda su propia fortaleza, El Refugio, en una represa del Cañón Negro, y termina compartiendo su vida con las dos…",
+   "options": [
+    "Alejandro",
+    "Elena",
+    "Adolfo",
+    "Luis"
+   ],
+   "answer": 3,
+   "why": "Es Luis, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mendocino que vive en Moscú, profesor de idiomas y dibujante. Se hace rico de golpe —y no quiere decir cómo— y lleva a Natalia a Mendoza. Allí descubre la maldición de los Fader, vence al chamán Lautaro, hereda la inmortalidad de su tatarabuelo Karl y,…",
+   "options": [
+    "Carlita Martínez",
+    "Marina",
+    "Luis",
+    "Vika"
+   ],
+   "answer": 2,
+   "why": "Es Luis, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Tras dos años de invierno nuclear sale de su búnker y recorre en su vieja motocicleta un mundo en ruinas. Funda la Utopía Turquesa, una fortaleza donde vivir sin amos ni miedo.",
+   "options": [
+    "Cedric Thorne",
+    "Tatiana",
+    "Robert",
+    "Leonardo Circuito"
+   ],
+   "answer": 2,
+   "why": "Es Robert, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Violinista antes de la guerra, que mira el paisaje como si fuera un lienzo en blanco. Su coraje guía a Nuestra Utopía. En La Corazonada 2 cambia el violín por un violonchelo, desafía a duelo a la médica y acaba sellando con ella un pacto inesperado.",
+   "options": [
+    "Mónica",
+    "Natalia",
+    "Edward Haskell",
+    "Marina"
+   ],
+   "answer": 1,
+   "why": "Es Natalia, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "De trenzas oscuras y sonrisa feroz: la pasión de Nuestra Utopía.",
+   "options": [
+    "Martín",
+    "Adolfo",
+    "Sasha",
+    "El Emisario"
+   ],
+   "answer": 2,
+   "why": "Es Sasha, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Pasajero con una tableta que muestra el mapa luminoso de los vagones. Al final se lleva el tren fantasma con Lucrecia.",
+   "options": [
+    "Lucrecia Schmidt",
+    "Florencia",
+    "Cedric Thorne",
+    "Alessio"
+   ],
+   "answer": 3,
+   "why": "Es Alessio, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Detective de 35 años de Sinea que investiga la desaparición de Alicia en el tren fantasma. Después, de vacaciones en Mendoza «sin rieles», presencia la noche de la Vendimia y en una entrevista resume el caso Fader en una servilleta.",
+   "options": [
+    "Dmitri",
+    "Marcos",
+    "Natalia, la médica",
+    "Mayor Kessler"
+   ],
+   "answer": 1,
+   "why": "Es Marcos, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mujer desaparecida cuya búsqueda pone en marcha el misterio del tren.",
+   "options": [
+    "El Polaco",
+    "Edward Haskell",
+    "Tatiana",
+    "Alicia"
+   ],
+   "answer": 3,
+   "why": "Es Alicia, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Joven curioso que descubre los secretos de una ciudad extraordinaria.",
+   "options": [
+    "Martín",
+    "Fernando Fader",
+    "Antu",
+    "Mirna"
+   ],
+   "answer": 0,
+   "why": "Es Martín, de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mujer enigmática vinculada con los secretos de la ciudad.",
+   "options": [
+    "Irina",
+    "Marina",
+    "Valeria",
+    "Vika"
+   ],
+   "answer": 1,
+   "why": "Es Marina, de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Figura central del misterio de La chica del retrato.",
+   "options": [
+    "Tatiana",
+    "El Emisario",
+    "Kennet",
+    "Valeria"
+   ],
+   "answer": 0,
+   "why": "Es Tatiana, de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mujer misteriosa que Alejandro encuentra en un templo del bosque: enciende el fuego sin leña ni chispa y guarda un saber antiguo.",
+   "options": [
+    "Tatiana",
+    "Juan Carlos",
+    "Nadezhda",
+    "Mónica"
+   ],
+   "answer": 2,
+   "why": "Es Nadezhda, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "La fuerza de Nuestra Utopía: herido en la expedición, vuelve con los ladrillos turquesa para la fortaleza.",
+   "options": [
+    "Elena",
+    "Cedric Thorne",
+    "Nahuel Kallfü",
+    "Kennet"
+   ],
+   "answer": 3,
+   "why": "Es Kennet, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "De serenidad reconfortante; pone el arte en la vida de la fortaleza.",
+   "options": [
+    "Oxana",
+    "Mayor Kessler",
+    "Doña Destino",
+    "El Emisario"
+   ],
+   "answer": 0,
+   "why": "Es Oxana, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "El ingenio de la fortaleza: trabaja en las baterías solares y en la defensa.",
+   "options": [
+    "Marina",
+    "Julián",
+    "Antu",
+    "Dima"
+   ],
+   "answer": 3,
+   "why": "Es Dima, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "La esposa de Robert, médica, que despierta y lo abraza al final. En La Corazonada 2 se casa con Luis, huye a Viktoria tras la firma del tratado y vuelve para salvarle la vida a la luz de una linterna.",
+   "options": [
+    "Natalia, la médica",
+    "Martín",
+    "Marina",
+    "Andrés Cortés"
+   ],
+   "answer": 0,
+   "why": "Es Natalia, la médica, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Padre de Luis y bisnieto del inmortal Karl Fader. Compra una finca en Luján para hacer vino, encuentra en la acequia el maletín del hidromiel y le pega una trompada a su hermano Adolfo. En la Vendimia su hijo lo nombra presidente de la Nación con la nueva…",
+   "options": [
+    "Igor",
+    "Carlos",
+    "Sergio",
+    "Natalia"
+   ],
+   "answer": 2,
+   "why": "Es Sergio, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Moscovita de Jóvrino, diseñadora gráfica y dibujante, esposa de Luis. Llega a Mendoza a conocer los viñedos y esa misma noche termina coronada reina de la Vendimia de Capital. Gana una batalla de rap, le hace una llave a María Silvana Roca y renuncia a la…",
+   "options": [
+    "Antu",
+    "El tío Cacho",
+    "Natalia",
+    "Marina"
+   ],
+   "answer": 2,
+   "why": "Es Natalia, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Escéptico y práctico: cree que contra el armamento enemigo solo queda la retirada.",
+   "options": [
+    "Martín",
+    "Antu",
+    "Kennet",
+    "Adolfo"
+   ],
+   "answer": 0,
+   "why": "Es Martín, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Esposa de Sergio. Recibe a Luis y Natalia con asado, mate y milanesas, le enseña a Natalia a cebar mate y le dice «hija». En la noche de la Vendimia se esconde detrás de una columna sin perderse nada, y como primera dama revisa cada decreto antes de que…",
+   "options": [
+    "Mónica",
+    "El Polaco",
+    "Daniel",
+    "Domingo Castro (Kurüf)"
+   ],
+   "answer": 0,
+   "why": "Es Mónica, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Uno de los tres parlamentarios que, con Robert y Martín, van a hablar con los salvajes.",
+   "options": [
+    "Heinrich",
+    "Zmey Gorynych",
+    "Alexey",
+    "Cedric Thorne"
+   ],
+   "answer": 2,
+   "why": "Es Alexey, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Vecino rico del barrio Dalvian, conocido entre los mapuches como Kurüf, «Jaguar». Recibe de Karl el maletín con el mapa del tesoro, guía la excavación en las ruinas de Cacheuta y termina traicionado y esposado. Karl lo llama «mapuche trucho».",
+   "options": [
+    "Elena",
+    "Don Ernesto",
+    "Domingo Castro (Kurüf)",
+    "Svetlana"
+   ],
+   "answer": 2,
+   "why": "Es Domingo Castro (Kurüf), de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "La famosa pastelera alemana que desapareció el año pasado. Espera a Marcos con los brazos abiertos y, al final, se lleva el tren con Alessio.",
+   "options": [
+    "Sofía",
+    "Dmitri",
+    "Juan Carlos",
+    "Lucrecia Schmidt"
+   ],
+   "answer": 3,
+   "why": "Es Lucrecia Schmidt, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Tiene cuarenta años y lleva más de veinte casada con Felipe. Estudia español en la clase de Luciano, trabaja en la radio con Sasha y, mientras cae la lluvia de meteoritos, se atreve por fin a decidir su propia vida.",
+   "options": [
+    "Mirna",
+    "Edward Haskell",
+    "Elena",
+    "Karl Fader"
+   ],
+   "answer": 2,
+   "why": "Es Elena, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Coronel autoritario y marido de Elena. Exige un respeto que nunca se ganó y, al perderla, termina escondido entre los árboles.",
+   "options": [
+    "Felipe",
+    "Mayor Kessler",
+    "Julián",
+    "Adolfo"
+   ],
+   "answer": 0,
+   "why": "Es Felipe, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Joven extranjero y profesor de español de Elena, que no es quien dice ser. Conduce un Lada, tiene una hermana, Micaela, y quiere que Sinea enfrente su propia verdad.",
+   "options": [
+    "Dima",
+    "Lautaro",
+    "Damián Roca",
+    "Luciano Ferrer"
+   ],
+   "answer": 3,
+   "why": "Es Luciano Ferrer, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Compañera de clase de Elena que coquetea con Luciano y, por celos, ayuda a investigarlo. Hermana de Sasha.",
+   "options": [
+    "Su Señoría Casimiro Condena",
+    "Elena",
+    "Mauro",
+    "Svetlana"
+   ],
+   "answer": 3,
+   "why": "Es Svetlana, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hermana de Svetlana y compañera de Elena en la clase de español y en la radio.",
+   "options": [
+    "Edward Haskell",
+    "Sasha",
+    "Luis",
+    "Natalia, la médica"
+   ],
+   "answer": 1,
+   "why": "Es Sasha, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Aliado de Luciano que roba del cráter una semilla cristalina que late con luz ámbar.",
+   "options": [
+    "Dmitri",
+    "Tatiana",
+    "Sasha",
+    "Vika"
+   ],
+   "answer": 0,
+   "why": "Es Dmitri, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hermana menor de Luciano, que no lo veía desde hacía meses.",
+   "options": [
+    "Igor",
+    "Micaela",
+    "Lucrecia Schmidt",
+    "Iván"
+   ],
+   "answer": 1,
+   "why": "Es Micaela, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mendocina, prima de Luis Fader. La dejan plantada en una cita de una app el día en que anuncian una «anomalía magnética», y un zorro de madera tallado por Mauro la lleva por portales de Jujuy a Iguazú y Puente del Inca. Promete acordarse por los dos. En la…",
+   "options": [
+    "Julieta",
+    "Nahuel Kallfü",
+    "Natalia, la médica",
+    "Carlos"
+   ],
+   "answer": 0,
+   "why": "Es Julieta, de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Artesano de un pequeño taller que le regala a Julieta un zorro de madera tallado. Pelo oscuro, ojos verdes y un delantal manchado de pintura.",
+   "options": [
+    "Mauro",
+    "Nadezhda",
+    "Dima",
+    "Domingo Castro (Kurüf)"
+   ],
+   "answer": 0,
+   "why": "Es Mauro, de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Tío entrañable y un poco desastre, que aparece con una heladerita, chorizos de origen dudoso y el pañuelo de los espejos.",
+   "options": [
+    "Elena",
+    "Lautaro",
+    "Clara",
+    "El tío Cacho"
+   ],
+   "answer": 3,
+   "why": "Es El tío Cacho, de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Subsecretario del Ministerio que persigue la anomalía con megáfono, campera blanca y agentes con chaleco.",
+   "options": [
+    "Domingo Castro (Kurüf)",
+    "Rodrigo Echeverría Paz",
+    "Sasha",
+    "Carmela"
+   ],
+   "answer": 1,
+   "why": "Es Rodrigo Echeverría Paz, de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Un pingüino con carácter que persigue a Mauro por la playa.",
+   "options": [
+    "Clara",
+    "Don Ernesto",
+    "Vika",
+    "Sofía"
+   ],
+   "answer": 1,
+   "why": "Es Don Ernesto, de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Agente de policía que investiga los ataques informáticos y protege a Tatiana.",
+   "options": [
+    "Mirna",
+    "Rivera",
+    "Carlita Martínez",
+    "Carmela"
+   ],
+   "answer": 1,
+   "why": "Es Rivera, de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Amiga de muchos años de Tatiana que, por envidia y soledad, está detrás de los ataques con su retrato.",
+   "options": [
+    "Don Ernesto",
+    "Damián Roca",
+    "Irina",
+    "Dmitri"
+   ],
+   "answer": 2,
+   "why": "Es Irina, de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Estudiante de programación del grupo de amigos de Tatiana, que al final la invita a tomar un café.",
+   "options": [
+    "Sasha",
+    "Iván",
+    "Zmey Gorynych",
+    "Daniel"
+   ],
+   "answer": 1,
+   "why": "Es Iván, de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Joven de Sinea que lee su horóscopo cada mañana en la app Destino y rechaza a Leonardo porque así lo mandan los planetas.",
+   "options": [
+    "Igor",
+    "Marco",
+    "Vika",
+    "Sofía"
+   ],
+   "answer": 3,
+   "why": "Es Sofía, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Le pide matrimonio a Sofía con una caja de anillos que pasa de mano en mano. Hermano de Daniel, sin saber que los dos salen con la misma chica.",
+   "options": [
+    "Micaela",
+    "Rodrigo Echeverría Paz",
+    "Leonardo",
+    "El zorro"
+   ],
+   "answer": 2,
+   "why": "Es Leonardo, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hermano de Leonardo, famoso por contar los peores chistes del mundo. Termina casado con Valeria.",
+   "options": [
+    "Luis",
+    "Igor",
+    "Lautaro",
+    "Daniel"
+   ],
+   "answer": 3,
+   "why": "Es Daniel, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Camarero enamorado de Florencia, a la que le gustan las cosas caras.",
+   "options": [
+    "Juan Carlos",
+    "Micaela",
+    "Lautaro",
+    "María Silvana Roca"
+   ],
+   "answer": 0,
+   "why": "Es Juan Carlos, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Novia de Juan Carlos, que por fin entiende que el amor vale más que el dinero.",
+   "options": [
+    "Kennet",
+    "Florencia",
+    "Adolfo",
+    "Carlos"
+   ],
+   "answer": 1,
+   "why": "Es Florencia, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Descubre el secreto de la app Destino, los horóscopos falsos y a la verdadera alcaldesa encerrada en el sótano. Se enamora de los chistes malos de Daniel.",
+   "options": [
+    "Felipe",
+    "Elena",
+    "Mónica",
+    "Valeria"
+   ],
+   "answer": 3,
+   "why": "Es Valeria, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Falso experto en «cortejo profesional», cuyo verdadero nombre es Aníbal Benítez. Huye de Sinea en moto con su puercoespín Púas.",
+   "options": [
+    "Igor",
+    "Andrés Cortés",
+    "El zorro",
+    "Domingo Castro (Kurüf)"
+   ],
+   "answer": 1,
+   "why": "Es Andrés Cortés, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Villana de sonrisa fría que controla la app de horóscopos y quiere que el futuro de Sinea le pertenezca.",
+   "options": [
+    "Robert",
+    "Doña Destino",
+    "Dima",
+    "Natalia"
+   ],
+   "answer": 1,
+   "why": "Es Doña Destino, de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Arqueólogo que busca El Dorado en el corazón del bosque, como antes lo buscó su padre. Encuentra una brújula con las letras E, S, C, R y a Nadezhda.",
+   "options": [
+    "Sasha",
+    "Alejandro",
+    "Irina",
+    "Mauro"
+   ],
+   "answer": 1,
+   "why": "Es Alejandro, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Experta en mapas y lenguas antiguas de la expedición, que levanta el cristal durante la batalla.",
+   "options": [
+    "Doña Destino",
+    "Iván",
+    "Lucía",
+    "Carmela"
+   ],
+   "answer": 2,
+   "why": "Es Lucía, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Ayudante joven y curioso que lo pregunta todo.",
+   "options": [
+    "Zmey Gorynych",
+    "Matías",
+    "Julián",
+    "Clara"
+   ],
+   "answer": 1,
+   "why": "Es Matías, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Cazador de tesoros que se une a la expedición como guía y solo piensa en el oro.",
+   "options": [
+    "Lucrecia Schmidt",
+    "Tadeo",
+    "Mirna",
+    "Igor"
+   ],
+   "answer": 3,
+   "why": "Es Igor, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Dragón de las leyendas eslavas, guardián del conflicto entre la codicia y el desinterés.",
+   "options": [
+    "Lucrecia Schmidt",
+    "Zmey Gorynych",
+    "Luciano Ferrer",
+    "Luis"
+   ],
+   "answer": 1,
+   "why": "Es Zmey Gorynych, de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Siempre con sus cuadernos listos: guarda la memoria fundacional de Nuestra Utopía.",
+   "options": [
+    "Mayor Kessler",
+    "Martín",
+    "Vika",
+    "Doña Destino"
+   ],
+   "answer": 2,
+   "why": "Es Vika, de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Nacido en Hamburgo en 1846, tatarabuelo de Luis y en algunos círculos «el hechicero alemán». Fue el ingeniero Carlos Fader de la usina de Cacheuta, vendió hidromiel en el París de la Comuna y, chantajeado, se lo dio a Roca. Maldito con la vida eterna, pasa…",
+   "options": [
+    "Dmitri",
+    "Rivera",
+    "Leonardo",
+    "Karl Fader"
+   ],
+   "answer": 3,
+   "why": "Es Karl Fader, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hermano de Karl, inmortal como él: el hombre elegante de guantes negros que cambia maletines en museos y parques. Saca a Adolfo de la cárcel con un pasaje a Alemania y, cuando todo termina, se ocupa del asado.",
+   "options": [
+    "Sasha",
+    "Heinrich",
+    "Mayor Kessler",
+    "Marina"
+   ],
+   "answer": 1,
+   "why": "Es Heinrich, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Tataranieta de Julio Argentino Roca, política y activista que denuncia la Campaña del Desierto. Quiere usar el hidromiel como prueba —y como capital político—, se alía con el chamán Lautaro y toma el escenario de la Vendimia con un ejército de guerreros…",
+   "options": [
+    "Leonardo",
+    "María Silvana Roca",
+    "Marco",
+    "Pierre"
+   ],
+   "answer": 1,
+   "why": "Es María Silvana Roca, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hermano de Sergio, barbudo y resentido. Pierde el maletín en una acequia, lleva una protesta a la finca para recuperarlo, recibe una trompada de Sergio y un mordisco del zorro, y termina expulsado a Alemania con un pasaje de Heinrich.",
+   "options": [
+    "Iván",
+    "Adolfo",
+    "Mayor Kessler",
+    "Clara"
+   ],
+   "answer": 1,
+   "why": "Es Adolfo, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Embajador argentino en Londres, de cordialidad excesiva, apartado del cargo por orden del presidente Sergio Fader.",
+   "options": [
+    "Sergio",
+    "Damián Roca",
+    "Cedric Thorne",
+    "María Silvana Roca"
+   ],
+   "answer": 1,
+   "why": "Es Damián Roca, de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Joven de la familia Thorne que estudia el elixir fijado en el óleo de los cuadros de Fernando Fader y ayuda a limpiar el nombre de su familia.",
+   "options": [
+    "Lucy",
+    "Tatiana",
+    "Fernando Fader",
+    "Don Ernesto"
+   ],
+   "answer": 0,
+   "why": "Es Lucy, de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Miembro de la familia Thorne del que hay que vigilar que no vuelva a aparecer.",
+   "options": [
+    "Lucrecia Schmidt",
+    "Cedric Thorne",
+    "Zmey Gorynych",
+    "Sergio"
+   ],
+   "answer": 1,
+   "why": "Es Cedric Thorne, de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "El reconocido pintor argentino de principios del siglo XX, cuya casa-taller conserva su legado y cuyos cuadros guardan un elixir.",
+   "options": [
+    "El tío Cacho",
+    "Fernando Fader",
+    "Carlos",
+    "Oxana"
+   ],
+   "answer": 1,
+   "why": "Es Fernando Fader, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Enemigo de traje plateado contra el que las cartas de Alicia rebotan inútilmente.",
+   "options": [
+    "Leonardo Circuito",
+    "Elena",
+    "El tío Cacho",
+    "Fernando Fader"
+   ],
+   "answer": 0,
+   "why": "Es Leonardo Circuito, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Juez rígido que preside el juicio del tren con un martillo de juguete.",
+   "options": [
+    "Andrés Cortés",
+    "Micaela",
+    "Igor",
+    "Su Señoría Casimiro Condena"
+   ],
+   "answer": 3,
+   "why": "Es Su Señoría Casimiro Condena, de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Fuerte y alegre; prepara el plan y la trampa contra los invasores.",
+   "options": [
+    "Lucía",
+    "Marco",
+    "Natalia",
+    "El Polaco"
+   ],
+   "answer": 1,
+   "why": "Es Marco, de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Miembro del Consejo que propone las tres opciones: luchar, buscar la paz o dejar la ciudad.",
+   "options": [
+    "Heinrich",
+    "Julián",
+    "Clara",
+    "Alejandro"
+   ],
+   "answer": 1,
+   "why": "Es Julián, de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Muy joven y lleno de preguntas; hace la señal desde la torre.",
+   "options": [
+    "Dima",
+    "Rodrigo Echeverría Paz",
+    "Natalia, la médica",
+    "Carlos"
+   ],
+   "answer": 3,
+   "why": "Es Carlos, de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Zorro de montaña que abre el maletín y derrama el hidromiel en la acequia. Desde entonces vive en la finca, muerde a Adolfo, guía la persecución por Mendoza y no se separa de Natalia. Karl insinúa que podría ser Roca, condenado a cuidar a los Fader.",
+   "options": [
+    "El zorro",
+    "Svetlana",
+    "Sofía",
+    "Marcos"
+   ],
+   "answer": 0,
+   "why": "Es El zorro, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Chamán mapuche: el niño que maldijo a Karl entre los muertos de la Campaña del Desierto. Le dice cómo romper la maldición, pero después traiciona a Nahuel, abre un portal con hidromiel y lleva guerreros del pasado a la Vendimia, hasta que Luis le rompe el…",
+   "options": [
+    "Lautaro",
+    "Adolfo",
+    "Lucrecia Schmidt",
+    "Mirna"
+   ],
+   "answer": 0,
+   "why": "Es Lautaro, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Cacique mapuche, «Azul Fuerte». Recibe de Karl el mapa de los tesoros robados durante la Campaña del Desierto y es traicionado por su propia gente la noche de la excavación en la facultad.",
+   "options": [
+    "Leonardo",
+    "Nahuel Kallfü",
+    "Martín",
+    "Kennet"
+   ],
+   "answer": 1,
+   "why": "Es Nahuel Kallfü, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Joven mapuche cuyo nombre significa «sol». Encuentra en las ruinas de Cacheuta una botella de hidromiel de Karl y la entrega al chamán Lautaro; vende a Nahuel a la Gendarmería.",
+   "options": [
+    "Sofía",
+    "Kennet",
+    "Antu",
+    "Natalia"
+   ],
+   "answer": 2,
+   "why": "Es Antu, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Reina de Las Heras, «la Laserindia orgullosa», con la hinchada de Huracán Las Heras a su favor. Desafía a Natalia a una batalla de rap, la llama «Fader trucho» a Luis y termina coronada reina nacional cuando Natalia renuncia.",
+   "options": [
+    "Iván",
+    "Marina",
+    "Carlita Martínez",
+    "Sergio"
+   ],
+   "answer": 2,
+   "why": "Es Carlita Martínez, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Comunero francés que roba un banco de París para comprar el elixir de Karl. Ya en Buenos Aires le revela el secreto a Roca, sabotea el astillero de Karl y muere intentando robar el tesoro mapuche.",
+   "options": [
+    "Sofía",
+    "Lucy",
+    "Pierre",
+    "El Polaco"
+   ],
+   "answer": 2,
+   "why": "Es Pierre, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Periodista de Canal 9 de Mendoza. Entrevista a Natalia cuando es elegida reina de la Vendimia y, al final de la novela, a Marcos el detective y a Karl Fader, «el hechicero alemán».",
+   "options": [
+    "Natalia, la médica",
+    "Elena",
+    "Iván",
+    "Clara"
+   ],
+   "answer": 3,
+   "why": "Es Clara, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Ex esclavo de Necrología y jefe de la defensa del Refugio. Leal a Luis, pero nunca ciego.",
+   "options": [
+    "Julieta",
+    "Tadeo",
+    "Valeria",
+    "Clara"
+   ],
+   "answer": 1,
+   "why": "Es Tadeo, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Ingeniera hidráulica del Refugio. Controla las compuertas de la represa y, con ellas, la electricidad de todos.",
+   "options": [
+    "Sofía",
+    "Natalia",
+    "Mirna",
+    "Matías"
+   ],
+   "answer": 2,
+   "why": "Es Mirna, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Enfermera del hospital del Refugio, madre adoptiva del pequeño Tomás.",
+   "options": [
+    "Carmela",
+    "El Polaco",
+    "Antu",
+    "Natalia"
+   ],
+   "answer": 0,
+   "why": "Es Carmela, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Mecánico del Refugio: si tiene motor o cables, él lo arregla.",
+   "options": [
+    "El Polaco",
+    "Rivera",
+    "Su Señoría Casimiro Condena",
+    "Dima"
+   ],
+   "answer": 0,
+   "why": "Es El Polaco, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Comandante de la guarnición de la Federación en El Refugio.",
+   "options": [
+    "Mirna",
+    "Mayor Kessler",
+    "Antu",
+    "María Silvana Roca"
+   ],
+   "answer": 1,
+   "why": "Es Mayor Kessler, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Emisario de la Potencia Central que impone a Luis el tratado de la Federación de Repúblicas por la Libertad.",
+   "options": [
+    "Edward Haskell",
+    "Lucía",
+    "Micaela",
+    "Rodrigo Echeverría Paz"
+   ],
+   "answer": 0,
+   "why": "Es Edward Haskell, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "who",
+   "prompt": "¿Quién es?",
+   "question": "Hombre de abrigo blanco y voz suave que llega en nombre de la Potencia del Oriente con un ultimátum de treinta días.",
+   "options": [
+    "Robert",
+    "Alicia",
+    "Mónica",
+    "El Emisario"
+   ],
+   "answer": 3,
+   "why": "Es El Emisario, de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luis-utopia-1.jpg",
+   "options": [
+    "Marina",
+    "Leonardo Circuito",
+    "Felipe",
+    "Luis"
+   ],
+   "answer": 3,
+   "why": "Es Luis, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luis-utopia-2.jpg",
+   "options": [
+    "Irina",
+    "Carlita Martínez",
+    "Luis",
+    "Juan Carlos"
+   ],
+   "answer": 2,
+   "why": "Es Luis, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luis-fader-1.jpg",
+   "options": [
+    "Felipe",
+    "Dmitri",
+    "Luis",
+    "Leonardo"
+   ],
+   "answer": 2,
+   "why": "Es Luis, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luis-fader-2.jpg",
+   "options": [
+    "Vika",
+    "El Polaco",
+    "Luis",
+    "Lucía"
+   ],
+   "answer": 2,
+   "why": "Es Luis, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/robert-1.jpg",
+   "options": [
+    "El tío Cacho",
+    "Zmey Gorynych",
+    "Robert",
+    "Andrés Cortés"
+   ],
+   "answer": 2,
+   "why": "Es Robert, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/robert-2.jpg",
+   "options": [
+    "Heinrich",
+    "Robert",
+    "El zorro",
+    "Kennet"
+   ],
+   "answer": 1,
+   "why": "Es Robert, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/natalia-cellist-1.jpg",
+   "options": [
+    "Carlita Martínez",
+    "Luis",
+    "Irina",
+    "Natalia"
+   ],
+   "answer": 3,
+   "why": "Es Natalia, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/natalia-cellist-2.jpg",
+   "options": [
+    "Damián Roca",
+    "Lucrecia Schmidt",
+    "Natalia",
+    "Alicia"
+   ],
+   "answer": 2,
+   "why": "Es Natalia, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/sasha-1.jpg",
+   "options": [
+    "Sasha",
+    "Kennet",
+    "Don Ernesto",
+    "Valeria"
+   ],
+   "answer": 0,
+   "why": "Es Sasha, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/sasha-2.jpg",
+   "options": [
+    "Alejandro",
+    "Sasha",
+    "Elena",
+    "Antu"
+   ],
+   "answer": 1,
+   "why": "Es Sasha, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/alessio-1.jpg",
+   "options": [
+    "Fernando Fader",
+    "Alessio",
+    "Pierre",
+    "Alicia"
+   ],
+   "answer": 1,
+   "why": "Es Alessio, de «El tren fantasma»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/alessio-2.jpg",
+   "options": [
+    "Kennet",
+    "Don Ernesto",
+    "Sasha",
+    "Alessio"
+   ],
+   "answer": 3,
+   "why": "Es Alessio, de «El tren fantasma»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/marcos-1.jpg",
+   "options": [
+    "Natalia, la médica",
+    "Marco",
+    "Heinrich",
+    "Marcos"
+   ],
+   "answer": 3,
+   "why": "Es Marcos, de «El tren fantasma»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/alicia-1.jpg",
+   "options": [
+    "Nahuel Kallfü",
+    "Mirna",
+    "Alicia",
+    "Irina"
+   ],
+   "answer": 2,
+   "why": "Es Alicia, de «El tren fantasma»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/alicia-2.jpg",
+   "options": [
+    "Tatiana",
+    "Mirna",
+    "Carlita Martínez",
+    "Alicia"
+   ],
+   "answer": 3,
+   "why": "Es Alicia, de «El tren fantasma»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/martin-1.jpg",
+   "options": [
+    "El zorro",
+    "Nadezhda",
+    "Martín",
+    "Iván"
+   ],
+   "answer": 2,
+   "why": "Es Martín, de «La ciudad secreta»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/martin-utopia-1.jpg",
+   "options": [
+    "Julián",
+    "Don Ernesto",
+    "Martín",
+    "Antu"
+   ],
+   "answer": 2,
+   "why": "Es Martín, de «La ciudad secreta»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/marina-1.jpg",
+   "options": [
+    "Juan Carlos",
+    "Julieta",
+    "Marcos",
+    "Marina"
+   ],
+   "answer": 3,
+   "why": "Es Marina, de «La ciudad secreta»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/marina-2.jpg",
+   "options": [
+    "Iván",
+    "Valeria",
+    "Marina",
+    "Lucía"
+   ],
+   "answer": 2,
+   "why": "Es Marina, de «La ciudad secreta»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/tatiana-1.jpg",
+   "options": [
+    "Martín",
+    "Leonardo",
+    "Nahuel Kallfü",
+    "Tatiana"
+   ],
+   "answer": 3,
+   "why": "Es Tatiana, de «La chica del retrato»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/kennet-1.jpg",
+   "options": [
+    "Kennet",
+    "Clara",
+    "Nahuel Kallfü",
+    "Florencia"
+   ],
+   "answer": 0,
+   "why": "Es Kennet, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/kennet-2.jpg",
+   "options": [
+    "Mónica",
+    "Kennet",
+    "El Polaco",
+    "Carlos"
+   ],
+   "answer": 1,
+   "why": "Es Kennet, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/oxana-utopia-2.jpg",
+   "options": [
+    "Natalia",
+    "El zorro",
+    "Oxana",
+    "Florencia"
+   ],
+   "answer": 2,
+   "why": "Es Oxana, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/oxana-utopia-3.jpg",
+   "options": [
+    "Mauro",
+    "María Silvana Roca",
+    "Oxana",
+    "Leonardo"
+   ],
+   "answer": 2,
+   "why": "Es Oxana, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/natalia-cardiologa-1.jpg",
+   "options": [
+    "Sofía",
+    "Lucrecia Schmidt",
+    "Natalia, la médica",
+    "Tadeo"
+   ],
+   "answer": 2,
+   "why": "Es Natalia, la médica, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/sergio-fader-1.jpg",
+   "options": [
+    "Sergio",
+    "Vika",
+    "Natalia, la médica",
+    "Don Ernesto"
+   ],
+   "answer": 0,
+   "why": "Es Sergio, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/natalia-fader-1.jpg",
+   "options": [
+    "Natalia",
+    "Alessio",
+    "Felipe",
+    "Luis"
+   ],
+   "answer": 0,
+   "why": "Es Natalia, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/natalia-fader-2.jpg",
+   "options": [
+    "Natalia",
+    "Valeria",
+    "Damián Roca",
+    "Lucrecia Schmidt"
+   ],
+   "answer": 0,
+   "why": "Es Natalia, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/martin-utopia-1.jpg",
+   "options": [
+    "Lucía",
+    "Mónica",
+    "Doña Destino",
+    "Martín"
+   ],
+   "answer": 3,
+   "why": "Es Martín, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/monica-1.jpg",
+   "options": [
+    "Julieta",
+    "Adolfo",
+    "Sergio",
+    "Mónica"
+   ],
+   "answer": 3,
+   "why": "Es Mónica, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/elena-meteor-1.jpg",
+   "options": [
+    "Karl Fader",
+    "Elena",
+    "Iván",
+    "Marina"
+   ],
+   "answer": 1,
+   "why": "Es Elena, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/elena-meteor-2.jpg",
+   "options": [
+    "Fernando Fader",
+    "Daniel",
+    "Vika",
+    "Elena"
+   ],
+   "answer": 3,
+   "why": "Es Elena, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/felipe-meteor-1.jpg",
+   "options": [
+    "Felipe",
+    "Juan Carlos",
+    "Lucrecia Schmidt",
+    "Alicia"
+   ],
+   "answer": 0,
+   "why": "Es Felipe, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luciano-meteor-1.jpg",
+   "options": [
+    "Micaela",
+    "Luciano Ferrer",
+    "Pierre",
+    "Doña Destino"
+   ],
+   "answer": 1,
+   "why": "Es Luciano Ferrer, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/luciano-meteor-2.jpg",
+   "options": [
+    "El Polaco",
+    "Damián Roca",
+    "Mauro",
+    "Luciano Ferrer"
+   ],
+   "answer": 3,
+   "why": "Es Luciano Ferrer, de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/julieta-diaz-1.jpg",
+   "options": [
+    "Marco",
+    "Alexey",
+    "Julieta",
+    "Juan Carlos"
+   ],
+   "answer": 2,
+   "why": "Es Julieta, de «Anomalía»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/vika-1.jpg",
+   "options": [
+    "Vika",
+    "Cedric Thorne",
+    "Felipe",
+    "El zorro"
+   ],
+   "answer": 0,
+   "why": "Es Vika, de «La Corazonada»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/heinrich-1.jpg",
+   "options": [
+    "Heinrich",
+    "Iván",
+    "Damián Roca",
+    "Irina"
+   ],
+   "answer": 0,
+   "why": "Es Heinrich, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/silvana-roca-1.jpg",
+   "options": [
+    "Sergio",
+    "María Silvana Roca",
+    "Adolfo",
+    "Mayor Kessler"
+   ],
+   "answer": 1,
+   "why": "Es María Silvana Roca, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/silvana-roca-2.jpg",
+   "options": [
+    "Tatiana",
+    "María Silvana Roca",
+    "Julieta",
+    "Carlita Martínez"
+   ],
+   "answer": 1,
+   "why": "Es María Silvana Roca, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/adolfo-fader-1.jpg",
+   "options": [
+    "Fernando Fader",
+    "Adolfo",
+    "Alejandro",
+    "Marco"
+   ],
+   "answer": 1,
+   "why": "Es Adolfo, de «El misterio de los Fader»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/lucy-thorne-1.jpg",
+   "options": [
+    "Rivera",
+    "Lucy",
+    "Luciano Ferrer",
+    "Kennet"
+   ],
+   "answer": 1,
+   "why": "Es Lucy, de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "choice",
+   "kind": "who",
+   "prompt": "¿Quién es este personaje?",
+   "word": "",
+   "img": "characters/img/fernando-fader-1.jpg",
+   "options": [
+    "Andrés Cortés",
+    "Fernando Fader",
+    "Vika",
+    "Don Ernesto"
+   ],
+   "answer": 1,
+   "why": "Es Fernando Fader, de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Luis?",
+   "options": [
+    "Ondas de amor",
+    "La Corazonada",
+    "Anomalía",
+    "El impostor"
+   ],
+   "answer": 1,
+   "why": "Luis aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Luis?",
+   "options": [
+    "La ciudad secreta",
+    "Amor en el cosmos",
+    "Anomalía",
+    "El misterio de los Fader"
+   ],
+   "answer": 3,
+   "why": "Luis aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Robert?",
+   "options": [
+    "El tren",
+    "El misterio de los Fader",
+    "La Corazonada",
+    "La chica del retrato"
+   ],
+   "answer": 2,
+   "why": "Robert aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Natalia?",
+   "options": [
+    "La Corazonada",
+    "Anomalía",
+    "El tren",
+    "El impostor"
+   ],
+   "answer": 0,
+   "why": "Natalia aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Sasha?",
+   "options": [
+    "La Corazonada",
+    "Ondas de amor",
+    "El misterio de los Fader: Operación Londres",
+    "Las coordenadas del amor"
+   ],
+   "answer": 0,
+   "why": "Sasha aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Alessio?",
+   "options": [
+    "Ondas de amor",
+    "La Corazonada 2: El Refugio",
+    "La chica del retrato",
+    "El tren fantasma"
+   ],
+   "answer": 3,
+   "why": "Alessio aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Marcos?",
+   "options": [
+    "Lluvia de meteoritos",
+    "El tren",
+    "El tren fantasma",
+    "Anomalía"
+   ],
+   "answer": 2,
+   "why": "Marcos aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Alicia?",
+   "options": [
+    "Anomalía",
+    "El impostor",
+    "El tren fantasma",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 2,
+   "why": "Alicia aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Martín?",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Ondas de amor",
+    "El misterio de los Fader",
+    "La ciudad secreta"
+   ],
+   "answer": 3,
+   "why": "Martín aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Marina?",
+   "options": [
+    "El misterio de los Fader",
+    "La ciudad secreta",
+    "La chica del retrato",
+    "El tren fantasma"
+   ],
+   "answer": 1,
+   "why": "Marina aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Tatiana?",
+   "options": [
+    "La chica del retrato",
+    "Las coordenadas del amor",
+    "El tren fantasma",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 0,
+   "why": "Tatiana aparece en «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Nadezhda?",
+   "options": [
+    "Ondas de amor",
+    "El misterio de los Fader: Operación Londres",
+    "La Corazonada 2: El Refugio",
+    "Las coordenadas del amor"
+   ],
+   "answer": 3,
+   "why": "Nadezhda aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Kennet?",
+   "options": [
+    "El tren fantasma",
+    "La Corazonada",
+    "El tren",
+    "La ciudad secreta"
+   ],
+   "answer": 1,
+   "why": "Kennet aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Oxana?",
+   "options": [
+    "La Corazonada",
+    "Anomalía",
+    "El misterio de los Fader: Operación Londres",
+    "Ondas de amor"
+   ],
+   "answer": 0,
+   "why": "Oxana aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Dima?",
+   "options": [
+    "La Corazonada",
+    "Ondas de amor",
+    "Las coordenadas del amor",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 0,
+   "why": "Dima aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Natalia, la médica?",
+   "options": [
+    "El tren fantasma",
+    "La Corazonada",
+    "Lluvia de meteoritos",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Natalia, la médica aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Sergio?",
+   "options": [
+    "El misterio de los Fader",
+    "Ondas de amor",
+    "La Corazonada 2: El Refugio",
+    "La ciudad secreta"
+   ],
+   "answer": 0,
+   "why": "Sergio aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Natalia?",
+   "options": [
+    "Ondas de amor",
+    "El tren",
+    "Amor en el cosmos",
+    "El misterio de los Fader"
+   ],
+   "answer": 3,
+   "why": "Natalia aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Martín?",
+   "options": [
+    "El tren fantasma",
+    "La Corazonada",
+    "Las coordenadas del amor",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Martín aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Mónica?",
+   "options": [
+    "El tren",
+    "El misterio de los Fader",
+    "Las coordenadas del amor",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 1,
+   "why": "Mónica aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Alexey?",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Amor en el cosmos",
+    "La ciudad secreta",
+    "La Corazonada"
+   ],
+   "answer": 3,
+   "why": "Alexey aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Domingo Castro (Kurüf)?",
+   "options": [
+    "La ciudad secreta",
+    "El tren fantasma",
+    "Ondas de amor",
+    "El misterio de los Fader"
+   ],
+   "answer": 3,
+   "why": "Domingo Castro (Kurüf) aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Lucrecia Schmidt?",
+   "options": [
+    "El tren fantasma",
+    "Ondas de amor",
+    "El impostor",
+    "La ciudad secreta"
+   ],
+   "answer": 0,
+   "why": "Lucrecia Schmidt aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Elena?",
+   "options": [
+    "El misterio de los Fader",
+    "Lluvia de meteoritos",
+    "El impostor",
+    "La Corazonada"
+   ],
+   "answer": 1,
+   "why": "Elena aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Felipe?",
+   "options": [
+    "La chica del retrato",
+    "El misterio de los Fader: Operación Londres",
+    "Lluvia de meteoritos",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 2,
+   "why": "Felipe aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Luciano Ferrer?",
+   "options": [
+    "La ciudad secreta",
+    "Lluvia de meteoritos",
+    "El impostor",
+    "La Corazonada"
+   ],
+   "answer": 1,
+   "why": "Luciano Ferrer aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Svetlana?",
+   "options": [
+    "Las coordenadas del amor",
+    "El misterio de los Fader",
+    "Lluvia de meteoritos",
+    "Ondas de amor"
+   ],
+   "answer": 2,
+   "why": "Svetlana aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Sasha?",
+   "options": [
+    "Lluvia de meteoritos",
+    "El misterio de los Fader",
+    "La chica del retrato",
+    "La ciudad secreta"
+   ],
+   "answer": 0,
+   "why": "Sasha aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Dmitri?",
+   "options": [
+    "El misterio de los Fader",
+    "El tren",
+    "La Corazonada",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 3,
+   "why": "Dmitri aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Micaela?",
+   "options": [
+    "Amor en el cosmos",
+    "El tren fantasma",
+    "Lluvia de meteoritos",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 2,
+   "why": "Micaela aparece en «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Julieta?",
+   "options": [
+    "La ciudad secreta",
+    "El tren",
+    "El impostor",
+    "Anomalía"
+   ],
+   "answer": 3,
+   "why": "Julieta aparece en «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Mauro?",
+   "options": [
+    "La chica del retrato",
+    "Amor en el cosmos",
+    "El misterio de los Fader: Operación Londres",
+    "Anomalía"
+   ],
+   "answer": 3,
+   "why": "Mauro aparece en «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece El tío Cacho?",
+   "options": [
+    "La ciudad secreta",
+    "Ondas de amor",
+    "Anomalía",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 2,
+   "why": "El tío Cacho aparece en «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Rodrigo Echeverría Paz?",
+   "options": [
+    "El impostor",
+    "Anomalía",
+    "La Corazonada 2: El Refugio",
+    "El tren"
+   ],
+   "answer": 1,
+   "why": "Rodrigo Echeverría Paz aparece en «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Don Ernesto?",
+   "options": [
+    "El tren",
+    "Anomalía",
+    "El tren fantasma",
+    "El impostor"
+   ],
+   "answer": 1,
+   "why": "Don Ernesto aparece en «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Rivera?",
+   "options": [
+    "El impostor",
+    "La Corazonada 2: El Refugio",
+    "Anomalía",
+    "La chica del retrato"
+   ],
+   "answer": 3,
+   "why": "Rivera aparece en «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Irina?",
+   "options": [
+    "La chica del retrato",
+    "La ciudad secreta",
+    "Lluvia de meteoritos",
+    "El impostor"
+   ],
+   "answer": 0,
+   "why": "Irina aparece en «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Iván?",
+   "options": [
+    "El misterio de los Fader",
+    "Las coordenadas del amor",
+    "La chica del retrato",
+    "La ciudad secreta"
+   ],
+   "answer": 2,
+   "why": "Iván aparece en «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Sofía?",
+   "options": [
+    "El impostor",
+    "El misterio de los Fader",
+    "La Corazonada 2: El Refugio",
+    "La chica del retrato"
+   ],
+   "answer": 0,
+   "why": "Sofía aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Leonardo?",
+   "options": [
+    "La ciudad secreta",
+    "La Corazonada 2: El Refugio",
+    "El tren",
+    "El impostor"
+   ],
+   "answer": 3,
+   "why": "Leonardo aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Daniel?",
+   "options": [
+    "Amor en el cosmos",
+    "El misterio de los Fader",
+    "El impostor",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 2,
+   "why": "Daniel aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Juan Carlos?",
+   "options": [
+    "La chica del retrato",
+    "La ciudad secreta",
+    "El impostor",
+    "La Corazonada"
+   ],
+   "answer": 2,
+   "why": "Juan Carlos aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Florencia?",
+   "options": [
+    "Lluvia de meteoritos",
+    "Las coordenadas del amor",
+    "El tren fantasma",
+    "El impostor"
+   ],
+   "answer": 3,
+   "why": "Florencia aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Valeria?",
+   "options": [
+    "La chica del retrato",
+    "La ciudad secreta",
+    "El impostor",
+    "Amor en el cosmos"
+   ],
+   "answer": 2,
+   "why": "Valeria aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Andrés Cortés?",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "El impostor",
+    "La ciudad secreta",
+    "Amor en el cosmos"
+   ],
+   "answer": 1,
+   "why": "Andrés Cortés aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Doña Destino?",
+   "options": [
+    "El impostor",
+    "Las coordenadas del amor",
+    "La chica del retrato",
+    "El tren fantasma"
+   ],
+   "answer": 0,
+   "why": "Doña Destino aparece en «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Alejandro?",
+   "options": [
+    "El tren fantasma",
+    "Las coordenadas del amor",
+    "La chica del retrato",
+    "El tren"
+   ],
+   "answer": 1,
+   "why": "Alejandro aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Lucía?",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Las coordenadas del amor",
+    "La chica del retrato",
+    "El misterio de los Fader"
+   ],
+   "answer": 1,
+   "why": "Lucía aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Matías?",
+   "options": [
+    "El tren",
+    "Amor en el cosmos",
+    "Las coordenadas del amor",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 2,
+   "why": "Matías aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Igor?",
+   "options": [
+    "Anomalía",
+    "Lluvia de meteoritos",
+    "Las coordenadas del amor",
+    "El impostor"
+   ],
+   "answer": 2,
+   "why": "Igor aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Zmey Gorynych?",
+   "options": [
+    "La ciudad secreta",
+    "Las coordenadas del amor",
+    "Ondas de amor",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Zmey Gorynych aparece en «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Vika?",
+   "options": [
+    "El tren fantasma",
+    "El misterio de los Fader: Operación Londres",
+    "Lluvia de meteoritos",
+    "La Corazonada"
+   ],
+   "answer": 3,
+   "why": "Vika aparece en «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Karl Fader?",
+   "options": [
+    "El misterio de los Fader",
+    "La ciudad secreta",
+    "Anomalía",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 0,
+   "why": "Karl Fader aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Heinrich?",
+   "options": [
+    "El impostor",
+    "Lluvia de meteoritos",
+    "El misterio de los Fader",
+    "Ondas de amor"
+   ],
+   "answer": 2,
+   "why": "Heinrich aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece María Silvana Roca?",
+   "options": [
+    "Las coordenadas del amor",
+    "Amor en el cosmos",
+    "El misterio de los Fader: Operación Londres",
+    "El misterio de los Fader"
+   ],
+   "answer": 3,
+   "why": "María Silvana Roca aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Adolfo?",
+   "options": [
+    "Anomalía",
+    "La chica del retrato",
+    "El misterio de los Fader",
+    "Ondas de amor"
+   ],
+   "answer": 2,
+   "why": "Adolfo aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Damián Roca?",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Amor en el cosmos",
+    "La chica del retrato",
+    "La ciudad secreta"
+   ],
+   "answer": 0,
+   "why": "Damián Roca aparece en «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Lucy?",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Lluvia de meteoritos",
+    "El tren fantasma",
+    "Ondas de amor"
+   ],
+   "answer": 0,
+   "why": "Lucy aparece en «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Cedric Thorne?",
+   "options": [
+    "Lluvia de meteoritos",
+    "El misterio de los Fader: Operación Londres",
+    "La ciudad secreta",
+    "Las coordenadas del amor"
+   ],
+   "answer": 1,
+   "why": "Cedric Thorne aparece en «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Fernando Fader?",
+   "options": [
+    "El misterio de los Fader",
+    "Anomalía",
+    "Lluvia de meteoritos",
+    "El impostor"
+   ],
+   "answer": 0,
+   "why": "Fernando Fader aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Leonardo Circuito?",
+   "options": [
+    "La chica del retrato",
+    "El tren fantasma",
+    "La ciudad secreta",
+    "El tren"
+   ],
+   "answer": 1,
+   "why": "Leonardo Circuito aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Su Señoría Casimiro Condena?",
+   "options": [
+    "El tren fantasma",
+    "Anomalía",
+    "El tren",
+    "El impostor"
+   ],
+   "answer": 0,
+   "why": "Su Señoría Casimiro Condena aparece en «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Marco?",
+   "options": [
+    "La ciudad secreta",
+    "El tren",
+    "La chica del retrato",
+    "Ondas de amor"
+   ],
+   "answer": 0,
+   "why": "Marco aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Julián?",
+   "options": [
+    "Ondas de amor",
+    "La ciudad secreta",
+    "Amor en el cosmos",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Julián aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Carlos?",
+   "options": [
+    "Anomalía",
+    "La ciudad secreta",
+    "Lluvia de meteoritos",
+    "Amor en el cosmos"
+   ],
+   "answer": 1,
+   "why": "Carlos aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Elena?",
+   "options": [
+    "La ciudad secreta",
+    "El impostor",
+    "Ondas de amor",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 0,
+   "why": "Elena aparece en «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece El zorro?",
+   "options": [
+    "Lluvia de meteoritos",
+    "El misterio de los Fader",
+    "El impostor",
+    "Anomalía"
+   ],
+   "answer": 1,
+   "why": "El zorro aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Lautaro?",
+   "options": [
+    "El tren",
+    "El misterio de los Fader",
+    "Amor en el cosmos",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Lautaro aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Nahuel Kallfü?",
+   "options": [
+    "Las coordenadas del amor",
+    "Lluvia de meteoritos",
+    "El misterio de los Fader",
+    "La ciudad secreta"
+   ],
+   "answer": 2,
+   "why": "Nahuel Kallfü aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Antu?",
+   "options": [
+    "La Corazonada",
+    "El misterio de los Fader: Operación Londres",
+    "El misterio de los Fader",
+    "Ondas de amor"
+   ],
+   "answer": 2,
+   "why": "Antu aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Carlita Martínez?",
+   "options": [
+    "Anomalía",
+    "El misterio de los Fader",
+    "El impostor",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 1,
+   "why": "Carlita Martínez aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Pierre?",
+   "options": [
+    "La ciudad secreta",
+    "El misterio de los Fader",
+    "Las coordenadas del amor",
+    "Anomalía"
+   ],
+   "answer": 1,
+   "why": "Pierre aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Clara?",
+   "options": [
+    "Anomalía",
+    "El misterio de los Fader",
+    "El tren fantasma",
+    "Ondas de amor"
+   ],
+   "answer": 1,
+   "why": "Clara aparece en «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Tadeo?",
+   "options": [
+    "Lluvia de meteoritos",
+    "El tren",
+    "La Corazonada 2: El Refugio",
+    "Amor en el cosmos"
+   ],
+   "answer": 2,
+   "why": "Tadeo aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Mirna?",
+   "options": [
+    "La chica del retrato",
+    "Ondas de amor",
+    "La Corazonada",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 3,
+   "why": "Mirna aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Carmela?",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "Lluvia de meteoritos",
+    "Amor en el cosmos",
+    "Anomalía"
+   ],
+   "answer": 0,
+   "why": "Carmela aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece El Polaco?",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "Amor en el cosmos",
+    "El tren fantasma",
+    "La chica del retrato"
+   ],
+   "answer": 0,
+   "why": "El Polaco aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Mayor Kessler?",
+   "options": [
+    "La chica del retrato",
+    "El tren",
+    "La Corazonada 2: El Refugio",
+    "La ciudad secreta"
+   ],
+   "answer": 2,
+   "why": "Mayor Kessler aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece Edward Haskell?",
+   "options": [
+    "Anomalía",
+    "Ondas de amor",
+    "La Corazonada 2: El Refugio",
+    "La ciudad secreta"
+   ],
+   "answer": 2,
+   "why": "Edward Haskell aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "where",
+   "prompt": "La trama",
+   "question": "¿En qué novela aparece El Emisario?",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "Anomalía",
+    "La ciudad secreta",
+    "Las coordenadas del amor"
+   ],
+   "answer": 0,
+   "why": "El Emisario aparece en «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Pero ahora, mirando con más atención, Luis notó algo que antes se le había escapado.»",
+   "options": [
+    "El misterio de los Fader",
+    "La Corazonada",
+    "La Corazonada 2: El Refugio",
+    "Ondas de amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Ondas de amor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Las líneas de lápiz que Luis había trazado la noche anterior, en la cocina, temblaron sobre el papel como cuerdas de guitarra que alguien acaba de pulsar.»",
+   "options": [
+    "El impostor",
+    "El misterio de los Fader",
+    "Amor en el cosmos",
+    "Ondas de amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Ondas de amor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Luis señaló la hoja en blanco, después al zorro, después otra vez la hoja—.»",
+   "options": [
+    "La chica del retrato",
+    "Lluvia de meteoritos",
+    "El misterio de los Fader: Operación Londres",
+    "Ondas de amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Ondas de amor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«No le gustó descubrir que también a Svetlana le interesaba Luciano, aunque no tenía ningún derecho a reclamar nada.»",
+   "options": [
+    "Lluvia de meteoritos",
+    "La Corazonada",
+    "La Corazonada 2: El Refugio",
+    "El tren"
+   ],
+   "answer": 0,
+   "why": "Es de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«La segunda ciudad de la República de Mendoza atravesaba una época de prosperidad, visible sobre todo en las vidrieras del centro.»",
+   "options": [
+    "El tren fantasma",
+    "Lluvia de meteoritos",
+    "Anomalía",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 1,
+   "why": "Es de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Al salir de la radio, Elena encontró un mensaje de Felipe preguntando a qué hora volvería.»",
+   "options": [
+    "Lluvia de meteoritos",
+    "La ciudad secreta",
+    "El misterio de los Fader: Operación Londres",
+    "El tren fantasma"
+   ],
+   "answer": 0,
+   "why": "Es de «Lluvia de meteoritos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Con el amor como su guía y un futuro lleno de sueños por cumplir, Luis y Natalia estuvieron listos para emprender esta nueva aventura juntos.»",
+   "options": [
+    "Amor en el cosmos",
+    "El misterio de los Fader",
+    "El impostor",
+    "El tren"
+   ],
+   "answer": 1,
+   "why": "Es de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Su aspecto era impecable, demasiado pulcro para el ambiente relajado de Mendoza, especialmente en esa época del año.»",
+   "options": [
+    "Amor en el cosmos",
+    "Las coordenadas del amor",
+    "El misterio de los Fader",
+    "Lluvia de meteoritos"
+   ],
+   "answer": 2,
+   "why": "Es de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Mientras tanto, Natalia entró a la habitación, mirando a Luis con curiosidad.»",
+   "options": [
+    "El misterio de los Fader",
+    "Anomalía",
+    "Ondas de amor",
+    "El impostor"
+   ],
+   "answer": 0,
+   "why": "Es de «El misterio de los Fader»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Primero fue el cielo, un cielo bajo y plomizo, pero atravesado por esas grietas de luz roja y dorada que solo se ven en las mañanas frías de Mendoza.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Amor en el cosmos",
+    "Las coordenadas del amor",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 0,
+   "why": "Es de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«En su legado, Karl indica que le había confiado el secreto a su hijo Fernando.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Anomalía",
+    "El tren fantasma",
+    "El misterio de los Fader"
+   ],
+   "answer": 0,
+   "why": "Es de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«El taller estaba ahora sumido en la penumbra del atardecer, pero el cuadro, titulado La Mañana Triste, parecía emitir su propia luz tenue.»",
+   "options": [
+    "Ondas de amor",
+    "El misterio de los Fader: Operación Londres",
+    "Las coordenadas del amor",
+    "El misterio de los Fader"
+   ],
+   "answer": 1,
+   "why": "Es de «El misterio de los Fader: Operación Londres»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«A Marcos no le gusta pagar por información, pero quiere encontrar a su novia.»",
+   "options": [
+    "El tren fantasma",
+    "El impostor",
+    "Lluvia de meteoritos",
+    "La Corazonada"
+   ],
+   "answer": 0,
+   "why": "Es de «El tren fantasma»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Ustedes fueron elegidos entre todas las parejas de Sinea por la intensidad de su amor.»",
+   "options": [
+    "Amor en el cosmos",
+    "Anomalía",
+    "La chica del retrato",
+    "Las coordenadas del amor"
+   ],
+   "answer": 0,
+   "why": "Es de «Amor en el cosmos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Esa misma tarde salieron de la Ciudad del Norte los primeros trenes especiales.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "El misterio de los Fader",
+    "Ondas de amor",
+    "Amor en el cosmos"
+   ],
+   "answer": 3,
+   "why": "Es de «Amor en el cosmos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Al día siguiente, cuando la noticia de que las cinco parejas aceptaban salió en las pantallas, en las gradas del Norte se rieron.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "El misterio de los Fader",
+    "Amor en el cosmos",
+    "La ciudad secreta"
+   ],
+   "answer": 2,
+   "why": "Es de «Amor en el cosmos»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Antes de despedirse, Martín y Marina intercambian sus números de teléfono.»",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "La chica del retrato",
+    "La ciudad secreta",
+    "Anomalía"
+   ],
+   "answer": 2,
+   "why": "Es de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Cerca de aquí… más o menos —responde ella, y mira hacia las montañas.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "La ciudad secreta",
+    "La Corazonada 2: El Refugio",
+    "Anomalía"
+   ],
+   "answer": 1,
+   "why": "Es de «La ciudad secreta»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Hacía tanto que no escuchaba a alguien hablar tan bonito —continuó el viejo—.»",
+   "options": [
+    "El misterio de los Fader",
+    "Lluvia de meteoritos",
+    "La Corazonada",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 2,
+   "why": "Es de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Y entonces, como una herida que nunca cicatriza, llegó el recuerdo de Natalia.»",
+   "options": [
+    "El tren fantasma",
+    "El tren",
+    "Lluvia de meteoritos",
+    "La Corazonada"
+   ],
+   "answer": 3,
+   "why": "Es de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«El matón principal desvió su mirada hacia Robert, que lo observaba con un poco de miedo y curiosidad.»",
+   "options": [
+    "La chica del retrato",
+    "La Corazonada",
+    "El tren fantasma",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 1,
+   "why": "Es de «La Corazonada»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Esa noche Natalia se durmió con la mano del anillo apoyada sobre el corazón de Luis.»",
+   "options": [
+    "Anomalía",
+    "La Corazonada 2: El Refugio",
+    "El tren fantasma",
+    "El misterio de los Fader: Operación Londres"
+   ],
+   "answer": 1,
+   "why": "Es de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Los planos no curan a nadie —contestó Natalia, poniéndose los guantes—.»",
+   "options": [
+    "Anomalía",
+    "El misterio de los Fader",
+    "El impostor",
+    "La Corazonada 2: El Refugio"
+   ],
+   "answer": 3,
+   "why": "Es de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Eran sonidos que en Necrología no existían, y Natalia los escuchaba todavía con sorpresa, como se escucha la lluvia después de una sequía larga.»",
+   "options": [
+    "Lluvia de meteoritos",
+    "El misterio de los Fader",
+    "La Corazonada 2: El Refugio",
+    "Anomalía"
+   ],
+   "answer": 2,
+   "why": "Es de «La Corazonada 2: El Refugio»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Estoy harta de estos infelices..\", pensó, y decidió seguir caminando para despejar la cabeza.»",
+   "options": [
+    "Las coordenadas del amor",
+    "El impostor",
+    "Amor en el cosmos",
+    "Anomalía"
+   ],
+   "answer": 3,
+   "why": "Es de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Debo ser como diez años mayor que vos —comentó, guardando la figurita en su bolsillo.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "Ondas de amor",
+    "Lluvia de meteoritos",
+    "Anomalía"
+   ],
+   "answer": 3,
+   "why": "Es de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—Ese lo hice yo —dijo el chico, limpiándose las manos en el delantal—.»",
+   "options": [
+    "El impostor",
+    "Anomalía",
+    "Las coordenadas del amor",
+    "La chica del retrato"
+   ],
+   "answer": 1,
+   "why": "Es de «Anomalía»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«El encuentro se organizó para la tarde siguiente, en un café del centro de Sinea.»",
+   "options": [
+    "El tren fantasma",
+    "Amor en el cosmos",
+    "El tren",
+    "La chica del retrato"
+   ],
+   "answer": 3,
+   "why": "Es de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Cuando los agentes se fueron, Tatiana cerró la puerta y miró su teléfono.»",
+   "options": [
+    "La chica del retrato",
+    "El tren fantasma",
+    "El tren",
+    "Ondas de amor"
+   ],
+   "answer": 0,
+   "why": "Es de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Era casi igual al dibujo que había aparecido en las páginas del banco y de la Bolsa.»",
+   "options": [
+    "La Corazonada 2: El Refugio",
+    "El tren fantasma",
+    "La chica del retrato",
+    "Ondas de amor"
+   ],
+   "answer": 2,
+   "why": "Es de «La chica del retrato»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Elige la opción correcta 1. ¿Dónde se arrodilla Leonardo? 2. ¿Qué dice el horóscopo de Sofía? 3. ¿Quién encuentra la caja en el restaurante? 3.»",
+   "options": [
+    "El misterio de los Fader: Operación Londres",
+    "La Corazonada",
+    "La Corazonada 2: El Refugio",
+    "El impostor"
+   ],
+   "answer": 3,
+   "why": "Es de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Elige la opción correcta 1. ¿Cuánto tiempo llevan juntos Juan Carlos y Florencia? 2. ¿Cómo es el coche de Andrés? 3. ¿Qué hacen los dos hermanos por la noche? 3.»",
+   "options": [
+    "Amor en el cosmos",
+    "El impostor",
+    "Ondas de amor",
+    "El misterio de los Fader"
+   ],
+   "answer": 1,
+   "why": "Es de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Nos conocimos el martes en la librería, ¿recuerdas? ¿Cenamos juntos esta noche?»",
+   "options": [
+    "El tren",
+    "La ciudad secreta",
+    "Ondas de amor",
+    "El impostor"
+   ],
+   "answer": 3,
+   "why": "Es de «El impostor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«—insistió Matías—. ¿Un camino de verdad, en el bosque? ¿O el camino de la vida?»",
+   "options": [
+    "El misterio de los Fader",
+    "Lluvia de meteoritos",
+    "La ciudad secreta",
+    "Las coordenadas del amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Entre las raíces de una ceiba, Matías sostenía un objeto de metal cubierto de barro.»",
+   "options": [
+    "La chica del retrato",
+    "El tren",
+    "Anomalía",
+    "Las coordenadas del amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "quote",
+   "prompt": "¿De qué novela es esta frase?",
+   "question": "«Igor se encogió de hombros y se sentó a la sombra de un árbol, aunque sus ojos siguieron a Alejandro hasta que desapareció entre la vegetación.»",
+   "options": [
+    "Lluvia de meteoritos",
+    "Amor en el cosmos",
+    "La chica del retrato",
+    "Las coordenadas del amor"
+   ],
+   "answer": 3,
+   "why": "Es de «Las coordenadas del amor»."
+  },
+  {
+   "type": "story",
+   "kind": "plot",
+   "prompt": "La trama",
+   "question": "En «La Corazonada», ¿cómo llama Robert a la fortaleza que quieren construir?",
+   "options": [
+    "Nuestra Utopía",
+    "Kilómetro Cero",
+    "Nueva Misión",
+    "Rojo Fuego"
+   ],
+   "answer": 0,
+   "why": "«Una fortaleza, un nuevo comienzo. Lo llamamos “Nuestra Utopía”»."
+  },
+  {
+   "type": "story",
+   "kind": "plot",
+   "prompt": "La trama",
+   "question": "En «La Corazonada», ¿qué instrumento toca Natalia?",
+   "options": [
+    "La guitarra",
+    "El violín",
+    "La flauta",
+    "El piano"
+   ],
+   "answer": 1,
+   "why": "Natalia llena el atardecer con su violín eléctrico portátil."
+  },
+  {
+   "type": "story",
+   "kind": "plot",
+   "prompt": "La trama",
+   "question": "En «La Corazonada», ¿cómo llegan las tres mujeres al grupo de Robert?",
+   "options": [
+    "En un tren abandonado",
+    "A caballo por el desierto",
+    "En motos que robaron a los salvajes",
+    "En un camión de la Central"
+   ],
+   "answer": 2,
+   "why": "«Las robamos», confiesa Natalia: escaparon de un grupo de salvajes."
+  },
+  {
+   "type": "story",
+   "kind": "plot",
+   "prompt": "La trama",
+   "question": "En «La Corazonada», ¿qué abre Sasha en Nuestra Utopía?",
+   "options": [
+    "El café «Rojo Fuego»",
+    "El centro cultural «Sueño Turquesa»",
+    "Un taller de armas",
+    "Una escuela de música"
+   ],
+   "answer": 0,
+   "why": "El nombre es un homenaje a su cabello llameante."
+  },
+  {
+   "type": "story",
+   "kind": "plot",
+   "prompt": "La trama",
+   "question": "En «La Corazonada», ¿qué crean juntas Natalia y Oxana?",
+   "options": [
+    "Un centro cultural llamado «Sueño Turquesa»",
+    "Un café junto al lago",
+    "Una biblioteca subterránea",
+    "Un hospital de campaña"
+   ],
+   "answer": 0,
+   "why": "Natalia aporta la música y Oxana sus pinturas del lago y la fortaleza."
+  }
+ ]
+}

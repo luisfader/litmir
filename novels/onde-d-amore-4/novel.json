@@ -1,0 +1,28 @@
+{
+ "slug": "onde-d-amore-4",
+ "lang": "it",
+ "title": "Onde d'amore 4: Il concerto delle cinque città",
+ "author": "Roberto Fader",
+ "genre": "Fantasy urbano · Musica · Avventura",
+ "cover": "novels/onde-d-amore-4/cover.jpg",
+ "year": 2026,
+ "rating": "12+",
+ "description": "Sei mesi dopo la notte della cupola, Natalia vive a Città del Nord e suona ogni mattina nel Caffè della Lanterna: ogni nota è una lettera per Luis, che ormai è musica. Una notte di dicembre cinque torri lontane cominciano a suonare insieme, e parlano tra loro come perle su un filo rosso: la strada antica che nessun navigatore conosce.\nIl Komtur, il più vecchio del cerchio con la stella, offre a Natalia la prima voce di un solo coro diretto da lui. Ma sotto la cupola senza stelle della biblioteca c'è una porta di legno tarlato, e se si apre, il silenzio perfetto scende su tutte e cinque le città.\nPer chiuderla serve un concerto: Natalia nella cappella dove cantava da bambina, Marisa con la sua voce tremante, Leo Ventura sul tetto del Teatro delle Emozioni, David sulla Torre dell'Amore, e i murales della Volpe Pittrice come quinta voce. Sette note, cinque città, una sola mezzanotte.\nQuarta parte di «Onde d'amore».\nItaliano facile, livello B1.",
+ "chapters": [
+  {"file": "01.md", "title": "Cinque torri a mezzanotte"},
+  {"file": "02.md", "title": "La mappa della sindaca"},
+  {"file": "03.md", "title": "L'uomo con la stella"},
+  {"file": "04.md", "title": "Le cinque voci"},
+  {"file": "05.md", "title": "Il furgone della Volpe Pittrice"},
+  {"file": "06.md", "title": "Il Teatro delle Emozioni"},
+  {"file": "07.md", "title": "La strada antica"},
+  {"file": "08.md", "title": "Il giardino del silenzio"},
+  {"file": "09.md", "title": "La torre nel bosco"},
+  {"file": "10.md", "title": "La notte del concerto"},
+  {"file": "11.md", "title": "L'onda azzurra"},
+  {"file": "12.md", "title": "Il disegno sulla spiaggia"}
+ ],
+ "sections": [
+  {"file": "mappa.json", "title": "La mappa: la strada antica", "icon": "🗺", "style": "map"}
+ ]
+}

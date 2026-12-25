@@ -1,0 +1,9 @@
+Il Grande Orologio di Piazza Grande ha suonato tredici rintocchi a mezzanotte, e per dieci giorni Sinea ha vissuto dentro un gioco che nessuno conosceva. L'orologio centenario, regalo dell'orologiaio Zeno, non era rotto: era il segnapunti.
+
+Il Gioco del Tempo ha avuto regole severe, scritte in un libro antico ritrovato in soffitta: ogni giorno un indovinello, ogni risposta giusta un'ora restituita alla città, ogni errore un'ora persa per sempre. Il tempo ha corso al mercato dei cento colori, dove una giornata intera è finita in poche ore e una festa di compleanno è svanita prima del taglio della torta; si è fermato del tutto al Parco degli Istanti, dove gelati, palloncini e piccioni sono restati sospesi in aria per un pomeriggio intero.
+
+Gli indovinelli li ha risolti la città parlando insieme, dal fornaio al maestro di musica. L'ultimo enigma chiedeva dove fosse nascosta la chiave della torre: sotto il bancone della gelateria di Ottavio, nell'angolo dove cento anni fa sorgeva la bottega del Maestro Zeno, dormiva una chiave d'argento a forma di cucù.
+
+Il misterioso Custode del Tempo è risultato essere Zeno il Giovane, nipote dell'orologiaio, partito dalla città settant'anni fa e tornato per mantenere la promessa di famiglia: ogni cento anni qualcuno deve ricordare a Sinea il suo tempo. All'annuncio in piazza, la folla non ha chiesto arresti: ha applaudito.
+
+La stagione del gioco si è chiusa con una decisione del Consiglio. Da quest'anno Sinea celebra la Festa delle Tredici Campanelle: una volta l'anno, per una notte, l'orologio suonerà un rintocco in più, e durante la tredicesima ora i cittadini si scambieranno un ricordo. Nella bottega accanto alla gelateria è già apparsa una nuova insegna: «ZENO & ZENO, dal 1900». Per la città che un anno fa ha riscoperto i sorrisi, ora combegina un'altra lezione: senza memoria non c'è felicità.

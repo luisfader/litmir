@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personajes · LitFader</title>
+<meta name="description" content="Conocé a los personajes de las novelas de Robert Fader, organizados por idioma y obra.">
+<script>try{var th=JSON.parse(localStorage.getItem("lm:theme"));if(th==="dark"||th==="sepia"||th==="light")document.documentElement.dataset.theme=th}catch(e){}</script>
+<style>
+:root{--bg:#f6f1e7;--paper:#fbf8f2;--ink:#2a2420;--muted:#7a6f64;--line:#e2d8c8;--accent:#8c2f2f}
+/* Mismos temas que index.html (claro, sepia, oscuro): se eligen en el lector y se guardan en lm:theme */
+:root[data-theme="dark"]{--bg:#16130f;--paper:#1d1914;--ink:#e9e1d4;--muted:#a19584;--line:#332c24;--accent:#d98c7a}
+:root[data-theme="sepia"]{--bg:#efe2c8;--paper:#f4e9d3;--ink:#3b2f22;--muted:#7d6a52;--line:#dcc9a6;--accent:#8a4b20}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#16130f;--paper:#1d1914;--ink:#e9e1d4;--muted:#a19584;--line:#332c24;--accent:#d98c7a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}a{color:inherit}button,input,select{font:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}header{border-bottom:1px solid var(--line);background:var(--paper)}header .wrap{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{text-decoration:none;font-size:23px}.back{font:14px system-ui,sans-serif;text-decoration:none;color:var(--accent)}
+.hero{padding:60px 0 32px}.eyebrow{font:700 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.17em;color:var(--accent)}h1{font-size:clamp(42px,7vw,72px);font-weight:normal;line-height:1.1;margin:10px 0} .lead{max-width:740px;color:var(--muted);font-size:18px}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 28px}.tools select,.tools input{border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);padding:12px 14px;min-height:46px}.tools input{flex:1;min-width:210px}
+.stats{font:13px system-ui,sans-serif;color:var(--muted);margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:18px;padding-bottom:70px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:23px;box-shadow:0 6px 18px rgba(50,35,25,.035);display:flex;flex-direction:column;gap:12px}.monogram{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:28px Georgia,serif;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--paper))}.card h2{font-size:24px;font-weight:normal;line-height:1.2;margin:0}.card h2 .in{display:block;font-size:14px;color:var(--muted);font-style:italic;margin-top:4px}.card p{font-size:15px;color:var(--muted);margin:0;flex:1}.novels{display:flex;flex-wrap:wrap;gap:7px}.novels a{font:12px system-ui,sans-serif;text-decoration:none;border:1px solid var(--line);border-radius:20px;padding:6px 9px;color:var(--accent)}.novels a:hover{background:var(--bg)}.gallery{margin:-23px -23px 0;border-radius:13px 13px 0 0;overflow:hidden;background:var(--bg)}.gallery .main{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top}.thumbs{display:flex;gap:6px;padding:8px}.thumbs button{border:2px solid transparent;border-radius:7px;padding:0;background:none;cursor:pointer;width:52px;height:52px;overflow:hidden}.thumbs button.on{border-color:var(--accent)}.thumbs img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.empty{padding:55px 0;color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 0;font:13px system-ui,sans-serif;color:var(--muted)}
+/* Menú lateral: el mismo que en index.html (los enlaces salen de lm:nav:<idioma> o de app/nav.json) */
+header{position:sticky;top:0;z-index:10}.brandbox{display:flex;align-items:center;gap:6px}
+.snav-toggle{border:0;background:none;font-size:21px;line-height:1;cursor:pointer;padding:7px 9px;border-radius:9px;color:var(--ink);flex:none}
+.snav-toggle:hover,.snav-toggle[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 12%,var(--paper));color:var(--accent)}
+.snav{position:fixed;top:var(--hh,66px);left:0;bottom:0;width:240px;z-index:9;background:var(--paper);border-right:1px solid var(--line);overflow-y:auto;padding:16px 10px 90px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;transform:translateX(-100%);visibility:hidden;transition:transform .22s ease,visibility .22s}
+body.snav-open .snav{transform:none;visibility:visible}
+.snav h2{font:600 11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:2px 12px 10px}
+.snav a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;text-decoration:none;font-size:14.5px;line-height:1.3;color:var(--ink)}
+.snav a .i{width:20px;text-align:center;flex:none}
+.snav a:hover,.snav a:focus-visible{background:var(--bg);color:var(--accent)}
+.snav a[aria-current="page"]{background:color-mix(in srgb,var(--accent) 12%,var(--paper));color:var(--accent);font-weight:600}
+.snav-back{display:none}
+@media (min-width:1180px){main,footer{transition:margin-left .22s ease}body.snav-open main,body.snav-open footer{margin-left:240px}}
+@media (max-width:1179px){.snav{box-shadow:0 8px 24px rgba(0,0,0,.18);width:min(280px,84vw)}body.snav-open .snav-back{display:block;position:fixed;inset:var(--hh,66px) 0 0 0;z-index:8;background:rgba(0,0,0,.4)}}
+</style><link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#8c2f2f">
+<link rel="icon" type="image/png" sizes="32x32" href="app/favicon-32.png">
+<link rel="apple-touch-icon" href="app/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LitFader">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head><body><header><div class="wrap"><div class="brandbox"><button type="button" class="snav-toggle" id="snavBtn" aria-controls="siteNav" aria-expanded="false" aria-label="Menú">☰</button><a class="brand" id="brand" href="./index.html">✦ LitFader</a></div><a class="back" id="back" href="./index.html">← Volver a las novelas</a></div></header>
+<aside class="snav" id="siteNav" aria-label="Menú"></aside><div class="snav-back" id="snavBack"></div>
+<main class="wrap"><section class="hero"><div class="eyebrow" id="eyebrow">Universo literario</div><h1 id="heading">Personajes</h1><p class="lead" id="lead">Descubrí a los protagonistas y personajes de las novelas. Elegí un idioma para explorar sus historias.</p></section>
+<div class="tools"><select id="lang" aria-label="Idioma"></select><input id="search" type="search" placeholder="Buscar personajes o novelas…" aria-label="Buscar personajes"></div>
+<div class="stats" id="stats"></div><div class="grid" id="grid"></div></main><footer><div class="wrap">© Robert Fader · <span id="footerText">Personajes del universo literario</span></div></footer>
+<script>
+const NAMES={ru:"Русский",es:"Español",it:"Italiano",en:"English",de:"Deutsch",fr:"Français",tr:"Türkçe",pt:"Português",cs:"Čeština",pl:"Polski",sr:"Српски",eo:"Esperanto",isv:"Medžuslovjansky",vo:"Volapük",ia:"Interlingua",ld:"Lingwa de Planeta",la:"Latina",sw:"Kiswahili",bg:"Български"};
+// Languages hidden for now (same list as HIDDEN_LANGS in index.html).
+["de","pl","vo","ia","ld","la","vec","bg","sw"].forEach(l=>delete NAMES[l]);
+const I={
+es:["Personajes","Universo literario","Descubrí a los protagonistas y personajes de las novelas. Elegí un idioma para explorar sus historias.","Buscar personajes o novelas…","Volver a las novelas","personajes","Todavía no hay fichas para este idioma. Se añadirán a medida que crezca el catálogo."],
+ru:["Персонажи","Литературная вселенная","Знакомьтесь с героями романов. Выберите язык, чтобы открыть их истории.","Поиск персонажей и романов…","К романам","персонажей","Для этого языка пока нет анкет персонажей."],
+it:["Personaggi","Universo letterario","Scopri i personaggi dei romanzi. Scegli una lingua per esplorare le loro storie.","Cerca personaggi o romanzi…","Torna ai romanzi","personaggi","Non ci sono ancora schede per questa lingua."],
+en:["Characters","Literary universe","Meet the characters of the novels. Choose a language to explore their stories.","Search characters or novels…","Back to novels","characters","No character profiles yet for this language."],
+de:["Figuren","Literarisches Universum","Entdecke die Figuren der Romane.","Figuren oder Romane suchen…","Zurück zu den Romanen","Figuren","Noch keine Figurenprofile für diese Sprache."],
+fr:["Personnages","Univers littéraire","Découvrez les personnages des romans.","Rechercher un personnage ou un roman…","Retour aux romans","personnages","Aucune fiche pour cette langue pour le moment."],
+tr:["Karakterler","Edebiyat evreni","Romanların karakterlerini keşfedin.","Karakter veya roman ara…","Romanlara dön","karakter","Bu dil için henüz karakter profili yok."],
+pt:["Personagens","Universo literário","Conheça os personagens dos romances.","Pesquisar personagens ou romances…","Voltar aos romances","personagens","Ainda não há fichas para este idioma."],
+cs:["Postavy","Literární svět","Poznejte postavy románů.","Hledat postavy nebo romány…","Zpět k románům","postav","Pro tento jazyk zatím nejsou žádné profily."],
+pl:["Postacie","Świat literacki","Poznaj bohaterów powieści.","Szukaj postaci lub powieści…","Wróć do powieści","postaci","Dla tego języka nie ma jeszcze żadnych profili."],
+sr:["Ликови","Књижевни свет","Упознајте јунаке романа и изаберите језик.","Претражи ликове или романе…","Назад на романе","ликова","За овај језик још нема профила ликова."],
+eo:["Roluloj","Literatura universo","Ekkonu la rolulojn de la romanoj.","Serĉi rolulojn aŭ romanojn…","Reen al romanoj","roluloj","Ankoraŭ ne estas rolulaj profiloj por ĉi tiu lingvo."],
+isv:["Postavy","Literaturny svět","Poznajte postavy romanov.","Iskati postavy ili romany…","Nazad k romanam","postav","Jesče net profilov."],
+vo:["Pösods","Literatüra vol","Datu pösodis romanis.","Sukön pösodis…","Geikön lü romanis","pösods","Pösodaprofils no nog dabinons."],
+bg:["Герои","Литературна вселена","Запознайте се с героите на романите.","Търсене на герои или романи…","Обратно към романите","герои","Все още няма профили за този език."],
+sw:["Wahusika","Ulimwengu wa fasihi","Wafahamu wahusika wa riwaya.","Tafuta wahusika au riwaya…","Rudi kwenye riwaya","wahusika","Bado hakuna wasifu wa wahusika kwa lugha hii."],
+la:["Personae","Universum litterarium","Personas fabularum cognosce.","Quaere personas aut fabulas…","Ad fabulas redi","personae","Nullae adhuc personae hac lingua."],
+ld:["Personajenes","Literatura universa","Konosi la personajenes de la romanes.","Sercha personajenes o romanes…","Reveni a la romanes","personajenes","No es personajenes in sey lingwa."],
+ia:["Personages","Universo litterari","Cognosce le personages del romances.","Cercar personages o romances…","Retornar al romances","personages","Ancora nulle profilos de personages pro iste lingua."]
+};
+const X={
+ru:["ЛитФадер","Персонажи литературной вселенной","Романы","Не удалось загрузить каталог."],
+es:["LitFader","Personajes del universo literario","Novelas","No se pudo cargar el catálogo."],
+it:["LitFader","Personaggi dell’universo letterario","Romanzi","Impossibile caricare il catalogo."],
+en:["LitFader","Characters of the literary universe","Novels","The catalog could not be loaded."],
+de:["LitFader","Figuren des literarischen Universums","Romane","Der Katalog konnte nicht geladen werden."],
+fr:["LitFader","Personnages de l’univers littéraire","Romans","Impossible de charger le catalogue."],
+tr:["LitFader","Edebiyat evreninin karakterleri","Romanlar","Katalog yüklenemedi."],
+pt:["LitFader","Personagens do universo literário","Romances","Não foi possível carregar o catálogo."],
+cs:["LitFader","Postavy literárního světa","Romány","Katalog se nepodařilo načíst."],
+pl:["LitFader","Postacie świata literackiego","Powieści","Nie udało się wczytać katalogu."],
+sr:["LitFader","Ликови књижевног света","Романи","Каталог није могуће учитати."],
+eo:["LitFader","Roluloj de la literatura universo","Romanoj","Ne eblis ŝargi la katalogon."],
+isv:["LitFader","Postavy literaturnogo světa","Romany","Ne bylo možno zagruziti katalog."],
+vo:["LitFader","Pösods vola literatik","Romäns","Katalog no pälodon."],
+bg:["LitFader","Герои на литературната вселена","Романи","Каталогът не можа да се зареди."],
+sw:["LitFader","Wahusika wa ulimwengu wa fasihi","Riwaya","Katalogi haikuweza kupakiwa."],
+la:["LitFader","Personae universi litterarii","Fabulae","Catalogus legi non potuit."],
+ld:["LitFader","Personajenes de la literatura universa","Romanes","La katalog no pote es karga-te."],
+ia:["LitFader","Personages del universo litterari","Romances","Le catalogo non poteva esser cargate."]
+};
+const E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const params=new URLSearchParams(location.search);let language=params.get("lang")||localStorage.getItem("litmir-lang")||"es";if(!NAMES[language])language="es";
+const sel=document.getElementById("lang");sel.innerHTML=Object.entries(NAMES).map(([k,v])=>'<option value="'+k+'">'+E(v)+'</option>').join("");sel.value=language;
+let books=[],people=[];const search=document.getElementById("search");const grid=document.getElementById("grid");
+function draw(){
+if(typeof renderNav==="function")renderNav();
+const ui=I[language]||I.es,x=X[language]||X.es;document.getElementById("brand").textContent="✦ "+x[0];document.getElementById("footerText").textContent=x[1];document.documentElement.lang=language;document.title=ui[0]+" · Robert Fader";
+document.getElementById("heading").textContent=ui[0];document.getElementById("eyebrow").textContent=ui[1];document.getElementById("lead").textContent=ui[2];search.placeholder=ui[3];document.getElementById("back").textContent="← "+ui[4];document.getElementById("back").href="./index.html#/";
+const available=new Map(books.filter(b=>b.lang===language&&!b.hidden).map(b=>[b.slug,b]));
+const q=search.value.toLocaleLowerCase();const found=people.map(p=>({p,profile:p.localizations?.[language],linked:p.novels.map(s=>available.get(s)).filter(Boolean)})).filter(x=>x.linked.length&&x.profile&&(x.profile.name+" "+x.profile.description+" "+x.linked.map(n=>n.title).join(" ")).toLocaleLowerCase().includes(q));
+const STOPW=new Set(['il','la','lo','el','los','las','the','le','les','der','die','капитан','commissario','comisario','don','доктор','капитана']);const key=x=>{const w=x.profile.name.trim().toLocaleLowerCase().split(/[\s—(]+/).filter(Boolean);return w.find(t=>!STOPW.has(t))||w[0]};const cnt={};found.forEach(x=>{const k=key(x);cnt[k]=(cnt[k]||0)+1});const order=[];const seen=new Set();found.forEach(x=>{const k=key(x);if(seen.has(k))return;seen.add(k);found.filter(y=>key(y)===k).forEach(y=>order.push(y))});found.splice(0,found.length,...order);
+document.getElementById("stats").textContent=found.length+" "+ui[5]+" · "+x[2]+": "+available.size;
+grid.innerHTML=found.length?found.map(({p,profile,linked})=>'<article class="card">'+(profile.images&&profile.images.length?'<div class="gallery"><a href="'+E(profile.images[0])+'" target="_blank" rel="noopener"><img class="main" src="'+E(profile.images[0])+'" alt="'+E(profile.name)+'" loading="lazy"></a>'+(profile.images.length>1?'<div class="thumbs">'+profile.images.map((u,i)=>'<button type="button" class="'+(i?'':'on')+'" data-src="'+E(u)+'" aria-label="'+E(profile.name)+' '+(i+1)+'"><img src="'+E(u)+'" alt="" loading="lazy"></button>').join('')+'</div>':'')+'</div>':'<div class="monogram" aria-hidden="true">'+E(profile.name.charAt(0))+'</div>')+'<h2>'+E(profile.name)+(cnt[key({profile})]>1?' <span class="in">('+E(linked.map(n=>n.title).join(", "))+')</span>':'')+'</h2><p>'+E(profile.description)+'</p><div class="novels">'+linked.map(n=>'<a href="./index.html#/'+encodeURIComponent(n.slug)+'">'+E(n.title)+'</a>').join("")+'</div></article>').join(""):'<div class="empty">'+E(ui[6])+'</div>';
+}
+grid.addEventListener("click",e=>{const b=e.target.closest(".thumbs button");if(!b)return;const g=b.closest(".gallery");const m=g.querySelector(".main");m.src=b.dataset.src;m.parentNode.href=b.dataset.src;g.querySelectorAll(".thumbs button").forEach(x=>x.classList.toggle("on",x===b))});
+sel.addEventListener("change",()=>{language=sel.value;localStorage.setItem("litmir-lang",language);params.set("lang",language);history.replaceState(null,"","?"+params.toString());draw()});search.addEventListener("input",draw);
+Promise.all([fetch("./novels/catalog.json",{cache:"no-cache"}).then(r=>r.json()),fetch("./characters/catalog.json",{cache:"no-cache"}).then(r=>r.json())]).then(([a,b])=>{books=a.novels;people=b.characters;people.forEach(p=>{const L=Object.values(p.localizations||{}).filter(Boolean),im=(L.find(l=>l.images&&l.images.length)||{}).images;if(im)L.forEach(l=>{if(!l.images||!l.images.length)l.images=im})});draw()}).catch(()=>{grid.innerHTML='<p class="empty">'+E((X[language]||X.es)[3])+'</p>'});
+/* Menú lateral */
+const SN={get(k,d){try{const v=localStorage.getItem("lm:"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lm:"+k,JSON.stringify(v))}catch(e){}}};
+let navAll=null;const wideNav=matchMedia("(min-width:1180px)");
+function navOpen(v){document.body.classList.toggle("snav-open",!!v);document.getElementById("snavBtn").setAttribute("aria-expanded",!!v)}
+function renderNav(){const box=document.getElementById("siteNav");const d=SN.get("nav:"+language,null)||(navAll&&(navAll[language]||navAll.es));if(!d){box.innerHTML="";return}
+box.innerHTML='<h2>'+E(d.h)+'</h2>'+d.items.map(([h,i,l,k])=>{const ext=/^https?:/.test(h),href=h.charAt(0)==="#"?"./index.html?lang="+encodeURIComponent(language)+h:k==="characters"?"characters.html?lang="+encodeURIComponent(language):h;
+return '<a href="'+E(href)+'"'+(ext?' target="_blank" rel="noopener"':'')+(k==="characters"?' aria-current="page"':'')+'><span class="i">'+i+'</span><span>'+E(l)+'</span></a>'}).join("");document.getElementById("snavBtn").setAttribute("aria-label",d.h)}
+(function(){const hh=()=>document.documentElement.style.setProperty("--hh",document.querySelector("header").offsetHeight+"px");hh();addEventListener("resize",hh);
+const btn=document.getElementById("snavBtn"),box=document.getElementById("siteNav");navOpen(wideNav.matches&&SN.get("snav",true));
+btn.addEventListener("click",()=>{const v=!document.body.classList.contains("snav-open");navOpen(v);if(wideNav.matches)SN.set("snav",v)});
+document.getElementById("snavBack").addEventListener("click",()=>navOpen(false));
+box.addEventListener("click",e=>{if(e.target.closest("a")&&!wideNav.matches)navOpen(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!wideNav.matches&&document.body.classList.contains("snav-open"))navOpen(false)});
+const sync=()=>navOpen(wideNav.matches&&SN.get("snav",true));if(wideNav.addEventListener)wideNav.addEventListener("change",sync);else wideNav.addListener(sync);
+renderNav();fetch("./app/nav.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{navAll=j;renderNav()}).catch(()=>{});})();
+</script></body></html>

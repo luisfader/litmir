@@ -1,0 +1,117 @@
+{
+  "intro": "Questo orologio non segna le ore: segna chi e che cosa incontri nel romanzo. Ogni volta che leggi un capitolo, le lancette vanno avanti e si apre una nuova ora: un personaggio o un luogo. Tocca un'ora per saperne di più.",
+  "ui": {
+    "person": "Personaggio",
+    "place": "Luogo",
+    "event": "Evento",
+    "now": "Sono le {h}: hai scoperto {k} ore su {t}.",
+    "start": "È mezzanotte e il gioco non è ancora cominciato. Leggi il primo capitolo!",
+    "full": "Le dodici ore sono tutte scoperte. Ma questo orologio ha un segreto: una tredicesima campanella…",
+    "bell": "La tredicesima campanella ha suonato: l'orologio è completo!",
+    "list": "Le ore del romanzo"
+  },
+  "bell": {
+    "id": "campanella",
+    "icon": "🔔",
+    "name": "La tredicesima campanella",
+    "kind": "event",
+    "at": "09.md",
+    "what": "La Festa delle Tredici Campanelle: una volta l'anno il Grande Orologio suona tredici rintocchi. Durante la tredicesima ora tutti si scambiano un ricordo, perché senza memoria non c'è felicità.",
+    "secrets": [
+      {"at": "10.md", "text": "In primavera la torre suona un rintocco solo, alle otto e ventitré. Lo suona a mano Zeno il Giovane, per aiutare Franco nel momento più importante."}
+    ]
+  },
+  "hours": [
+    {
+      "id": "orologio", "icon": "🕰", "name": "Il Grande Orologio", "short": "Orologio", "kind": "place", "at": "01.md",
+      "what": "Sta nella torre di Piazza Grande da cento anni. Una notte d'inverno suona tredici rintocchi invece di dodici: il Gioco del Tempo è cominciato.",
+      "secrets": [
+        {"at": "05.md", "text": "Non è sempre esistito: è un regalo del Maestro Zeno, orologiaio, alla città triste di cento anni fa."},
+        {"at": "08.md", "text": "Sopra le campane c'è una stanza segreta, piena di mille orologi da taschino."}
+      ]
+    },
+    {
+      "id": "franco", "icon": "👦", "name": "Franco", "short": "Franco", "kind": "person", "at": "01.md",
+      "what": "Il presidente di Sinea. È buono, un po' timido, ma coraggioso. Risolve il primo indovinello guardando la torre.",
+      "secrets": [
+        {"at": "10.md", "text": "In primavera, sotto la prima stella, chiede a Chiara di sposarlo una seconda volta. Questa volta il momento lo sceglie lui."}
+      ]
+    },
+    {
+      "id": "chiara", "icon": "👧", "name": "Chiara", "short": "Chiara", "kind": "person", "at": "01.md",
+      "what": "La vicepresidente e la fidanzata di Franco. È allegra e intuitiva: spesso capisce le cose prima degli altri.",
+      "secrets": [
+        {"at": "07.md", "text": "È lei a trovare nell'Archivio la vecchia lettera con l'indirizzo della bottega del Maestro Zeno."},
+        {"at": "10.md", "text": "La sua risposta: «Sì! Per tutte le ore! Anche per la tredicesima!»"}
+      ]
+    },
+    {
+      "id": "marco", "icon": "👴", "name": "Amedeo", "short": "Amedeo", "kind": "person", "at": "01.md",
+      "what": "L'inventore del Risatomat, con la scala a rotelle e gli occhiali sempre sporchi di polvere. Sale sulla torre e conta le campane.",
+      "secrets": [
+        {"at": "03.md", "text": "Nella soffitta trova un libro antico: «Le regole del Gioco del Tempo». Ma la pagina più importante è strappata."},
+        {"at": "09.md", "text": "Lavora nella torre con Zeno il Giovane e impara i segreti del mestiere di orologiaio."}
+      ]
+    },
+    {
+      "id": "custode", "icon": "🎩", "name": "Il Custode del Tempo", "short": "Custode", "kind": "person", "at": "01.md",
+      "what": "Firma i biglietti dorati con una calligrafia antica. Ogni giorno manda un indovinello alla città. Nessuno sa chi è.",
+      "secrets": [
+        {"at": "02.md", "text": "Per un secondo appare in fondo al mercato: ha un lungo cappotto grigio pieno di orologi e prende appunti su un taccuino."},
+        {"at": "06.md", "text": "È il nipote del Maestro Zeno. Ha lasciato Sinea settant'anni fa."},
+        {"at": "08.md", "text": "Si chiama Zeno il Giovane e ha novant'anni. Non vuole distruggere la città: vuole solo che la città si ricordi."}
+      ]
+    },
+    {
+      "id": "mercato", "icon": "🍎", "name": "Il mercato dei cento colori", "short": "Mercato", "kind": "place", "at": "02.md",
+      "what": "Il posto più allegro di Sinea. Qui la città perde la sua prima ora: tutti corrono velocissimi, come in un film muto.",
+      "secrets": [
+        {"at": "02.md", "text": "La risposta che ferma la corsa è «il Grande Orologio»: corre sempre, ma non si stanca mai."}
+      ]
+    },
+    {
+      "id": "parco", "icon": "🎈", "name": "Il Parco degli Istanti", "short": "Parco", "kind": "place", "at": "04.md",
+      "what": "Il quartiere dei passeggini e dei gelati. Qui il tempo si congela: un palloncino rosso resta fermo in aria e tre piccioni restano bloccati in volo.",
+      "secrets": [
+        {"at": "04.md", "text": "Il tempo si sveglia quando tutta la gente ricorda insieme il giorno del Risatomat."}
+      ]
+    },
+    {
+      "id": "ottavio", "icon": "🍦", "name": "Ottavio", "short": "Ottavio", "kind": "person", "at": "04.md",
+      "what": "Il gelataio. Un tempo era il presidente cattivo della città; oggi offre i coni a tutti con una risatina.",
+      "secrets": [
+        {"at": "07.md", "text": "La sua gelateria era la bottega del Maestro Zeno. Sotto il pavimento dormiva la chiave a forma di cucù."},
+        {"at": "09.md", "text": "Inventa il gelato «Tredicesimo Sapore». Che gusto ha? «Sa di domenica mattina»."}
+      ]
+    },
+    {
+      "id": "stazione", "icon": "🚂", "name": "La Vecchia Stazione", "short": "Stazione", "kind": "place", "at": "05.md",
+      "what": "Chiusa da cent'anni, oltre la periferia, con l'edera verde sulle colonne. L'orologio della stazione è fermo sulle 13:00.",
+      "secrets": [
+        {"at": "05.md", "text": "Dietro una porta che non è mai esistita c'è un corridoio di fotografie antiche: la Sinea di cento anni fa."},
+        {"at": "08.md", "text": "La chiave cucù apre la porticina di ferro: dietro, una scala a chiocciola sale fino alla torre."}
+      ]
+    },
+    {
+      "id": "maestro", "icon": "🛠", "name": "Il Maestro Zeno", "short": "Maestro Zeno", "kind": "person", "at": "05.md",
+      "what": "L'orologiaio che ha costruito il Grande Orologio e l'ha regalato alla città. È stato il primo Custode del Tempo.",
+      "secrets": [
+        {"at": "06.md", "text": "Ci ha lavorato per dieci anni e non ha chiesto niente. Voleva solo che la gente alzasse gli occhi e sorridesse all'ora giusta."}
+      ]
+    },
+    {
+      "id": "tempesta", "icon": "📚", "name": "La signora Tempesta", "short": "Tempesta", "kind": "person", "at": "06.md",
+      "what": "La direttrice dell'Archivio della Città, con tre penne nel taschino e un sorriso antico. Conosce la memoria di Sinea meglio di tutti.",
+      "secrets": [
+        {"at": "09.md", "text": "Per la festa apre nell'Archivio la mostra «Cento anni di Sinea». La coda arriva fino in Piazza Grande."}
+      ]
+    },
+    {
+      "id": "luca", "icon": "🎭", "name": "Luca il comico", "short": "Luca", "kind": "person", "at": "08.md",
+      "what": "Il comico del Teatro delle Risate. Quando arriva l'ultimo indovinello sale sul palco dei discorsi e fa discutere tutta la piazza.",
+      "secrets": [
+        {"at": "09.md", "text": "Vuole chiamare la festa «La Notte dell'Orologio Ubriaco». Il Consiglio dice di no."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1151 @@
+{
+ "papers": {
+  "ru": {
+   "name": "Вестник миров",
+   "tagline": "Политические события, которые происходят на фоне романов Роберта Фадера",
+   "edition": "Политика · Хроника романов",
+   "issue": "Пополняется с выходом новых глав",
+   "disclaimer": "Все события взяты из романов этого сайта. У каждого романа свой мир и своё время, поэтому хронология разных романов не совпадает."
+  },
+  "es": {
+   "name": "Gaceta de los Mundos",
+   "tagline": "Los acontecimientos políticos que ocurren de fondo en las novelas de Robert Fader",
+   "edition": "Política · Crónica de las novelas",
+   "issue": "Se actualiza con cada capítulo nuevo",
+   "disclaimer": "Todos los hechos salen de las novelas de este sitio. Cada novela tiene su propio mundo y su propio tiempo: la cronología de una novela no coincide con la de otra."
+  },
+  "it": {
+   "name": "Gazzetta dei Mondi",
+   "tagline": "Gli eventi politici che accadono sullo sfondo dei romanzi di Robert Fader",
+   "edition": "Politica · Cronaca dei romanzi",
+   "issue": "Si aggiorna con ogni nuovo capitolo",
+   "disclaimer": "Tutti i fatti vengono dai romanzi di questo sito. Ogni romanzo ha il suo mondo e il suo tempo: la cronologia di un romanzo non coincide con quella di un altro."
+  },
+  "sr": {
+   "name": "Весник светова",
+   "tagline": "Политички догађаји који се одвијају у позадини романа Роберта Фадера",
+   "edition": "Политика · Хроника романа",
+   "issue": "Допуњује се са сваким новим поглављем",
+   "disclaimer": "Сви догађаји потичу из романа на овом сајту. Сваки роман има свој свет и своје време, па се хронологије различитих романа не поклапају."
+  },
+  "cs": {
+   "name": "Kronika světů",
+   "tagline": "Politické události, které se odehrávají v pozadí románů Roberta Fadera",
+   "edition": "Politika · Kronika románů",
+   "issue": "Doplňuje se s každou novou kapitolou",
+   "disclaimer": "Všechny události pocházejí z románů na tomto webu. Každý román má svůj svět a svůj čas, a proto se chronologie jednotlivých románů neshodují."
+  }
+ },
+ "articles": [
+  {
+   "slug": "vzryv-na-marittime",
+   "lang": "ru",
+   "date": "2026-11-30",
+   "order": 7,
+   "section": "Венеция",
+   "title": "Гондола без гондольера взорвалась у причала Стационе Мариттима",
+   "deck": "Лодка без мотора разогналась до пятидесяти узлов и врезалась в пассажирский порт. Горит терминал, есть лёгкие раненые. Владелец гондолы не установлен.",
+   "novels": [
+    "venecianskaya-maska-pesn-siren"
+   ],
+   "ch": [
+    7,
+    7
+   ],
+   "lead": true
+  },
+  {
+   "slug": "alessio-mer-venecii",
+   "lang": "ru",
+   "date": "2026-11-30",
+   "order": 3,
+   "section": "Венеция",
+   "title": "Алессио избран мэром Венеции: 87 процентов на референдуме",
+   "deck": "Россини ушёл в отставку, но город отказался от трёхмесячной кампании и проголосовал за одно имя накануне карнавала. Вице-мэром стала Лаура.",
+   "novels": [
+    "venecianskaya-maska-pesn-siren"
+   ],
+   "ch": [
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "sever-otricaet-sankcii",
+   "lang": "ru",
+   "date": "2026-11-25",
+   "order": 12,
+   "section": "Синея",
+   "title": "Северный Город: «Мы никогда не вводили санкций против Синеи»",
+   "deck": "Мэр Альфредо Гранде вернулся из Северного Города. Блокада, по опубликованным документам, была организована изнутри; откуда взялись франки — неизвестно.",
+   "novels": [
+    "chernyj-rynok"
+   ],
+   "ch": [
+    20,
+    27
+   ]
+  },
+  {
+   "slug": "sineya-frank",
+   "lang": "ru",
+   "date": "2026-11-22",
+   "order": 12,
+   "section": "Синея",
+   "title": "Синея переходит на франк Северного Города",
+   "deck": "Особый совет по экономической стабилизации ввёл валюту страны, наложившей на город санкции. Пенсии урезаны на треть, бюджет полиции — втрое больше, набрана Гвардия стабильности.",
+   "novels": [
+    "chernyj-rynok"
+   ],
+   "ch": [
+    1,
+    12
+   ]
+  },
+  {
+   "slug": "citta-del-nord-cupola",
+   "lang": "it",
+   "date": "2026-11-19",
+   "order": 23,
+   "section": "Città del Nord",
+   "title": "Città del Nord esce dalla cupola: ANIMA spenta, BOREA passa ai cittadini",
+   "deck": "Una ragazza di Sinea usata come chiave, un caffè del 1902 che suona «Penombra misteriosa» e la sindaca Altieri sulla scalinata: «Parlatevi. Chiamate vostra madre».",
+   "novels": [
+    "onde-d-amore-3"
+   ],
+   "ch": [
+    17,
+    23
+   ]
+  },
+  {
+   "slug": "nekrologiya-voda",
+   "lang": "ru",
+   "date": "2026-11-04",
+   "order": 18,
+   "section": "Некрология",
+   "title": "Совет Некрологии уступил: вода больше не зависит от индекса гармонии",
+   "deck": "После трёх дней протестов глава Совета Савелий Гранов принял требования охладителей. Фонтаны первого яруса отключены насовсем.",
+   "novels": [
+    "siyayushchij-gorizont"
+   ],
+   "ch": [
+    17,
+    18
+   ]
+  },
+  {
+   "slug": "golos-nekrologii",
+   "lang": "ru",
+   "date": "2026-11-04",
+   "order": 18,
+   "section": "Некрология",
+   "title": "Победительница конкурса «Сияющий горизонт» отказалась от титула Голоса Некрологии",
+   "deck": "Оксана Петрова не приняла ни места на первом ярусе, ни места в Совете и покинула подземный город.",
+   "novels": [
+    "siyayushchij-gorizont"
+   ],
+   "ch": [
+    17,
+    18
+   ]
+  },
+  {
+   "slug": "nekrologiya-fontany",
+   "lang": "ru",
+   "date": "2026-11-04",
+   "order": 14,
+   "section": "Некрология",
+   "title": "Тысячи жителей нижних ярусов вышли к фонтанам с пустыми кружками",
+   "deck": "Охладители ушли со смены после того, как КОРОЛЕВА отказала больному в воде. Совет молчит, а на экранах звучит поддельное обращение.",
+   "novels": [
+    "siyayushchij-gorizont"
+   ],
+   "ch": [
+    11,
+    14
+   ]
+  },
+  {
+   "slug": "duel-na-ploshchadi-dante",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 19,
+   "section": "Синея",
+   "title": "Смех снова разрешён: мэр Гранде засмеялся на дуэли анекдотов и ушёл в отставку",
+   "deck": "Постановление № 17 отменено, двадцать три задержанных освобождены. Бывший мэр собирается продавать мороженое.",
+   "novels": [
+    "grustnyj-gorod"
+   ],
+   "ch": [
+    17,
+    19
+   ]
+  },
+  {
+   "slug": "operaciya-tishina",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 15,
+   "section": "Синея",
+   "title": "Операция «Тишина»: в Синее задержаны 23 человека",
+   "deck": "Им вменяют «участие в незаконном собрании», «распространение запрещённых песен» и «организацию массового веселья».",
+   "novels": [
+    "grustnyj-gorod"
+   ],
+   "ch": [
+    13,
+    15
+   ]
+  },
+  {
+   "slug": "postanovlenie-17",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 2,
+   "section": "Синея",
+   "title": "Мэр Синеи запретил публичный смех",
+   "deck": "Постановление № 17 «Об общественном поведении» запрещает громкий смех, улыбки, песни и танцы. Министерство чувств будет контролировать эмоции горожан.",
+   "novels": [
+    "grustnyj-gorod"
+   ],
+   "ch": [
+    1,
+    2
+   ]
+  },
+  {
+   "slug": "novye-pravila-utopii",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 65,
+   "section": "Наша Утопия",
+   "title": "Власть в Утопии перешла к Оксане: курить и делать татуировки запрещено",
+   "deck": "Новый лидер крепости пообещала мир с Некрологией и объявила четыре правила.",
+   "novels": [
+    "predchuvstvie-2"
+   ],
+   "ch": [
+    62,
+    65
+   ]
+  },
+  {
+   "slug": "perevorot-v-nekrologii",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 65,
+   "section": "Некрология",
+   "title": "В Некрологии арестованы акционеры: «Вся власть теперь принадлежит мне»",
+   "deck": "Наталья-врач объявила о раскрытом заговоре и приказала армии уничтожить крепость.",
+   "novels": [
+    "predchuvstvie-2"
+   ],
+   "ch": [
+    64,
+    65
+   ]
+  },
+  {
+   "slug": "impichment-luisa",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 48,
+   "section": "Наша Утопия",
+   "title": "Импичмент: Луис лишён звания Главы Крепости",
+   "deck": "Жители единогласно проголосовали за его отстранение после обвинений в переговорах с Некрологией. Новым лидером избрана Наталья.",
+   "novels": [
+    "predchuvstvie-2"
+   ],
+   "ch": [
+    46,
+    48
+   ]
+  },
+  {
+   "slug": "gibel-roberta",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 27,
+   "section": "Наша Утопия",
+   "title": "Основатель «Нашей Утопии» Роберт убит у ворот крепости",
+   "deck": "Убийцей оказалась его бывшая жена. Руководство крепостью перешло к Луису.",
+   "novels": [
+    "predchuvstvie-2"
+   ],
+   "ch": [
+    20,
+    27
+   ]
+  },
+  {
+   "slug": "madrid-anomaliya",
+   "lang": "ru",
+   "date": "2026-11-01",
+   "order": 24,
+   "section": "Мадрид",
+   "title": "Мадрид после карнавала: город во власти аномалии",
+   "deck": "Сотни звонков в полицию, призрачные колонны на улицах и вопросы к властям о Северном альянсе.",
+   "novels": [
+    "dikij-chas-karnaval-razdora"
+   ],
+   "ch": [
+    1,
+    24
+   ]
+  },
+  {
+   "slug": "ischezayushchie-doma",
+   "lang": "ru",
+   "date": "2026-11-01",
+   "order": 22,
+   "section": "Синея",
+   "title": "В Синее исчезают дома — вместе с жильцами",
+   "deck": "На месте зданий не остаётся ни обломков, ни следов пожара. Причины неизвестны.",
+   "novels": [
+    "prizrachnyj-poezd"
+   ],
+   "ch": [
+    20,
+    22
+   ]
+  },
+  {
+   "slug": "subsecretario-capital",
+   "lang": "es",
+   "date": "2026-11-03",
+   "order": 19,
+   "section": "Gobierno",
+   "title": "Fracasa el plan del Subsecretario de Anomalías Espaciales para devolver la capital a Buenos Aires",
+   "deck": "Rodrigo Echeverría Paz quería armar un espejo dimensional en el kilómetro cero porteño. Una joven mendocina y seis scouts se lo impidieron.",
+   "novels": [
+    "anomalia"
+   ],
+   "ch": [
+    15,
+    19
+   ]
+  },
+  {
+   "slug": "primeros-decretos",
+   "lang": "es",
+   "date": "2026-10-30",
+   "order": 51,
+   "section": "Gobierno",
+   "title": "Los primeros decretos del presidente Fader: feriado de cosecha y firma en la finca",
+   "deck": "Según Karl Fader, el mandatario todavía no se dio cuenta de que es presidente.",
+   "novels": [
+    "el-misterio-de-los-fader"
+   ],
+   "ch": [
+    51,
+    51
+   ]
+  },
+  {
+   "slug": "mendoza-capital",
+   "lang": "es",
+   "date": "2026-10-30",
+   "order": 51,
+   "section": "Gobierno",
+   "title": "Mendoza, nueva capital de la Argentina; Sergio Fader, presidente",
+   "deck": "El anuncio se hizo desde el escenario de la Vendimia. Esa misma noche, la logia ordenó irse del país.",
+   "novels": [
+    "el-misterio-de-los-fader"
+   ],
+   "ch": [
+    51,
+    51
+   ]
+  },
+  {
+   "slug": "republica-turquesa",
+   "lang": "es",
+   "date": "2026-10-26",
+   "order": 35,
+   "section": "Nuestra Utopía",
+   "title": "Nace la República Turquesa, con capital en Viktoria",
+   "deck": "Robert anunció el nuevo nombre en el homenaje a Vika, caída durante la defensa de la fortaleza.",
+   "novels": [
+    "la-corazonada"
+   ],
+   "ch": [
+    35,
+    35
+   ]
+  },
+  {
+   "slug": "invasion-potencia-central",
+   "lang": "es",
+   "date": "2026-10-26",
+   "order": 34,
+   "section": "Nuestra Utopía",
+   "title": "Nuestra Utopía rechaza la invasión de la Potencia Central",
+   "deck": "Cinco bombarderos nucleares fueron derribados a tiempo. Detrás del rescate estaba una revuelta de esclavos en Necrología.",
+   "novels": [
+    "la-corazonada"
+   ],
+   "ch": [
+    28,
+    34
+   ]
+  },
+  {
+   "slug": "consejo-parlamentarios",
+   "lang": "es",
+   "date": "2026-10-26",
+   "order": 19,
+   "section": "Nuestra Utopía",
+   "title": "El Consejo de Seguridad vota por el diálogo, pero los salvajes no quieren negociar",
+   "deck": "Luis votó en contra y Kennet se abstuvo. Tras el fracaso de los parlamentarios, el consejo militar prepara la defensa.",
+   "novels": [
+    "la-corazonada"
+   ],
+   "ch": [
+    15,
+    19
+   ]
+  },
+  {
+   "slug": "venezia-rivoluzione",
+   "lang": "it",
+   "date": "2026-10-30",
+   "order": 30,
+   "section": "Venezia",
+   "title": "La rivolta popolare libera Venezia: Alessio acclamato sindaco",
+   "deck": "Arrestato il Provveditore della Loggia mentre fuggiva con lingotti d'oro. Nicolò Dandolo si è consegnato.",
+   "novels": [
+    "maschera-di-venezia"
+   ],
+   "ch": [
+    28,
+    30
+   ]
+  },
+  {
+   "slug": "venezia-sindaco-dandolo",
+   "lang": "it",
+   "date": "2026-10-30",
+   "order": 27,
+   "section": "Venezia",
+   "title": "Si dimette il sindaco Rossini, il consiglio comunale nomina Nicolò Dandolo",
+   "deck": "La prima diretta del nuovo sindaco si è trasformata in una rivolta in studio.",
+   "novels": [
+    "maschera-di-venezia"
+   ],
+   "ch": [
+    27,
+    27
+   ]
+  },
+  {
+   "slug": "venezia-coprifuoco",
+   "lang": "it",
+   "date": "2026-10-30",
+   "order": 25,
+   "section": "Venezia",
+   "title": "Coprifuoco a Venezia per il «Matevirus»",
+   "deck": "Lumi blu, canali dichiarati avvelenati e medici della peste nelle calli. Ma l'epidemia era falsa.",
+   "novels": [
+    "maschera-di-venezia"
+   ],
+   "ch": [
+    18,
+    25
+   ]
+  },
+  {
+   "slug": "necropoli-cade",
+   "lang": "it",
+   "date": "2026-10-23",
+   "order": 24,
+   "section": "La Nostra Utopia",
+   "title": "Cade il regime di Necropoli, il suo esercito annientato alle porte di Utopia",
+   "deck": "A guidare i ribelli è Natalia, la moglie di Robert creduta morta. Luis lascia la fortezza.",
+   "novels": [
+    "presentimento"
+   ],
+   "ch": [
+    24,
+    24
+   ]
+  },
+  {
+   "slug": "bandiera-bianca",
+   "lang": "it",
+   "date": "2026-10-23",
+   "order": 9,
+   "section": "La Nostra Utopia",
+   "title": "Bandiera bianca respinta: i selvaggi rifiutano di trattare con Utopia",
+   "deck": "Robert e Luis hanno tentato il dialogo. Intanto nei cieli compaiono gli aerei della Potenza Centrale.",
+   "novels": [
+    "presentimento"
+   ],
+   "ch": [
+    6,
+    9
+   ]
+  },
+  {
+   "slug": "tirkizna-prestonica",
+   "lang": "sr",
+   "date": "2026-11-03",
+   "order": 49,
+   "section": "Утопија",
+   "title": "Утопија је сада Тиркизна Престоница",
+   "deck": "Луис је нови вођа заједнице. Софија неће бити погубљена, али је протерана.",
+   "novels": [
+    "predosecaj"
+   ],
+   "ch": [
+    49,
+    49
+   ]
+  },
+  {
+   "slug": "bitka-za-prestonicu",
+   "lang": "sr",
+   "date": "2026-11-03",
+   "order": 49,
+   "section": "Утопија",
+   "title": "Утопија одбранила зидине, Роберт погинуо",
+   "deck": "После смрти Архитекте Централна Сила се повукла у хаосу.",
+   "novels": [
+    "predosecaj"
+   ],
+   "ch": [
+    46,
+    49
+   ]
+  },
+  {
+   "slug": "sudjenje-sofiji",
+   "lang": "sr",
+   "date": "2026-11-03",
+   "order": 21,
+   "section": "Утопија",
+   "title": "Суђење Софији завршено без одлуке",
+   "deck": "Скупштина се поделила између смртне казне, дуге патње и затвора.",
+   "novels": [
+    "predosecaj"
+   ],
+   "ch": [
+    20,
+    21
+   ]
+  },
+  {
+   "slug": "praha-se-rozsvitila",
+   "lang": "cs",
+   "date": "2026-10-30",
+   "order": 30,
+   "section": "Praha",
+   "title": "Praha se znovu rozsvítila: ostrovy nad městem zmizely",
+   "deck": "Po třech dnech se černé hrady rozpadly a z řetězů se sypaly světlušky.",
+   "novels": [
+    "ostrovy-nad-prahou"
+   ],
+   "ch": [
+    30,
+    30
+   ]
+  },
+  {
+   "slug": "ostrovy-nad-prahou",
+   "lang": "cs",
+   "date": "2026-10-30",
+   "order": 9,
+   "section": "Praha",
+   "title": "Nouzový stav v Praze: nad městem visí pět ostrovů",
+   "deck": "V centru nefunguje elektřina, voda ani telefony. Armádní vrtulníky musely přistát na okraji města.",
+   "novels": [
+    "ostrovy-nad-prahou"
+   ],
+   "ch": [
+    9,
+    9
+   ]
+  },
+  {
+   "slug": "princezna-ludmila",
+   "lang": "cs",
+   "date": "2026-10-26",
+   "order": 8,
+   "section": "Praha",
+   "title": "Princezna Ludmila: „Praha patří mně“",
+   "deck": "Lidé stojí na ulicích s prázdnýma očima, sochy z Karlova mostu sestoupily do města.",
+   "novels": [
+    "podzemni-tajemstvi"
+   ],
+   "ch": [
+    8,
+    8
+   ]
+  },
+  {
+   "slug": "lazaret",
+   "lang": "cs",
+   "date": "2026-10-25",
+   "order": 37,
+   "section": "Naše utopie",
+   "title": "Armáda Centrální mocnosti se u mlýna rozpadla",
+   "deck": "Na pomoc přišli lidé s bílým křížem. Plukovník Hrubý se vzdal.",
+   "novels": [
+    "predtucha"
+   ],
+   "ch": [
+    36,
+    37
+   ]
+  },
+  {
+   "slug": "smernice-42",
+   "lang": "cs",
+   "date": "2026-10-25",
+   "order": 31,
+   "section": "Naše utopie",
+   "title": "Ultimátum Centrální mocnosti: 24 hodin na složení zbraní",
+   "deck": "Mocnost žádá vydání Roberta, Luise, Jany, Lucie a Vlčího knížete. Naši utopii označila za teroristickou organizaci.",
+   "novels": [
+    "predtucha"
+   ],
+   "ch": [
+    30,
+    31
+   ]
+  },
+  {
+   "slug": "hlasovani-v-utopii",
+   "lang": "cs",
+   "date": "2026-10-25",
+   "order": 23,
+   "section": "Naše utopie",
+   "title": "Naše utopie hlasovala: zůstaneme a budeme bránit hradby",
+   "deck": "Pro boj hlasovalo 283 dospělých, pro odchod 22. Ti, kdo chtěli odejít, dostali jídlo, zbraně a mapy.",
+   "novels": [
+    "predtucha"
+   ],
+   "ch": [
+    23,
+    23
+   ]
+  },
+  {
+   "slug": "verdegrad-solnce",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 12,
+   "section": "Вердеград",
+   "title": "Вердеград провозгласил Наталью королевой, но она попросила называть её Солнцем",
+   "deck": "В первую ночь после пробуждения крепости город выбрал руководителя прямо у крепостной стены. Порядок на улицах обеспечивает добровольная стража.",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    10,
+    12
+   ]
+  },
+  {
+   "slug": "verdegrad-mer-sinei",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 13,
+   "section": "Вердеград",
+   "title": "Мэр Синеи: оснований для паники из-за Вердеграда нет",
+   "deck": "Городские каналы показывают сияющие башни над соседним городом. Мэр обещает предупредить жителей, если появится реальная опасность.",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    13,
+    13
+   ]
+  },
+  {
+   "slug": "shturm-severnyh-vorot",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 14,
+   "section": "Вердеград",
+   "title": "Штурм северных ворот: призрачное войско пробило стену и похитило музыканта крепости",
+   "deck": "Таран проломил стену у северных ворот, гаргульи забросали стражу гранатами. Вместе с музыкантом нападавшие увезли рояль.",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    14,
+    14
+   ]
+  },
+  {
+   "slug": "assambleya-verdegrada",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 17,
+   "section": "Вердеград",
+   "title": "Вместо эвакуации — спасательная операция: ассамблея Вердеграда отправила автобус за похищенным музыкантом",
+   "deck": "Жители переоборудовали городской автобус, колонна дошла до тёмной крепости противника. Музыкант освобождён, рояль вернулся в город.",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    16,
+    17
+   ]
+  },
+  {
+   "slug": "ubezhishche-zhyulenu",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 18,
+   "section": "Вердеград",
+   "title": "Временный совет спорил, изгнать ли бывшего вражеского солдата",
+   "deck": "Часть совета требовала изоляции или изгнания. Солнце Вердеграда: «Осторожность не должна превращаться в жестокость».",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    18,
+    18
+   ]
+  },
+  {
+   "slug": "melodiya-povinoveniya",
+   "lang": "ru",
+   "date": "2026-11-03",
+   "order": 23,
+   "section": "Вердеград",
+   "title": "Ночь под мелодией повиновения: Вердеград освободился, крепость исчезла",
+   "deck": "Чужая воля подчинила игру музыканта и остановила город. Жители старого квартала будили соседей голосами; к утру крепость растворилась вместе с музыкантом.",
+   "novels": [
+    "volny-lyubvi-krepost"
+   ],
+   "ch": [
+    20,
+    23
+   ]
+  },
+  {
+   "slug": "sinea-pioggia-nera",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 10,
+   "section": "Sinea",
+   "title": "Pioggia nera su Sinea: una notte di risse, barricate e uomini armati",
+   "deck": "Strade bloccate da cassonetti in fiamme, pietre contro le auto. La violenza si è fermata di colpo; sopra la città ora c'è una torre nuova.",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    3,
+    10
+   ]
+  },
+  {
+   "slug": "verdegrado-sole",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 19,
+   "section": "Verdegrado",
+   "title": "Verdegrado proclama Natalia regina, ma lei chiede di essere chiamata Sole",
+   "deck": "Nella prima notte dopo il risveglio della fortezza la città sceglie la sua guida in piazza. Nasce la prima guardia di volontari.",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    19,
+    19
+   ]
+  },
+  {
+   "slug": "assalto-porta-nord",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 20,
+   "section": "Verdegrado",
+   "title": "Assalto alla porta nord: un esercito fantasma apre una breccia e rapisce il musicista",
+   "deck": "Cavalieri, fanti e lanzichenecchi agli ordini del Komtur. Con il musicista gli assalitori hanno portato via anche il pianoforte delle mura.",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    20,
+    20
+   ]
+  },
+  {
+   "slug": "assemblea-verdegrado",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 23,
+   "section": "Verdegrado",
+   "title": "Dall'assemblea di Verdegrado parte un autobus per liberare il musicista",
+   "deck": "Abitanti e artisti di Sinea trasformano un autobus di linea. Il musicista è libero, il pianoforte torna in città, la fortezza nemica svanisce.",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    22,
+    23
+   ]
+  },
+  {
+   "slug": "rifugio-julien",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 24,
+   "section": "Verdegrado",
+   "title": "Il consiglio provvisorio discute se cacciare il soldato nemico",
+   "deck": "C'era chi voleva isolarlo o espellerlo. Il Sole di Verdegrado: «La prudenza non deve diventare crudeltà».",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    24,
+    24
+   ]
+  },
+  {
+   "slug": "melodia-obbedienza",
+   "lang": "it",
+   "date": "2026-11-06",
+   "order": 26,
+   "section": "Verdegrado",
+   "title": "La notte della melodia dell'obbedienza: Verdegrado si libera, la fortezza scompare",
+   "deck": "Una volontà estranea ha fermato la città attraverso il pianoforte. Il quartiere vecchio ha risvegliato i vicini con voci e ninne nanne.",
+   "novels": [
+    "onde-d-amore"
+   ],
+   "ch": [
+    25,
+    26
+   ]
+  },
+  {
+   "slug": "pangeya-pala",
+   "lang": "ru",
+   "date": "2026-11-17",
+   "order": 4,
+   "section": "Мир",
+   "title": "Пангея пала: Майлз и его Совет высажены на необитаемый остров",
+   "deck": "После ультиматума «десять дней на выбор стороны» объединённый флот взял Кристал-Шорс. Казней не будет: «Мы не убийцы».",
+   "novels": [
+    "predchuvstvie-2-4"
+   ],
+   "ch": [
+    31,
+    46
+   ]
+  },
+  {
+   "slug": "biryuzovaya-federaciya",
+   "lang": "ru",
+   "date": "2026-11-17",
+   "order": 3,
+   "section": "Наша Утопия",
+   "title": "Люсия и Вася избраны главами «Нашей Утопии». Создана Бирюзовая Федерация",
+   "deck": "Совет трёх отказался баллотироваться. На вокзале Новой Миссии пять столов единогласно проголосовали за Федерацию и за мир с Северным Союзом.",
+   "novels": [
+    "predchuvstvie-2-4"
+   ],
+   "ch": [
+    47,
+    48
+   ]
+  },
+  {
+   "slug": "portret-osnovatelya",
+   "lang": "ru",
+   "date": "2026-11-17",
+   "order": 2,
+   "section": "Синея",
+   "title": "Портрет основателя вернулся в музей. Форсе и Ровере отправлены в отставку",
+   "deck": "Мэр Гранде: «Луис дома». Миллион драконов вознаграждения ушёл городу, коллекция Моралеса — музею.",
+   "novels": [
+    "pokhititel-serdec-portret-osnovatelya"
+   ],
+   "ch": [
+    18,
+    51
+   ]
+  },
+  {
+   "slug": "karnaval-sinei",
+   "lang": "ru",
+   "date": "2026-11-17",
+   "order": 1,
+   "section": "Синея",
+   "title": "После карнавала: Альфредо Гранде подписал постановление № 15",
+   "deck": "Триста тысяч восковых масок, загадочный распорядитель Нуллио и «Постановление № 13», которого мэр не подписывал. Теперь маски — только картонные.",
+   "novels": [
+    "karnaval-sinei"
+   ],
+   "ch": [
+    1,
+    112
+   ]
+  },
+  {
+   "slug": "pacto-del-lago",
+   "lang": "es",
+   "date": "2026-11-17",
+   "order": 3,
+   "section": "Nuestra Utopía",
+   "title": "El Refugio rompe con el Gobierno Central y firma el Pacto del Lago con la República Turquesa",
+   "deck": "Luis renunció a la Federación de Repúblicas por la Libertad y a «decidir solo». El mayor Kessler se fue sin disparar un tiro.",
+   "novels": [
+    "la-corazonada-2"
+   ],
+   "ch": [
+    28,
+    31
+   ],
+   "lead": true
+  },
+  {
+   "slug": "refugio-tratado",
+   "lang": "es",
+   "date": "2026-11-17",
+   "order": 2,
+   "section": "Nuestra Utopía",
+   "title": "El Refugio firma con el Gobierno Central a las tres de la mañana",
+   "deck": "Guarnición federal, control de las turbinas y «coordinación» con la capital. Antes de la firma, un pueblo entero se convirtió en un círculo negro.",
+   "novels": [
+    "la-corazonada-2"
+   ],
+   "ch": [
+    8,
+    10
+   ]
+  },
+  {
+   "slug": "reina-estela",
+   "lang": "es",
+   "date": "2026-11-17",
+   "order": 1,
+   "section": "Mendoza",
+   "title": "Estela González, de Maipú, nueva Reina Nacional de la Vendimia",
+   "deck": "Ganó con 22 votos; la favorita, la checa Jana Nováková, quedó tercera. Los doce cosechadores del jurado la aplaudieron de pie.",
+   "novels": [
+    "la-reina-de-la-vendimia"
+   ],
+   "ch": [
+    28,
+    47
+   ]
+  },
+  {
+   "slug": "roma-senatrice",
+   "lang": "it",
+   "date": "2026-11-17",
+   "order": 2,
+   "section": "Roma",
+   "title": "Arrestata la senatrice Massimi con la mano nella Bocca della Verità",
+   "deck": "Sirene che nessuno ricorda, tremori che nessuno sente e il Consortium Umbrarum: nel Natale di Roma una lupa di pietra ha consegnato la senatrice ai Carabinieri.",
+   "novels": [
+    "la-roma-sotterranea"
+   ],
+   "ch": [
+    15,
+    42
+   ],
+   "lead": true
+  },
+  {
+   "slug": "armonia-blackout",
+   "lang": "it",
+   "date": "2026-11-17",
+   "order": 1,
+   "section": "Armonia",
+   "title": "Armonia torna alla luce: i carabinieri portano via Cesare Muri",
+   "deck": "Cinque quartieri, un Diapason spento e un'app chiamata Recinto. Alla Festa dei Cinque il sindaco Pace ha buttato il discorso: «Abbracciatevi e basta!».",
+   "novels": [
+    "onde-d-amore-2"
+   ],
+   "ch": [
+    13,
+    50
+   ]
+  },
+  {
+   "slug": "arkaim-vrhovni-istok",
+   "lang": "sr",
+   "date": "2026-11-17",
+   "order": 1,
+   "section": "Аркаим",
+   "title": "Врховни Исток преузео Аркаим после пораза Реда Гримизног Змаја",
+   "deck": "Ноћни воз из Москве нападнут, машиновођа нестала, а у древном кругу на Уралу одиграла се битка. Онда су стигли људи у сивим капутима.",
+   "novels": [
+    "divlji-chas-sudbina-arkaima"
+   ],
+   "ch": [
+    3,
+    19
+   ],
+   "lead": true
+  },
+  {
+   "slug": "recke-divadlo",
+   "lang": "cs",
+   "date": "2026-11-17",
+   "order": 1,
+   "section": "Mendoza",
+   "title": "Čtyřicet tisíc lidí usnulo v Řeckém divadle. Mendoza se probudila se zlatou vodou",
+   "deck": "Hlavní představení vinobraní přerušil popel z hor. Do přímého přenosu promluvila jen Julieta Arancibia, královna Godoy Cruz.",
+   "novels": [
+    "kralovna-vinobrani"
+   ],
+   "ch": [
+    26,
+    30
+   ],
+   "lead": true
+  },
+  {
+   "slug": "noch-kogda-sineyu-ne-ukrali",
+   "lang": "ru",
+   "date": "2026-11-18",
+   "order": 20,
+   "section": "Синея",
+   "title": "Ночь, когда Синею не украли: колонна с Севера остановлена в старом порту",
+   "deck": "Предприниматель Энцо Ферреро, советник Каррас и капитан Брандо обвиняются в подготовке переворота против мэра Альфредо Гранде. Мэр вернулся из Северного города с договором о дружбе.",
+   "novels": [
+    "strateg"
+   ],
+   "ch": [
+    14,
+    20
+   ]
+  },
+  {
+   "slug": "garmoniya-dvenadcati",
+   "lang": "ru",
+   "date": "2026-11-20",
+   "order": 16,
+   "section": "Синея",
+   "title": "Купол над Синеей распался в полночь. Мэр не подписал «указ о знаках»",
+   "deck": "Сутки горожане жили по голосу «Гармонии Двенадцати». Комиссар Бьянки задержала на Холме Звездочётов Ортвина Грау из Северного города.",
+   "novels": [
+    "znak"
+   ],
+   "ch": [
+    8,
+    16
+   ]
+  },
+  {
+   "slug": "veneciya-zakryta",
+   "lang": "ru",
+   "date": "2026-11-23",
+   "order": 48,
+   "section": "Венеция",
+   "title": "Венеция закрыта: комиссар Занкан объявил себя временным руководителем города",
+   "deck": "Мэра Россини вынудили подписать отставку, совет Ордена погиб в затопленном зале, Никколо Дандоло застрелен с вертолёта. Въезд в город ограничен.",
+   "novels": [
+    "venecianskaya-maska"
+   ],
+   "ch": [
+    19,
+    48
+   ]
+  },
+  {
+   "slug": "rossini-vernulsya",
+   "lang": "ru",
+   "date": "2026-11-23",
+   "order": 61,
+   "section": "Венеция",
+   "title": "Россини вернулся в кабинет: на площади Сан-Марко пала власть Антонио",
+   "deck": "Казнь сорвана карнавальной песней, «гвардия карт» задержала Антонио и Пьетро. Наталья объявила себя королевой Венеции, гондольеры называют Алессио «народным мэром».",
+   "novels": [
+    "venecianskaya-maska"
+   ],
+   "ch": [
+    59,
+    61
+   ],
+   "lead": true
+  },
+  {
+   "slug": "sineya-tri-kolca",
+   "lang": "ru",
+   "date": "2026-11-22",
+   "order": 17,
+   "section": "Синея",
+   "title": "Свет — только по утрам: старое министерство экономики взято в три кольца",
+   "deck": "Особый совет принимает жалобы на «антистабилизационную деятельность», в том числе на сына мэра. Материал обновляется.",
+   "novels": [
+    "chernyj-rynok"
+   ],
+   "ch": [
+    13,
+    17
+   ]
+  },
+  {
+   "slug": "serbiya-osvobozhdena",
+   "lang": "ru",
+   "date": "2026-11-19",
+   "order": 44,
+   "section": "Сербия",
+   "title": "Сербия освобождена: силы Северного Альянса нейтрализованы",
+   "deck": "Купол над Белградом исчез, предатели из совета пирамиды арестованы. Новая хранительница Високо Драгана: «Вы освободили Сербию».",
+   "novels": [
+    "dikij-chas-tajna-piramid"
+   ],
+   "ch": [
+    35,
+    44
+   ]
+  },
+  {
+   "slug": "madrid-dogovornoj-final",
+   "lang": "ru",
+   "date": "2026-11-10",
+   "order": 37,
+   "section": "Мадрид",
+   "title": "Аномалия в Мадриде закончилась. Феррейра: финал Аргентина — Испания был договорным",
+   "deck": "Призрачный король покинул площадь Испании, семь огней оказались капсулами со спутников Северного альянса. Публикация снимка из подтрибунного тоннеля была условием приезда Луиса.",
+   "novels": [
+    "dikij-chas-karnaval-razdora"
+   ],
+   "ch": [
+    25,
+    37
+   ]
+  },
+  {
+   "slug": "sud-nad-neri",
+   "lang": "ru",
+   "date": "2026-11-20",
+   "order": 10,
+   "section": "Синея",
+   "title": "Ночь роботов: спустя 29 лет завершён суд над Оттавио Нери",
+   "deck": "В 1997 году представитель Западного Города готовил нападение на Синею под видом строительства метро. Главная свидетельница Лючия вернулась в город.",
+   "novels": [
+    "tikhaya-lyubov"
+   ],
+   "ch": [
+    9,
+    10
+   ]
+  },
+  {
+   "slug": "orologio-tredici",
+   "lang": "it",
+   "date": "2026-12-13",
+   "order": 66,
+   "section": "Sinea",
+   "title": "L'orologio di Sinea suona tredici volte: la città vince il Gioco del Tempo",
+   "deck": "Dieci giorni di indovinelli, un mercato velocissimo, un parco congelato e una chiave dormita per cento anni sotto il bancone di una gelateria. Il Custode del Tempo era il nipote dell'orologiaio. Ora Sinea avrà la Festa delle Tredici Campanelle.",
+   "novels": [
+    "la-citta-triste-il-gioco-del-tempo"
+   ],
+   "ch": [
+    1,
+    9
+   ]
+  }
+ ]
+}

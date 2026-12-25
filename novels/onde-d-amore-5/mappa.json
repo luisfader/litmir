@@ -1,0 +1,101 @@
+{
+ "art": "region",
+ "theme": "night",
+ "sea": "south",
+ "mountains": [
+  [720, 90, 1.1],
+  [840, 80, 0.9]
+ ],
+ "woods": [
+  [140, 320, 60],
+  [430, 400, 40]
+ ],
+ "rivers": [
+  "M150 250C240 290 320 350 380 460"
+ ],
+ "intro": "La notte degli specchi: la bottega di Orsolina al centro, la Galleria dietro il panno grigio, e le cinque città delle onde intorno. Tocca un luogo per sapere che cosa succede lì. I luoghi si aprono man mano che leggi.",
+ "home": "lanterna",
+ "legend": "Tutti i luoghi sulla mappa",
+ "labels": [
+  {"x": 150, "y": 450, "t": "Verdegrado"},
+  {"x": 560, "y": 690, "t": "Sinea"},
+  {"x": 300, "y": 520, "t": "Armonia"},
+  {"x": 760, "y": 230, "t": "Città del Nord"}
+ ],
+ "places": [
+  {"id": "lanterna", "icon": "🏮", "name": "Il Caffè della Lanterna", "x": 720, "y": 340, "at": "01.md",
+   "sub": "Città del Nord, la vetrina grande",
+   "what": "La mattina del 3 marzo la vetrina del caffè smette di far comparire Natalia. Teodoro appende un cartoncino nell'angolo basso: «Oggi la vetrina non riflette. Scusate. Il caffè è buono lo stesso».",
+   "who": "Natalia, Teodoro e la volpe sul davanzale.",
+   "secrets": [
+     {"at": "01.md", "text": "Le fotocamere la vedono, la gente la vede, i gatti la vedono. Solo le superfici lisce fanno finta che non esista."},
+     {"at": "11.md", "text": "Il cartoncino viene girato e riscritto: «La vetrina riflette di nuovo. Il caffè è buono come prima. Buongiorno, Natalia.»"}
+   ]},
+  {"id": "banco", "icon": "🃏", "name": "Il banco di Alicia", "x": 560, "y": 730, "at": "02.md",
+   "sub": "Sinea, il lungomare, il telo azzurro",
+   "what": "Alicia legge le carte da vent'anni con la fama di chi non sbaglia mai ma dice sempre di sbagliare, per modestia. Con lei il mazzo grande, quello che sa di sale e di nafta.",
+   "who": "Alicia, l'amica di Natalia dai tempi del mercato.",
+   "secrets": [
+     {"at": "02.md", "text": "La lettura: la Luna capovolta, gli Amanti capovolta, la Forza senza faccia e una carta bianca. «Un ritratto vero di te, fatto da te.»"},
+     {"at": "12.md", "text": "In vacanza legge una carta sola a persona, gratis: «Questa non è una lettura per sapere il futuro: è una lettura per vedere una persona.»"}
+   ]},
+  {"id": "bottega", "icon": "🔮", "name": "Il Portico degli Specchi", "x": 780, "y": 190, "at": "03.md",
+   "sub": "Città del Nord, la bottega di Orsolina Merllo",
+   "what": "La bottega della restauratrice di specchi: cento specchi alle pareti e, al centro del tavolo lungo, una cornice enorme coperta da un panno grigio. Dietro il panno, la Galleria.",
+   "who": "Orsolina Merllo, che ripara vetri da sessant'anni e custodisce la Raccolta.",
+   "secrets": [
+     {"at": "03.md", "text": "La Raccolta prende solo chi ha smesso di guardarsi: la soglia sono sette anni. L'immagine di Natalia è la cinquantatreesima."},
+     {"at": "06.md", "text": "Sopra il camino la fotografia del '68: la giovane Orsolina e il fratello Tomaso con le ciotole di vetro. Lui non tornò dalla pozzanghera."},
+     {"at": "10.md", "text": "L'anello del Komtur viene fuso in uno specchietto tondo da taschino: «un vetro alla volta. Piccolo. Da tasca.»"}
+   ]},
+  {"id": "galleria", "icon": "🖼", "name": "La Galleria dei Ritratti", "x": 700, "y": 200, "at": "09.md",
+   "sub": "Dietro il panno grigio, il corridoio di sabbia",
+   "what": "Un corridoio che non finisce, col pavimento di sabbia di mare e le cornici appese come quadri in una mostra. Ogni immagine porta la propria piccola ora dorata. In fondo, il Grande Specchio: la prima superficie del mondo.",
+   "who": "Le immagini orfane, la volpe, Natalia col quaderno, e alla fine tutti.",
+   "secrets": [
+     {"at": "08.md", "text": "La porta di notte ha il pomello di vetro, e dentro il pomello si muove un mondo intero di riflessi, come un acquario."},
+     {"at": "09.md", "text": "La prima cornice del corridoio è dorata: dentro c'è la Orsolina di dodici anni, la custode che ha dato la propria immagine per il contratto."},
+     {"at": "10.md", "text": "Sul Grande Specchio è incisa una parola sola: GRANDE. Si allarga di un battito ogni volta che Bartolomeo parla del suo ospedale."}
+   ]},
+  {"id": "casa", "icon": "🎨", "name": "La casa del muro", "x": 520, "y": 760, "at": "07.md",
+   "sub": "Sinea, sopra il mercato, la camera piccola",
+   "what": "Il muro dipinto a otto anni con la febbre alta: il mare con sette onde piccole («perché le piccole contano di più»), il sole con la faccia della nonna, e una bambina che canta. Sotto: «LEI CANTA».",
+   "who": "Natalia bambina, e trent'anni dopo Natalia con Marisa e la volpe.",
+   "secrets": [
+     {"at": "07.md", "text": "È qui che nasce la canzone del nome: «Conosco una bambina che cantava al muro...». E qui che Luis, dentro la fisarmonica stonata del mercato, dice: «Guardala per me»."},
+     {"at": "12.md", "text": "Ad aprile il muro si allarga: davanti alla bambina, dipinta da Natalia, una donna che la guarda. Sotto: «LEI GUARDA»."}
+   ]},
+  {"id": "cappella", "icon": "🔔", "name": "La cappella sulla collina", "x": 150, "y": 380, "at": "05.md",
+   "sub": "Sopra Verdegrado, nel bosco",
+   "what": "Il Komtur vi aveva lasciato l'anello con la stella sul banco, la notte di Capodanno, come uno che lascia le dimissioni. Da cinque settimane l'anello non c'è più: una mano giovane l'ha preso, registrata dal vetro della cappella.",
+   "who": "Il Komtur, il parroco col violino, e l'ombra di Bartolomeo.",
+   "secrets": [
+     {"at": "05.md", "text": "La lista di Bartolomeo, arrivata alla sindaca in busta chiusa dal parroco: ventotto nomi, e accanto a ogni nome una stella piccolissima, fatta con la punta della matita."},
+     {"at": "11.md", "text": "Il Komtur torna alla cappella col violino: i due violinisti peggiori della regione, insieme, fanno un suono che nessuno dei due saprebbe fare da solo."}
+   ]},
+  {"id": "stella", "icon": "⭐", "name": "Piazza della Stella Polare", "x": 770, "y": 230, "at": "05.md",
+   "sub": "Il centro di Città del Nord",
+   "what": "L'ufficio della sindaca Ginevra Altieri: la parete di vetro coperta da un lenzuolo «per farvi lavorare comodi», i registri delle sparizioni, la macchina blu che oggi ha girato mezza regione.",
+   "who": "La sindaca, David, Natalia, Alicia, la volpe, Teodoro.",
+   "secrets": [
+     {"at": "05.md", "text": "I numeri della sindaca: sedici, nove, sette: il ritmo cresce. «Non è più la Raccolta classica: la Raccolta passa. Questo spazza.»"},
+     {"at": "06.md", "text": "David riconosce la firma del vecchio cerchio sull'anello: «Non è un gioiello, è una licenza.»"}
+   ]},
+  {"id": "strada", "icon": "🕯", "name": "La strada antica", "x": 380, "y": 470, "at": "06.md",
+   "sub": "Da Sinea alle montagne, dietro i vigneti",
+   "what": "Le immagini che escono dalla Galleria all'alba camminano verso le loro persone lungo la vecchia strada, con la flemma fiduciosa dei gatti che tornano a casa da soli dopo una settimana di giardini altrui.",
+   "who": "Le immagini risvegliate dalla canzone del nome.",
+   "secrets": [
+     {"at": "11.md", "text": "Non serviva portarle fuori: serviva cantare. «Cinquantotto anni di teoria, e la soluzione era una donna col quaderno di suo marito.»"}
+   ]}
+ ],
+ "net": {
+  "at": "10.md",
+  "glow": "11.md",
+  "from": ["lanterna", "banco", "bottega", "galleria", "casa", "cappella", "stella", "strada"],
+  "to": "galleria",
+  "title": "La notte degli specchi",
+  "text": "A mezzanotte il panno grigio si alza e la Galleria si apre come una finestra sui sogni. La canzone del nome corre di cornice in cornice: le immagini aprono gli occhi, escono e camminano lungo la strada antica verso le persone che non si guardavano. La porta resta aperta fino all'alba: per la prima volta in cinquantotto anni, la custode canta."
+ },
+ "trip": true
+}

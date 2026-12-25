@@ -1,0 +1,1367 @@
+{
+ "courses": [
+  {
+   "lang": "es",
+   "speak": "es-ES",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "es": "¡Aprende español!",
+    "ru": "Испанский язык",
+    "en": "Spanish"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "¡Hola! Me llamo Natalia",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол SER, национальности",
+      "en": "Greetings, introductions, pronouns, the verb SER, nationalities"
+     },
+     "cover": "novels/el-misterio-de-los-fader/cover.jpg",
+     "novel": "el-misterio-de-los-fader"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Soy detective y vivo en Sinea",
+     "sub": {
+      "ru": "Профессии, правильные глаголы -ar/-er/-ir, отрицание, вопросы, числа",
+      "en": "Professions, regular -ar/-er/-ir verbs, negation, questions, numbers"
+     },
+     "cover": "novels/el-tren-fantasma/cover.jpg",
+     "novel": "el-tren-fantasma"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Mi familia",
+     "sub": {
+      "ru": "Семья, глагол TENER, притяжательные, прилагательные, HAY",
+      "en": "Family, the verb TENER, possessives, adjectives, HAY"
+     },
+     "cover": "novels/el-misterio-de-los-fader/cover.jpg",
+     "novel": "el-misterio-de-los-fader"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "¿Dónde está?",
+     "sub": {
+      "ru": "Глагол ESTAR, ser или estar, hay или está, предлоги места",
+      "en": "The verb ESTAR, ser vs estar, hay vs está, prepositions of place"
+     },
+     "cover": "novels/la-corazonada/cover-v5.jpg",
+     "novel": "la-corazonada"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "Mi día",
+     "sub": {
+      "ru": "Который час, возвратные глаголы, дни недели, как часто",
+      "en": "Telling the time, reflexive verbs, days of the week, frequency"
+     },
+     "cover": "novels/el-tren-fantasma/cover.jpg",
+     "novel": "el-tren-fantasma"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "Me gusta",
+     "sub": {
+      "ru": "GUSTAR и ENCANTAR, también / tampoco, еда, в ресторане",
+      "en": "GUSTAR and ENCANTAR, también / tampoco, food, at the restaurant"
+     },
+     "cover": "novels/el-misterio-de-los-fader/cover.jpg",
+     "novel": "el-misterio-de-los-fader"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "Quiero encontrar a Alicia",
+     "sub": {
+      "ru": "Неправильные глаголы: e→ie, o→ue, e→i, hago, conozco, sé",
+      "en": "Irregular verbs: e→ie, o→ue, e→i, hago, conozco, sé"
+     },
+     "cover": "novels/el-tren-fantasma/cover.jpg",
+     "novel": "el-tren-fantasma"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Vamos a Londres",
+     "sub": {
+      "ru": "Глагол IR, al / a la, транспорт, город, как пройти",
+      "en": "The verb IR, al / a la, transport, the city, asking the way"
+     },
+     "cover": "novels/operacion-londres/cover.jpg",
+     "novel": "operacion-londres"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "¿Cuánto cuesta?",
+     "sub": {
+      "ru": "Покупки, числа от 100, цвета, одежда, este / ese / aquel",
+      "en": "Shopping, numbers from 100, colours, clothes, este / ese / aquel"
+     },
+     "cover": "novels/la-gran-conspiracion/cover.jpg",
+     "novel": "la-gran-conspiracion"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "Mañana voy a…",
+     "sub": {
+      "ru": "IR A + инфинитив, погода, месяцы, даты. Итог уровня A1",
+      "en": "IR A + infinitive, weather, months, dates. A1 review"
+     },
+     "cover": "novels/la-gran-conspiracion/cover.jpg",
+     "novel": "la-gran-conspiracion"
+    }
+   ],
+   "placement": {
+    "id": "nivel",
+    "title": {
+     "ru": "Тест на уровень",
+     "en": "Placement test"
+    },
+    "sub": {
+     "ru": "20 вопросов, около 8 минут: узнайте, с какого урока начать.",
+     "en": "20 questions, about 8 minutes: find out where to start."
+    },
+    "cover": "novels/el-tren-fantasma/cover.jpg"
+   }
+  },
+  {
+   "lang": "it",
+   "speak": "it-IT",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "it": "Impara l’italiano!",
+    "ru": "Итальянский язык",
+    "en": "Italian"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Ciao! Mi chiamo Alessio",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол ESSERE, национальности",
+      "en": "Greetings, introductions, pronouns, the verb ESSERE, nationalities"
+     },
+     "cover": "novels/ladro-di-cuori/cover.jpg",
+     "novel": "ladro-di-cuori"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Sono un detective e vivo a Sinea",
+     "sub": {
+      "ru": "Профессии, правильные глаголы -are/-ere/-ire, отрицание, вопросы, числа",
+      "en": "Professions, regular -are/-ere/-ire verbs, negation, questions, numbers"
+     },
+     "cover": "novels/il-treno-fantasma/cover.jpg",
+     "novel": "il-treno-fantasma"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "La famiglia di Antonio",
+     "sub": {
+      "ru": "Семья, глагол AVERE, множественное число, притяжательные, прилагательные, c’è / ci sono",
+      "en": "Family, the verb AVERE, plurals, possessives, adjectives, c’è / ci sono"
+     },
+     "cover": "novels/antonio-e-il-segreto-di-roma/cover.jpg",
+     "novel": "antonio-e-il-segreto-di-roma"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Dov’è il quadro?",
+     "sub": {
+      "ru": "Где? c’è или è, предлоги с артиклем, предлоги места, глагол STARE, дом",
+      "en": "Where? c’è vs è, prepositions with articles, prepositions of place, the verb STARE, the house"
+     },
+     "cover": "novels/ladro-di-cuori/cover.jpg",
+     "novel": "ladro-di-cuori"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "La giornata di Irina",
+     "sub": {
+      "ru": "Который час, возвратные глаголы, FARE и ANDARE, дни недели, как часто",
+      "en": "Telling the time, reflexive verbs, FARE and ANDARE, days of the week, frequency"
+     },
+     "cover": "novels/la-macchina-dei-sogni/cover.jpg",
+     "novel": "la-macchina-dei-sogni"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "Ti piace la pizza?",
+     "sub": {
+      "ru": "PIACERE, anche a me / neanche a me, еда и напитки, в пиццерии",
+      "en": "PIACERE, anche a me / neanche a me, food and drink, at the pizzeria"
+     },
+     "cover": "novels/antonio-e-il-segreto-di-roma/cover.jpg",
+     "novel": "antonio-e-il-segreto-di-roma"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "Voglio trovare Alice",
+     "sub": {
+      "ru": "Volere, potere, dovere, sapere или conoscere, venire и uscire",
+      "en": "Volere, potere, dovere, sapere or conoscere, venire and uscire"
+     },
+     "cover": "novels/il-treno-fantasma/cover.jpg",
+     "novel": "il-treno-fantasma"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Andiamo a Venezia!",
+     "sub": {
+      "ru": "A, in, da, транспорт, как спросить дорогу, город",
+      "en": "A, in, da, transport, asking the way, the city"
+     },
+     "cover": "novels/maschera-di-venezia/cover.jpg",
+     "novel": "maschera-di-venezia"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "Quanto costa?",
+     "sub": {
+      "ru": "Покупки, числа от 100, цвета, одежда, questo / quello",
+      "en": "Shopping, numbers from 100, colours, clothes, questo / quello"
+     },
+     "cover": "novels/la-nevicata-rosa/cover.jpg",
+     "novel": "la-nevicata-rosa"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "Domani nevicherà",
+     "sub": {
+      "ru": "Будущее время, погода, месяцы и даты. Повторение A1",
+      "en": "The future tense, weather, months and dates. A1 review"
+     },
+     "cover": "novels/la-nevicata-rosa/cover.jpg",
+     "novel": "la-nevicata-rosa"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "speak": "de-DE",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "de": "Lerne Deutsch!",
+    "ru": "Немецкий язык",
+    "en": "German"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Hallo! Ich heiße Robert",
+     "sub": {
+      "ru": "Приветствия, знакомство, du и Sie, местоимения, глагол SEIN, страны",
+      "en": "Greetings, introductions, du and Sie, pronouns, the verb SEIN, countries"
+     },
+     "cover": "novels/vorahnung/cover.jpg",
+     "novel": "vorahnung"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "speak": "fr-FR",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "fr": "Apprends le français !",
+    "ru": "Французский язык",
+    "en": "French"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Bonjour ! Je m’appelle Sasha",
+     "sub": {
+      "ru": "Приветствия, знакомство, tu и vous, местоимения, глагол ÊTRE, национальности",
+      "en": "Greetings, introductions, tu and vous, pronouns, the verb ÊTRE, nationalities"
+     },
+     "cover": "novels/la-voix/cover.jpg",
+     "novel": "la-voix"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Sasha travaille dans un bureau",
+     "sub": {
+      "ru": "Профессии, глаголы на -ER, NE … PAS, вопросы, числа и возраст",
+      "en": "Professions, -ER verbs, NE … PAS, questions, numbers and age"
+     },
+     "cover": "novels/la-voix/cover.jpg",
+     "novel": "la-voix"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "La famille d’Oxana",
+     "sub": {
+      "ru": "Семья, глагол AVOIR, IL Y A, mon / ma / mes, прилагательные",
+      "en": "Family, the verb AVOIR, IL Y A, mon / ma / mes, adjectives"
+     },
+     "cover": "novels/la-voix/cover.jpg",
+     "novel": "la-voix"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "speak": "ru-RU",
+   "help": [
+    "en",
+    "es"
+   ],
+   "title": {
+    "ru": "Учите русский!",
+    "en": "Russian",
+    "es": "Ruso"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Привет! Меня зовут Наталья",
+     "sub": {
+      "en": "Cyrillic, greetings, introductions, pronouns, “I am” without a verb, nationalities",
+      "es": "El cirílico, saludos, presentarse, pronombres, «soy» sin verbo, nacionalidades"
+     },
+     "cover": "novels/tajna-semi-fader/cover.jpg",
+     "novel": "tajna-semi-fader"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Меня зовут Марк. Я детектив",
+     "sub": {
+      "en": "Professions, the two conjugations, negation, languages, numbers and age",
+      "es": "Profesiones, las dos conjugaciones, negación, idiomas, números y edad"
+     },
+     "cover": "novels/prizrachnyj-poezd/cover.jpg",
+     "novel": "prizrachnyj-poezd"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Семья Фадер",
+     "sub": {
+      "en": "Family, У МЕНЯ ЕСТЬ, gender, possessives, adjectives",
+      "es": "La familia, У МЕНЯ ЕСТЬ, género, posesivos, adjetivos"
+     },
+     "cover": "novels/tajna-semi-fader/cover.jpg",
+     "novel": "tajna-semi-fader"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Где каток?",
+     "sub": {
+      "en": "ГДЕ…? The prepositional case after В / НА, prepositions of place, ЕСТЬ, the city",
+      "es": "¿ГДЕ…? El caso preposicional tras В / НА, preposiciones de lugar, ЕСТЬ, la ciudad"
+     },
+     "cover": "novels/tajna-semi-fader/cover.jpg",
+     "novel": "tajna-semi-fader"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "Мой день",
+     "sub": {
+      "en": "Telling the time, reflexive verbs in -СЯ, days of the week, how often",
+      "es": "La hora, verbos reflexivos en -СЯ, días de la semana, frecuencia"
+     },
+     "cover": "novels/golos/cover-v2.jpg",
+     "novel": "golos"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "Мне нравится",
+     "sub": {
+      "en": "НРАВИТЬСЯ and ЛЮБИТЬ, me too / me neither, food, at the restaurant",
+      "es": "НРАВИТЬСЯ y ЛЮБИТЬ, a mí también / tampoco, comida, en el restaurante"
+     },
+     "cover": "novels/tajna-semi-fader/cover.jpg",
+     "novel": "tajna-semi-fader"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "Я хочу найти Алисию",
+     "sub": {
+      "en": "ХОТЕТЬ, МОЧЬ, НУЖНО / МОЖНО / НЕЛЬЗЯ, consonant changes, ЗНАТЬ or УМЕТЬ",
+      "es": "ХОТЕТЬ, МОЧЬ, НУЖНО / МОЖНО / НЕЛЬЗЯ, cambios de consonante, ЗНАТЬ o УМЕТЬ"
+     },
+     "cover": "novels/prizrachnyj-poezd/cover.jpg",
+     "novel": "prizrachnyj-poezd"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Куда идёт Роберто?",
+     "sub": {
+      "en": "ИДТИ and ЕХАТЬ, КУДА? В / НА + accusative, transport, asking the way",
+      "es": "ИДТИ y ЕХАТЬ, ¿КУДА? В / НА + acusativo, transporte, cómo llegar"
+     },
+     "cover": "novels/venecianskaya-maska/cover.jpg",
+     "novel": "venecianskaya-maska"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "Сколько стоит?",
+     "sub": {
+      "en": "Prices, numbers from 100, РУБЛЬ / ЕВРО, colours, ЭТОТ / ТОТ, in a shop",
+      "es": "Precios, números desde 100, РУБЛЬ / ЕВРО, colores, ЭТОТ / ТОТ, en el negocio"
+     },
+     "cover": "novels/pokhititel-serdec/cover.jpg",
+     "novel": "pokhititel-serdec"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "Планы на неделю",
+     "sub": {
+      "en": "The future with БУДУ, weather, months, dates. A1 review",
+      "es": "El futuro con БУДУ, el tiempo, meses, fechas. Repaso del A1"
+     },
+     "cover": "novels/rezonans-lyubvi/cover.jpg",
+     "novel": "rezonans-lyubvi"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "speak": "en-GB",
+   "help": [
+    "ru",
+    "es"
+   ],
+   "title": {
+    "en": "Learn English!",
+    "ru": "Английский язык",
+    "es": "Inglés"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Hello! My name is Alex",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол TO BE, страны и национальности",
+      "es": "Saludos, presentarse, pronombres, el verbo TO BE, países y nacionalidades"
+     },
+     "cover": "novels/a-man-from-the-future/cover.jpg",
+     "novel": "a-man-from-the-future"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "I’m a detective",
+     "sub": {
+      "ru": "Профессии, A / AN, Present Simple, DON’T и вопросы с DO, числа до 100",
+      "es": "Profesiones, A / AN, Present Simple, DON’T y preguntas con DO, números hasta 100"
+     },
+     "cover": "novels/the-date/cover.jpg",
+     "novel": "the-date"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Tom is my brother",
+     "sub": {
+      "ru": "Семья, HAVE / HAS, притяжательные, ’S, внешность",
+      "es": "La familia, HAVE / HAS, posesivos, ’S, describir a una persona"
+     },
+     "cover": "novels/the-date/cover.jpg",
+     "novel": "the-date"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Where is the diamond?",
+     "sub": {
+      "ru": "Город, THERE IS / THERE ARE, множественное число, предлоги места",
+      "es": "La ciudad, THERE IS / THERE ARE, el plural, preposiciones de lugar"
+     },
+     "cover": "novels/the-immigrant/cover-v2.jpg",
+     "novel": "the-immigrant"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "Alex’s day",
+     "sub": {
+      "ru": "Present Simple с HE / SHE, который час, распорядок дня, дни недели",
+      "es": "Present Simple con HE / SHE, la hora, la rutina, días de la semana"
+     },
+     "cover": "novels/a-man-from-the-future/cover.jpg",
+     "novel": "a-man-from-the-future"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "Coffee, please",
+     "sub": {
+      "ru": "Еда и напитки, SOME / ANY, LIKE / LOVE / HATE, в кафе",
+      "es": "Comida y bebida, SOME / ANY, LIKE / LOVE / HATE, en el café"
+     },
+     "cover": "novels/a-man-from-the-future/cover.jpg",
+     "novel": "a-man-from-the-future"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "You can’t escape!",
+     "sub": {
+      "ru": "CAN, HAVE TO, MUST, WANT TO, WOULD LIKE TO",
+      "es": "CAN, HAVE TO, MUST, WANT TO, WOULD LIKE TO"
+     },
+     "cover": "novels/the-date/cover.jpg",
+     "novel": "the-date"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Take the bus!",
+     "sub": {
+      "ru": "Транспорт, GO / COME, повелительное наклонение, как пройти",
+      "es": "Transporte, GO / COME, el imperativo, cómo llegar"
+     },
+     "cover": "novels/the-immigrant/cover-v2.jpg",
+     "novel": "the-immigrant"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "How much is it?",
+     "sub": {
+      "ru": "Покупки, числа от 100, цвета, одежда, THIS / THESE, Present Continuous",
+      "es": "Compras, números desde 100, colores, ropa, THIS / THESE, Present Continuous"
+     },
+     "cover": "novels/a-man-from-the-future/cover.jpg",
+     "novel": "a-man-from-the-future"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "A future together",
+     "sub": {
+      "ru": "GOING TO, погода, месяцы и даты. Итог уровня A1",
+      "es": "GOING TO, el tiempo, meses y fechas. Repaso del A1"
+     },
+     "cover": "novels/a-man-from-the-future/cover.jpg",
+     "novel": "a-man-from-the-future"
+    }
+   ],
+   "free": true
+  },
+  {
+   "lang": "pt",
+   "speak": "pt-BR",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "pt": "Aprenda português!",
+    "ru": "Португальский язык",
+    "en": "Portuguese"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Oi! Meu nome é Luiz",
+     "sub": {
+      "ru": "Приветствия, знакомство, você, глагол SER, национальности (Бразилия)",
+      "en": "Greetings, introductions, você, the verb SER, nationalities (Brazil)"
+     },
+     "cover": "novels/do-outro-lado-do-mundo/cover.jpg",
+     "novel": "do-outro-lado-do-mundo"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Eu jogo futebol",
+     "sub": {
+      "ru": "Профессии, правильные глаголы -ar/-er/-ir, отрицание, вопросы, числа",
+      "en": "Professions, regular -ar/-er/-ir verbs, negation, questions, numbers"
+     },
+     "cover": "novels/do-outro-lado-do-mundo/cover.jpg",
+     "novel": "do-outro-lado-do-mundo"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "A família de Luiz",
+     "sub": {
+      "ru": "Семья, глагол TER, tem и há, притяжательные, dele / dela, прилагательные",
+      "en": "Family, the verb TER, tem and há, possessives, dele / dela, adjectives"
+     },
+     "cover": "novels/do-outro-lado-do-mundo/cover.jpg",
+     "novel": "do-outro-lado-do-mundo"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Onde fica o metrô?",
+     "sub": {
+      "ru": "ESTAR, ser или estar, FICAR, no / na / do / da, город",
+      "en": "ESTAR, ser vs estar, FICAR, no / na / do / da, the city"
+     },
+     "cover": "novels/do-outro-lado-do-mundo/cover.jpg",
+     "novel": "do-outro-lado-do-mundo"
+    }
+   ]
+  },
+  {
+   "lang": "tr",
+   "speak": "tr-TR",
+   "help": [
+    "ru",
+    "en",
+    "es"
+   ],
+   "title": {
+    "tr": "Türkçe öğren!",
+    "ru": "Турецкий язык",
+    "en": "Turkish",
+    "es": "Turco"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Merhaba! Benim adım Rosa",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, «быть» как окончание, гармония гласных",
+      "en": "Greetings, introductions, pronouns, \"to be\" as a suffix, vowel harmony",
+      "es": "Saludos, presentarse, pronombres, \"ser\" como terminación, armonía vocálica"
+     },
+     "cover": "novels/col-gulu/cover.jpg",
+     "novel": "col-gulu",
+     "image": "learn/tr/a1-1/image.jpg"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Bu ne? Kampta hayat",
+     "sub": {
+      "ru": "Bu / şu / o, множественное число, вопрос с mı, değil, var / yok, числа",
+      "en": "Bu / şu / o, plurals, questions with mı, değil, var / yok, numbers",
+      "es": "Bu / şu / o, el plural, preguntas con mı, değil, var / yok, los números"
+     },
+     "cover": "novels/col-gulu/cover.jpg",
+     "novel": "col-gulu",
+     "image": "learn/tr/a1-2/image.jpg"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Rosa nerede?",
+     "sub": {
+      "ru": "Где? -da / -de, куда? -a / -e, настоящее время -iyor",
+      "en": "Where? -da / -de, where to? -a / -e, the present continuous -iyor",
+      "es": "¿Dónde? -da / -de, ¿adónde? -a / -e, el presente continuo -iyor"
+     },
+     "cover": "novels/col-gulu/cover.jpg",
+     "novel": "col-gulu",
+     "image": "learn/tr/a1-3/image.jpg"
+    }
+   ]
+  },
+  {
+   "lang": "cs",
+   "speak": "cs-CZ",
+   "help": [
+    "ru",
+    "en",
+    "es"
+   ],
+   "title": {
+    "cs": "Uč se česky!",
+    "ru": "Чешский язык",
+    "en": "Czech",
+    "es": "Checo"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Ahoj! Já jsem Jana",
+     "sub": {
+      "ru": "Приветствия, знакомство, ty и vy, глагол BÝT, национальности",
+      "en": "Greetings, introductions, ty and vy, the verb BÝT, nationalities",
+      "es": "Saludos, presentaciones, ty y vy, el verbo BÝT, nacionalidades"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-1/image.jpg"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Luis je hudebník",
+     "sub": {
+      "ru": "Профессии, три типа глаголов, слитное NE-, языки, числа и возраст",
+      "en": "Professions, three verb types, the attached NE-, languages, numbers and age",
+      "es": "Profesiones, tres tipos de verbos, el NE- pegado, idiomas, números y edad"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-2/image.jpg"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Janina rodina",
+     "sub": {
+      "ru": "Семья, глагол MÍT, род (ten / ta / to), притяжательные, прилагательные",
+      "en": "Family, the verb MÍT, gender (ten / ta / to), possessives, adjectives",
+      "es": "La familia, el verbo MÍT, el género (ten / ta / to), posesivos, adjetivos"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-3/image.jpg"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Kde je Karlův most?",
+     "sub": {
+      "ru": "KDE JE…? Предложный падеж после V / NA, предлоги места, город",
+      "en": "KDE JE…? The locative after V / NA, prepositions of place, the city",
+      "es": "KDE JE…? El locativo después de V / NA, preposiciones de lugar, la ciudad"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-4/image.jpg"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "Luisův den",
+     "sub": {
+      "ru": "Который час, возвратные глаголы SE / SI, дни недели, как часто",
+      "en": "Telling the time, reflexive verbs SE / SI, days of the week, frequency",
+      "es": "La hora, los verbos reflexivos SE / SI, los días de la semana, la frecuencia"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-5/image.jpg"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "Dáme si kávu?",
+     "sub": {
+      "ru": "Еда и напитки, винительный падеж, MÍT RÁD / CHUTNAT, в кафе",
+      "en": "Food and drink, the accusative, MÍT RÁD / CHUTNAT, at the café",
+      "es": "Comida y bebida, el acusativo, MÍT RÁD / CHUTNAT, en la cafetería"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-6/image.jpg"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "Musíme najít Janu!",
+     "sub": {
+      "ru": "CHTÍT, MOCT, MUSET, UMĚT, VĚDĚT или ZNÁT",
+      "en": "CHTÍT, MOCT, MUSET, UMĚT, VĚDĚT or ZNÁT",
+      "es": "CHTÍT, MOCT, MUSET, UMĚT, VĚDĚT o ZNÁT"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-7/image.jpg"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Jedeme na Karlštejn",
+     "sub": {
+      "ru": "JÍT или JET, транспорт, KDE или KAM, как пройти",
+      "en": "JÍT or JET, transport, KDE or KAM, asking the way",
+      "es": "JÍT o JET, los transportes, KDE o KAM, preguntar el camino"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha",
+     "image": "learn/cs/a1-8/image.jpg"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "Kolik stojí ta sukně?",
+     "sub": {
+      "ru": "Покупки, числа от 100, цвета, одежда, TENHLE / TAHLE",
+      "en": "Shopping, numbers from 100, colours, clothes, TENHLE / TAHLE",
+      "es": "De compras: números desde 100, colores, ropa, TENHLE / TAHLE"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-9/image.jpg"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "Zítra bude pršet",
+     "sub": {
+      "ru": "Будущее время, погода, месяцы и даты. Итог уровня A1",
+      "en": "The future, weather, months and dates. A1 review",
+      "es": "El futuro, el tiempo, los meses y las fechas. Repaso del A1"
+     },
+     "cover": "novels/podzemni-tajemstvi/cover.jpg",
+     "novel": "podzemni-tajemstvi",
+     "image": "learn/cs/a1-10/image.jpg"
+    },
+    {
+     "id": "a2-1",
+     "level": "A2",
+     "n": 11,
+     "title": "Co se stalo na Karlštejně?",
+     "sub": {
+      "ru": "Прошедшее время (1): форма на -l, byl jsem, порядок слов, неправильные формы",
+      "en": "The past tense (1): the L-form, byl jsem, word order, irregular forms",
+      "es": "El pasado (1): la forma en -l, byl jsem, el orden de las palabras, formas irregulares"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-2",
+     "level": "A2",
+     "n": 12,
+     "title": "Robert hledal Natálii",
+     "sub": {
+      "ru": "Прошедшее время (2): возвратные глаголы, ses/sis, před + твор. падеж, když, биография",
+      "en": "The past tense (2): reflexive verbs, ses/sis, před + instrumental, když, life stories",
+      "es": "El pasado (2): verbos reflexivos, ses/sis, před + instrumental, když, biografías"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-3",
+     "level": "A2",
+     "n": 13,
+     "title": "Luis má plán",
+     "sub": {
+      "ru": "Вид глагола: делать и сделать, процесс и результат, будущее время",
+      "en": "Verbal aspect: doing and getting it done, process and result, the future",
+      "es": "El aspecto verbal: hacer y terminar, proceso y resultado, el futuro"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-4",
+     "level": "A2",
+     "n": 14,
+     "title": "S Lucií a s Janou",
+     "sub": {
+      "ru": "Творительный падеж: с кем? чем? кем? где? Местоимения со мной, с тобой",
+      "en": "The instrumental case: with whom, by what means, as what, and where. Se mnou, s tebou",
+      "es": "El instrumental: con quién, con qué, como qué y dónde. Se mnou, s tebou"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-5",
+     "level": "A2",
+     "n": 15,
+     "title": "Bez vody a bez světla",
+     "sub": {
+      "ru": "Родительный падеж: bez, do, z, od, u, количество и числа",
+      "en": "The genitive: bez, do, z, od, u, quantities and numbers",
+      "es": "El genitivo: bez, do, z, od, u, cantidades y números"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-6",
+     "level": "A2",
+     "n": 16,
+     "title": "Komu pomůžeme?",
+     "sub": {
+      "ru": "Дательный падеж: pomoct, děkovat, věřit, k, díky, kvůli, je mi zima",
+      "en": "The dative: pomoct, děkovat, věřit, k, díky, kvůli, je mi zima",
+      "es": "El dativo: pomoct, děkovat, věřit, k, díky, kvůli, je mi zima"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-7",
+     "level": "A2",
+     "n": 17,
+     "title": "Stůjte! Tady ne!",
+     "sub": {
+      "ru": "Повелительное наклонение: ty, vy, my. Запреты и вежливые просьбы",
+      "en": "The imperative: ty, vy, my. Prohibitions and polite requests",
+      "es": "El imperativo: ty, vy, my. Prohibiciones y peticiones corteses"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-8",
+     "level": "A2",
+     "n": 18,
+     "title": "Kdybych tě neztratil",
+     "sub": {
+      "ru": "Условное наклонение: bych, bys, by… Вежливые просьбы, kdyby и aby",
+      "en": "The conditional: bych, bys, by… Polite requests, kdyby and aby",
+      "es": "El condicional: bych, bys, by… Peticiones corteses, kdyby y aby"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-9",
+     "level": "A2",
+     "n": 19,
+     "title": "Nejsilnější žena v Utopii",
+     "sub": {
+      "ru": "Сравнительная и превосходная степень, «než», «čím… tím…». Придаточные с который и co",
+      "en": "Comparatives and superlatives, «než», «čím… tím…». Relative clauses with který and co",
+      "es": "Comparativo y superlativo, «než», «čím… tím…». Oraciones de relativo con který y co"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    },
+    {
+     "id": "a2-10",
+     "level": "A2",
+     "n": 20,
+     "title": "Tři srdce",
+     "sub": {
+      "ru": "Чувства и отношения: глаголы эмоций, «je mi smutno», se/si. Повторение A2",
+      "en": "Feelings and relationships: verbs of emotion, «je mi smutno», se/si. A2 review",
+      "es": "Sentimientos y relaciones: verbos de emoción, «je mi smutno», se/si. Repaso del A2"
+     },
+     "cover": "novels/predtucha/cover.jpg",
+     "novel": "predtucha"
+    }
+   ]
+  },
+  {
+   "lang": "pl",
+   "speak": "pl-PL",
+   "help": [
+    "ru",
+    "en",
+    "es"
+   ],
+   "title": {
+    "pl": "Ucz się polskiego!",
+    "ru": "Польский язык",
+    "en": "Polish",
+    "es": "Polaco"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Cześć! Jestem Zosia",
+     "sub": {
+      "ru": "Приветствия, знакомство, ty и pan/pani, глагол BYĆ, произношение",
+      "en": "Greetings, introductions, ty and pan/pani, the verb BYĆ, pronunciation",
+      "es": "Saludos, presentaciones, ty y pan/pani, el verbo BYĆ, pronunciación"
+     },
+     "cover": "novels/przeczucie/cover-v2.jpg",
+     "novel": "cien-bazyliszka"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Mark jest fotografem",
+     "sub": {
+      "ru": "Профессии, творительный падеж, три модели глаголов, языки, числа и возраст",
+      "en": "Jobs, the instrumental case, three verb patterns, languages, numbers and age",
+      "es": "Profesiones, el instrumental, tres modelos de verbos, idiomas, números y edad"
+     },
+     "cover": "novels/przeczucie/cover-v2.jpg",
+     "novel": "cien-bazyliszka"
+    }
+   ]
+  },
+  {
+   "lang": "sr",
+   "speak": "sr-RS",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "sr": "Учи српски!",
+    "ru": "Сербский язык",
+    "en": "Serbian"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Здраво! Ја сам Наташа",
+     "sub": {
+      "ru": "Две азбуки, приветствия, знакомство, местоимения, глагол БИТИ, национальности",
+      "en": "Two alphabets, greetings, introductions, pronouns, the verb БИТИ, nationalities"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/01-cafe.jpg"
+    },
+    {
+     "id": "a1-2",
+     "level": "A1",
+     "n": 2,
+     "title": "Луис је туриста",
+     "sub": {
+      "ru": "Профессии, три типа глаголов, отрицание, ДА ЛИ, языки, числа и возраст",
+      "en": "Professions, three verb types, negation, ДА ЛИ, languages, numbers and age"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/02-kalemegdan.jpg"
+    },
+    {
+     "id": "a1-3",
+     "level": "A1",
+     "n": 3,
+     "title": "Наташина породица",
+     "sub": {
+      "ru": "Семья, глагол ИМАТИ, има / нема, род, притяжательные, прилагательные",
+      "en": "Family, the verb ИМАТИ, има / нема, gender, possessives, adjectives"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/03-album.jpg"
+    },
+    {
+     "id": "a1-4",
+     "level": "A1",
+     "n": 4,
+     "title": "Где је Калемегдан?",
+     "sub": {
+      "ru": "ГДЕ ЈЕ…? Локатив после У / НА, предлоги места, город",
+      "en": "ГДЕ ЈЕ…? The locative after У / НА, prepositions of place, the city"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/04-mapa.jpg"
+    },
+    {
+     "id": "a1-5",
+     "level": "A1",
+     "n": 5,
+     "title": "Добро јутро, Луисе!",
+     "sub": {
+      "ru": "Возвратные глаголы с СЕ, который час, части дня, дни недели",
+      "en": "Reflexive verbs with СЕ, telling the time, parts of the day, days of the week"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/05-jutro.jpg"
+    },
+    {
+     "id": "a1-6",
+     "level": "A1",
+     "n": 6,
+     "title": "У ресторану",
+     "sub": {
+      "ru": "Винительный падеж, ХТЕТИ, ЈЕСТИ, ПИТИ, еда и напитки, фразы в ресторане",
+      "en": "The accusative case, ХТЕТИ, ЈЕСТИ, ПИТИ, food and drink, restaurant phrases"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/06-restoran.jpg"
+    },
+    {
+     "id": "a1-7",
+     "level": "A1",
+     "n": 7,
+     "title": "Легенда о змају",
+     "sub": {
+      "ru": "Прошедшее время (перфект), отрицание и вопрос в прошедшем, слова времени",
+      "en": "The past tense (perfect), negation and questions in the past, time words"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/07-legenda.jpg"
+    },
+    {
+     "id": "a1-8",
+     "level": "A1",
+     "n": 8,
+     "title": "Пут у Голубац",
+     "sub": {
+      "ru": "Будущее время (футур), транспорт и творительный падеж, планы",
+      "en": "The future tense, transport and the instrumental case, making plans"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/08-put.jpg"
+    },
+    {
+     "id": "a1-9",
+     "level": "A1",
+     "n": 9,
+     "title": "Црвена сукња",
+     "sub": {
+      "ru": "Одежда, цвета и согласование прилагательных, ОВАЈ / ТАЈ, «Колико кошта?», числа до 1000",
+      "en": "Clothes, colours and adjective agreement, ОВАЈ / ТАЈ, «Колико кошта?», numbers to 1000"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/09-prodavnica.jpg"
+    },
+    {
+     "id": "a1-10",
+     "level": "A1",
+     "n": 10,
+     "title": "Зима у Београду",
+     "sub": {
+      "ru": "Погода, времена года, месяцы, сравнительная степень (топлији, бољи), НЕГО",
+      "en": "Weather, seasons, months, comparatives (топлији, бољи), НЕГО"
+     },
+     "cover": "novels/divlji-chas/cover-v2.jpg",
+     "novel": "divlji-chas",
+     "image": "learn/sr/img/10-zima.jpg"
+    }
+   ]
+  },
+  {
+   "lang": "eo",
+   "speak": "eo",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "eo": "Lernu Esperanton!",
+    "ru": "Эсперанто",
+    "en": "Esperanto"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Saluton! Mi estas Nataŝa",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол ESTI, вопросы с ĉu, суффикс -in-",
+      "en": "Greetings, introductions, pronouns, the verb ESTI, ĉu-questions, the suffix -in-"
+     },
+     "cover": "novels/la-savo-de-zmaj/cover-v2.jpg",
+     "novel": "la-savo-de-zmaj"
+    }
+   ]
+  },
+  {
+   "lang": "ia",
+   "speak": "it-IT",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "ia": "Apprende interlingua!",
+    "ru": "Интерлингва",
+    "en": "Interlingua"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Salute! Io me appella Katerina",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол ESSER, вопросы с esque",
+      "en": "Greetings, introductions, pronouns, the verb ESSER, questions with esque"
+     },
+     "cover": "novels/le-presentimento/cover.jpg",
+     "novel": "le-presentimento"
+    }
+   ]
+  },
+  {
+   "lang": "isv",
+   "speak": "cs-CZ",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "isv": "Učite medžuslovjansky!",
+    "ru": "Межславянский язык",
+    "en": "Interslavic"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Zdravo! Moje ime jest Kennet",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол BYTI, страны",
+      "en": "Greetings, introductions, pronouns, the verb BYTI, countries"
+     },
+     "cover": "novels/predcutje/cover.jpg",
+     "novel": "predcutje"
+    }
+   ]
+  },
+  {
+   "lang": "vo",
+   "speak": "de-DE",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "vo": "Lärnol Volapüki!",
+    "ru": "Волапюк",
+    "en": "Volapük"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Nem obik binon Natalia",
+     "sub": {
+      "ru": "Приветствия, знакомство, местоимения, глагол BINÖN, порядок слов",
+      "en": "Greetings, introductions, pronouns, the verb BINÖN, word order"
+     },
+     "cover": "novels/fot-latik/cover.jpg",
+     "novel": "fot-latik"
+    }
+   ]
+  },
+  {
+   "lang": "ld",
+   "speak": "es-ES",
+   "help": [
+    "ru",
+    "en"
+   ],
+   "title": {
+    "ld": "Lerni Lingwa de Planeta!",
+    "ru": "Лингва де Планета",
+    "en": "Lingwa de Planeta"
+   },
+   "units": [
+    {
+     "id": "a1-1",
+     "level": "A1",
+     "n": 1,
+     "title": "Me es Natalia",
+     "sub": {
+      "ru": "Знакомство, местоимения, глагол ES, отрицание bu, прошедшее -te",
+      "en": "Introductions, pronouns, the verb ES, the negation bu, the past -te"
+     },
+     "cover": "novels/premonision-ldp/cover.jpg",
+     "novel": "premonision-ldp"
+    }
+   ]
+  }
+ ]
+}

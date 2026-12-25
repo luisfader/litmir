@@ -1,0 +1,112 @@
+{
+ "art": "region",
+ "theme": "carta",
+ "sea": "south",
+ "mountains": [
+  [640, 80, 1.1],
+  [760, 70, 1.0],
+  [880, 110, 0.9]
+ ],
+ "woods": [
+  [150, 330, 70],
+  [420, 420, 45]
+ ],
+ "rivers": [
+  "M120 260C220 300 300 360 360 470"
+ ],
+ "intro": "La strada antica, che nessun navigatore conosce, collega le cinque città delle onde. Tocca un luogo per sapere che cosa succede lì. I luoghi si aprono man mano che leggi.",
+ "home": "stella",
+ "legend": "Tutti i luoghi sulla mappa",
+ "labels": [
+  {"x": 150, "y": 450, "t": "Verdegrado"},
+  {"x": 560, "y": 690, "t": "Sinea"},
+  {"x": 300, "y": 520, "t": "Armonia"},
+  {"x": 760, "y": 230, "t": "Città del Nord"}
+ ],
+ "places": [
+  {"id": "cappella", "icon": "🔔", "name": "La cappella sulla collina", "x": 150, "y": 380, "at": "09.md",
+   "sub": "Sopra Verdegrado, nel bosco",
+   "what": "La quinta torre non è una torre: è la cappella dove Natalia cantava da bambina, dietro la porta, col coro. Il trentun dicembre il paese intero sale in collina per sentirla cantare da sola.",
+   "who": "Natalia, tutta Verdegrado, e in prima fila, da solo, il Komtur.",
+   "secrets": [
+     {"at": "01.md", "text": "La notte del primo accordo la sua campana suona da sola: cinque volte, come le altre torri."},
+     {"at": "07.md", "text": "Trent'anni fa il Komtur provò ad aprire la porta da solo, qui. La campana lo respinse, ma qualcosa entrò in un ragazzo che suonava le campane per amore del suono."},
+     {"at": "09.md", "text": "A mezzanotte in punto la campana dà il sol: la prima nota del concerto delle cinque città."}
+   ]},
+  {"id": "strada", "icon": "🕯", "name": "La strada antica", "x": 380, "y": 470, "at": "07.md",
+   "sub": "Dietro il cimitero, poi colline e vigneti",
+   "what": "La linea rossa della mappa della sindaca: nessun navigatore la conosce, le vecchie famiglie sì. In ogni paese addormentato, anche a notte fonda, una finestra è accesa: una sentinella.",
+   "who": "Natalia, Marisa al volante, David e la volpe.",
+   "secrets": [
+     {"at": "07.md", "text": "I cavalieri fantasma la pattugliano: la strada è aperta a chi viaggia per amore, chiusa a chi viaggia per paura. «L'ultima volta hanno risposto 'per dovere'. Erano i nostri.»"},
+     {"at": "10.md", "text": "L'onda azzurra corre lungo la strada antica come un ruscello di luce: tocca ogni paese e la finestra-sentinella si apre."}
+   ]},
+  {"id": "amore", "icon": "💗", "name": "La Torre dell'Amore", "x": 560, "y": 640, "at": "05.md",
+   "sub": "Sinea, salita dall'asfalto davanti alla casa di Natalia",
+   "what": "Il tetto della torre è il palco di David: la voce che ha servito il male conosce il male meglio di tutti.",
+   "who": "David, con la faccia bagnata e le mani sulla ringhiera.",
+   "secrets": [
+     {"at": "04.md", "text": "Una canzone è vera solo se anche chi sbagliato può cantarla: per questo la quarta voce è proprio David."},
+     {"at": "10.md", "text": "Le onde turchese e rosa si abbracciano sopra i tetti come due colori che si erano promessi."}
+   ]},
+  {"id": "murales", "icon": "🎨", "name": "I murales della Volpe Pittrice", "x": 620, "y": 730, "at": "04.md",
+   "sub": "I muri di Sinea e d'Armonia",
+   "what": "La quinta voce non è una persona sola: sono i sette murales dipinti a quattro mani, sette come le note. Il Komtur li cancella con la pittura grigia, muro dopo muro.",
+   "who": "I dieci del club, con i pennelli in mano a mezzanotte.",
+   "secrets": [
+     {"at": "05.md", "text": "Da quando le torri suonano, il grigio del Komtur si asciuga in un minuto: la fretta lo tradisce."},
+     {"at": "06.md", "text": "Ad Armonia hanno cancellato il muro dei bambini, quello della scuola dei Sentimenti. Leo Ventura sveglia tutto il quartiere per ridipingerlo."},
+     {"at": "12.md", "text": "Il primo muro nuovo dell'anno: cinque torri, una donna che canta e un pianoforte con la sinistra sui tasti."}
+   ]},
+  {"id": "teatro", "icon": "🎭", "name": "Il Teatro delle Emozioni", "x": 300, "y": 490, "at": "06.md",
+   "sub": "Armonia, il quartiere dei Sentimenti",
+   "what": "Sul tetto del teatro, sotto la finestra rotonda come un fiore, canta Leo Ventura con la sciarpa viola.",
+   "who": "Leo Ventura e il teatro pieno di gente che ride e piange insieme.",
+   "secrets": [
+     {"at": "06.md", "text": "La storia del delfino che ritrovò la voce perché qualcuno cantava sbagliando apposta, per fargli coraggio."},
+     {"at": "10.md", "text": "Leo sbaglia apposta qualche parola della canzone: per coraggio, come il delfino."}
+   ]},
+  {"id": "silenzio", "icon": "🕊", "name": "Il giardino del silenzio", "x": 330, "y": 560, "at": "08.md",
+   "sub": "Armonia, il quartiere dell'Anima",
+   "what": "Il Komtur si fa trovare qui, sulla panchina di pietra, la notte prima di Capodanno: vuole essere trovato. Racconta il resto: Recinto, le intenzioni buone, il silenzio perfetto.",
+   "who": "Il Komtur, Natalia e la volpe.",
+   "secrets": [
+     {"at": "08.md", "text": "«Non sono del cerchio perché credo al male. Sono del cerchio perché ho visto che cosa fa la gente con la libertà.»"},
+     {"at": "11.md", "text": "Dopo il concerto posa l'anello con la stella sul banco della cappella: il Komtur ha dato le dimissioni."}
+   ]},
+  {"id": "torre", "icon": "🗼", "name": "La torre di vetro", "x": 700, "y": 300, "at": "01.md",
+   "sub": "Città del Nord, spenta da mesi",
+   "what": "La torre di ANIMA, buia da quando la cupola è caduta. La notte del primo accordo si accende di una luce azzurra che pulsa: cinque volte, cinque secondi, cinque volte.",
+   "who": "Marisa, che canta sotto con gli occhi chiusi e la voce tremante.",
+   "secrets": [
+     {"at": "04.md", "text": "La sua voce trema, e il tremito è la cosa più vera che ha: per l'onda serve il coraggio, non la potenza."},
+     {"at": "10.md", "text": "L'onda la riaccende di un azzurro pulito, e la città delle colonne vibra, piano, quasi sorpresa di sé."}
+   ]},
+  {"id": "stella", "icon": "⭐", "name": "Piazza della Stella Polare", "x": 770, "y": 230, "at": "02.md",
+   "sub": "Il centro di Città del Nord",
+   "what": "Sotto la biblioteca c'è la cupola senza stelle, e sotto la cupola una porta di legno tarlato, fermata con l'ultima pittura grigia. L'onda non la colpisce: la suona, come la tavola di un'arpa.",
+   "who": "La sindaca Ginevra Altieri, con le scarpe polverose di quattro città.",
+   "secrets": [
+     {"at": "02.md", "text": "La mappa antica dell'archivio: la linea rossa collega le cinque torri come perle su un filo. La strada antica."},
+     {"at": "10.md", "text": "Dietro la porta non c'è il silenzio: c'è una stanza piena di corde tese per secoli, che l'onda suona una a una."},
+     {"at": "11.md", "text": "Sulla maniglia d'ottone resta incisa una volpicina piccola piccola, incisa da nessuno."}
+   ]},
+  {"id": "lanterna", "icon": "🏮", "name": "Il Caffè della Lanterna", "x": 720, "y": 340, "at": "01.md",
+   "sub": "Città del Nord, sei tavolini di marmo",
+   "what": "Natalia abita nella stanza sopra: la mattina suona il pianoforte sotto la lampada verde, e ogni nota è una lettera per Luis, che ormai è musica.",
+   "who": "Natalia, la volpe sul davanzale e la gente del quartiere.",
+   "secrets": [
+     {"at": "04.md", "text": "Il piano della Lanterna è già accordato: Natalia è il primo violino del concerto."},
+     {"at": "11.md", "text": "La voce di Luis arriva dentro le altre onde: «Bacia la volpe da parte mia»."}
+   ]}
+ ],
+ "net": {
+  "at": "09.md",
+  "glow": "10.md",
+  "from": ["cappella", "strada", "amore", "murales", "teatro", "silenzio", "torre", "stella", "lanterna"],
+  "to": "stella",
+  "title": "L'onda azzurra",
+  "text": "A mezzanotte in punto le cinque voci si incontrano e l'onda azzurra corre lungo la strada antica: le corde sotto la cupola finiscono di suonare, la porta di legno si chiude per sempre e la stanza segreta tace, finalmente in pace."
+ },
+ "trip": true
+}
