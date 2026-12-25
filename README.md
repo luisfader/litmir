@@ -20,7 +20,13 @@ novels/<novela>/            un archivo .md por capítulo (01.md, 02.md, …)
 
 ## Reseñas
 
-Una novela puede mostrar reseñas de lectores y otros autores: en `novels/catalog.json`, `"reviews": [{"text": "…", "author": "…", "date": "…"}]` (`author` y `date` son opcionales). En `text`, cada línea es un párrafo, y una línea entera entre comillas («…» o "…") se muestra como cita de la novela. En la página de la novela, junto a las estrellas, aparece «💬 1 отзыв» / «💬 1 reseña», que lleva a la sección «Отзывы» / «Reseñas» debajo del índice de capítulos. Ahora: «Женщина из лепестков» (1 reseña, diciembre de 2026).
+Cada novela tiene de 1 a 5 reseñas: en `novels/catalog.json`, `"reviews": [{"text": "…", "author": "…", "from": "…", "date": "…"}]` (`author`, `from` y `date` son opcionales). En `text`, cada línea es un párrafo, y una línea entera entre comillas («…», „…“ o "…") se muestra como cita de la novela. En la página de la novela, junto a las estrellas, aparece «💬 1 отзыв» / «💬 1 reseña», que lleva a la sección «Отзывы» / «Reseñas» debajo del índice de capítulos.
+
+Las reseñas las escriben los personajes de las novelas. Reglas:
+
+- `from` es el slug de la novela de la que viene el personaje; junto a su nombre sale un enlace a ella.
+- Cada personaje comenta solo novelas en el idioma de la suya: Роберт (`predchuvstvie`) comenta en ruso y Robert (`la-corazonada`) en español; lo mismo con Наталья Фадер y Natalia Fader.
+- Las citas tienen que existir tal cual en la novela comentada, y la reseña no debe revelar el final.
 
 ## Relatos cortos
 

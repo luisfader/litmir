@@ -3061,19 +3061,22 @@ function loginGate(back){
 }
 
 const SAGA_W = {vec:"Saga",ru:"Цикл", es:"Saga", it:"Saga", en:"Series", de:"Reihe", fr:"Saga", tr:"Seri", pt:"Saga", cs:"Série", pl:"Cykl", sr:"Серијал", eo:"Serio", isv:"Serija", vo:"Saga", ia:"Serie", ld:"Seria"};
-/* Отзывы на роман: n.reviews = [{text, author?, date?}] в catalog.json.
-   В text абзацы разделяются переводом строки; строка в кавычках («…» или "…") — цитата из романа. */
-const REV_T = {ru:["Отзывы","отзыв","отзыва","отзывов"], es:["Reseñas","reseña","reseñas","reseñas"], it:["Recensioni","recensione","recensioni","recensioni"], en:["Reviews","review","reviews","reviews"], pt:["Resenhas","resenha","resenhas","resenhas"], fr:["Avis","avis","avis","avis"]};
+/* Отзывы на роман: n.reviews = [{text, author?, from?, date?}] в catalog.json.
+   from — slug романа, из которого пришёл персонаж-рецензент: рядом с именем появится ссылка на этот роман.
+   В text абзацы разделяются переводом строки; строка в кавычках («…», „…“ или "…") — цитата из романа. */
+const REV_T = {ru:["Отзывы","отзыв","отзыва","отзывов"], es:["Reseñas","reseña","reseñas","reseñas"], it:["Recensioni","recensione","recensioni","recensioni"], en:["Reviews","review","reviews","reviews"], pt:["Resenhas","resenha","resenhas","resenhas"], fr:["Avis","avis","avis","avis"], tr:["Yorumlar","yorum","yorum","yorum"], cs:["Recenze","recenze","recenze","recenzí"], sr:["Рецензије","рецензија","рецензије","рецензија"], eo:["Recenzoj","recenzo","recenzoj","recenzoj"], isv:["Recenzije","recenzija","recenzije","recenzij"], de:["Rezensionen","Rezension","Rezensionen","Rezensionen"], pl:["Recenzje","recenzja","recenzje","recenzji"], bg:["Отзиви","отзив","отзива","отзива"], la:["Censurae","censura","censurae","censurae"], sw:["Maoni","maoni","maoni","maoni"], vec:["Recension","recension","recension","recension"]};
 const revT = l => REV_T[l] || REV_T.en;
 function revCount(n){ const k = (n.reviews || []).length, T = revT(n.lang);
-  if (n.lang === "ru") { const a = k % 10, b = k % 100; return k + " " + (a === 1 && b !== 11 ? T[1] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? T[2] : T[3]); }
+  if (n.lang === "cs" || n.lang === "pl") return k + " " + (k === 1 ? T[1] : k >= 2 && k <= 4 ? T[2] : T[3]);
+  if (["ru","sr","isv"].includes(n.lang)) { const a = k % 10, b = k % 100; return k + " " + (a === 1 && b !== 11 ? T[1] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? T[2] : T[3]); }
   return k + " " + (k === 1 ? T[1] : T[2]); }
 function reviewsHTML(n){
   const R = (n.reviews || []).filter(r => r && r.text); if (!R.length) return "";
-  const para = line => /^\s*[«"“].+[»"”]\s*$/.test(line) ? `<blockquote>${esc(line.trim())}</blockquote>` : `<p>${esc(line.trim())}</p>`;
+  const para = line => /^\s*[«"“„].+[»"”“]\s*$/.test(line) ? `<blockquote>${esc(line.trim())}</blockquote>` : `<p>${esc(line.trim())}</p>`;
+  const from = r => { const o = r.from && catalog.novels.find(x => x.slug === r.from); return o ? `, <a href="${novelHref(o.lang, o.slug)}">${esc(o.title)}</a>` : ""; };
   return `<section class="reviews" id="reviews"><h2>${esc(revT(n.lang)[0])}</h2>${R.map(r => `<article class="review">
     ${r.text.split(/\n+/).filter(x => x.trim()).map(para).join("")}
-    ${r.author || r.date ? `<footer>— ${r.author ? `<b>${esc(r.author)}</b>` : ""}${r.author && r.date ? ", " : ""}${r.date ? esc(r.date) : ""}</footer>` : ""}</article>`).join("")}</section>`;
+    ${r.author || r.date ? `<footer>— ${r.author ? `<b>${esc(r.author)}</b>${from(r)}` : ""}${r.author && r.date ? ", " : ""}${r.date ? esc(r.date) : ""}</footer>` : ""}</article>`).join("")}</section>`;
 }
 function sagaHTML(n){
   const all = catalog.series || [], bySlug = Object.fromEntries(catalog.novels.map(x => [x.slug, x]));
