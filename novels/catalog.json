@@ -17964,7 +17964,6 @@
     },
     {
       "slug": "divlji-chas-52",
-      "wip": true,
       "lang": "sr",
       "title": "Дивљи час: Против империје друштвених мрежа",
       "genre": "Фантазија · Културни отпор",
@@ -17972,15 +17971,91 @@
       "chapters": [
         {
           "file": "01.md",
-          "title": "Против империје друштвених мрежа"
+          "title": "Још само један поглед"
+        },
+        {
+          "file": "02.md",
+          "title": "Врховни алгоритам"
+        },
+        {
+          "file": "03.md",
+          "title": "Миличина књижара"
+        },
+        {
+          "file": "04.md",
+          "title": "Шупљи инфлуенсер"
+        },
+        {
+          "file": "05.md",
+          "title": "Богиња ангажовања"
+        },
+        {
+          "file": "06.md",
+          "title": "Двадесет празних столица"
+        },
+        {
+          "file": "07.md",
+          "title": "Змајев пут"
+        },
+        {
+          "file": "08.md",
+          "title": "Змај података"
+        },
+        {
+          "file": "09.md",
+          "title": "Дворана огледала"
+        },
+        {
+          "file": "10.md",
+          "title": "Сат без обавештења"
+        },
+        {
+          "file": "11.md",
+          "title": "Глас мале књижаре"
+        },
+        {
+          "file": "12.md",
+          "title": "Краљица поређења"
+        },
+        {
+          "file": "13.md",
+          "title": "Љубав без гледалаца"
+        },
+        {
+          "file": "14.md",
+          "title": "Шест страна коцке"
+        },
+        {
+          "file": "15.md",
+          "title": "Срце од светлости"
+        },
+        {
+          "file": "16.md",
+          "title": "Последња страна"
+        },
+        {
+          "file": "17.md",
+          "title": "Избор"
+        },
+        {
+          "file": "18.md",
+          "title": "Ко ће ме гледати?"
+        },
+        {
+          "file": "19.md",
+          "title": "Град није савршен"
+        },
+        {
+          "file": "20.md",
+          "title": "На истој клупи"
         }
       ],
       "cover": "novels/divlji-chas-52/cover.jpg",
       "adult": true,
-      "stars": 3,
+      "stars": 3.5,
       "reviews": [
         {
-          "text": "Програмер сам и кажем вам: најопаснији алгоритам није онај који греши, него онај који зна шта волиш.\n„ЈОШ САМО ЈЕДАН ПОГЛЕД.“\nПрво поглавље се завршава тачно овде и телефон сам одмах оставио у другој соби. Идеја одлична, чекам да се развије.",
+          "text": "Програмер сам и кажем вам: најопаснији алгоритам није онај који греши, него онај који зна шта волиш.\n„ЈОШ САМО ЈЕДАН ПОГЛЕД.“\nПосле првог поглавља телефон сам оставио у другој соби и вратио се по њега тек кад сам све прочитао. Понекад објашњава више него што треба, али ми се допада што нико не баца телефоне у реку.",
           "author": "Дима",
           "from": "predosecaj",
           "date": "децембар 2026"
@@ -21302,7 +21377,7 @@
       "genre": "Fantasia · Avventura · Romance",
       "year": 2026,
       "rating": "12+",
-      "description": "Valeria ha litigato con Lorenzo, il suo ragazzo. Va da Sofia, la sua migliore amica, e insieme decidono di camminare di notte per calmarsi. In una strada deserta trovano un'auto abbandonata, perfetta, senza un graffio. Quando la provano, l'auto le porta in regni magici. Inizia una quest pericolosa e meravigliosa. Al capitolo 10 arrivano al castello e devono salvare Lorenzo.",
+      "description": "Valeria ha litigato con Paolo, il suo ragazzo. Va da Sofia, la sua migliore amica, e insieme decidono di camminare di notte per calmarsi. In una strada deserta trovano un'auto abbandonata, perfetta, senza un graffio. Quando la provano, l'auto le porta in regni magici. Inizia una quest pericolosa e meravigliosa. Al capitolo 10 arrivano al castello e devono salvare Paolo.",
       "chapters": [
         {
           "file": "01.md",
