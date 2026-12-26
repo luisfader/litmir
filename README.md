@@ -20,12 +20,13 @@ novels/<novela>/            un archivo .md por capítulo (01.md, 02.md, …)
 
 ## Reseñas
 
-Cada novela tiene de 1 a 5 reseñas: en `novels/catalog.json`, `"reviews": [{"text": "…", "author": "…", "from": "…", "date": "…"}]` (`author`, `from` y `date` son opcionales). En `text`, cada línea es un párrafo, y una línea entera entre comillas («…», „…“ o "…") se muestra como cita de la novela. En la página de la novela, junto a las estrellas, aparece «💬 1 отзыв» / «💬 1 reseña», que lleva a la sección «Отзывы» / «Reseñas» debajo del índice de capítulos.
+Cada novela tiene de 1 a 5 reseñas: en `novels/catalog.json`, `"reviews": [{"text": "…", "author": "…", "avatar": "…", "from": "…", "date": "…"}]` (todo menos `text` es opcional). En `text`, cada línea es un párrafo, y una línea entera entre comillas («…», „…“ o "…") se muestra como cita de la novela. En la página de la novela, junto a las estrellas, aparece «💬 1 отзыв» / «💬 1 reseña», que lleva a la sección «Отзывы» / «Reseñas» debajo del índice de capítulos.
 
 Las reseñas las escriben los personajes de las novelas. Reglas:
 
 - `from` es el slug de la novela de la que viene el personaje; junto a su nombre sale un enlace a ella.
 - Cada personaje comenta solo novelas en el idioma de la suya: Роберт (`predchuvstvie`) comenta en ruso y Robert (`la-corazonada`) en español; lo mismo con Наталья Фадер y Natalia Fader.
+- `avatar` es la imagen de perfil: el nombre de un archivo de `characters/avatars/` sin `.jpg`, o un emoji si el personaje no sale en ninguna ilustración. Los retratos se recortan de las ilustraciones y portadas con `python3 tools/avatares.py .`; para añadir uno, agregar su recorte a `CROP`.
 - Las citas tienen que existir tal cual en la novela comentada, y la reseña no debe revelar el final.
 
 ## Relatos cortos
