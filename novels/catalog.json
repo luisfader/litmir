@@ -11047,7 +11047,8 @@
         {
           "file": "66.md",
           "title": "Рим",
-          "label": "Эпилог"
+          "label": "Эпилог",
+          "img": true
         },
         {
           "file": "intervyu-1.md",
