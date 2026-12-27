@@ -13249,7 +13249,7 @@
       "author": "Roberto Fader",
       "genre": "Fantasy · Mistero · Romance",
       "cover": "novels/la-macchina-dei-sogni/cover.jpg",
-      "description": "Irina è una psicologa a Bologna. Razionale, sola, non crede alla magia. Ma un paziente le racconta un sogno terribile, i quattro cavalieri dell’apocalisse, e quella stessa notte anche lei sogna la stessa cosa.\nPoi, in una sera di pioggia, alla sua porta bussa Pietro, un ricercatore timido con un ombrello rotto e una macchina per entrare nei sogni. Tra scacchiere viventi, una Bologna in rovina e un re con la corona di spine che vuole tornare dal mondo dei morti, Irina scopre di essere la chiave tra due mondi e che l’amore può nascere anche dove abitano gli incubi.\nUn romanzo in italiano di livello A2, con approfondimenti culturali, grammatica ed esercizi alla fine.",
+      "description": "Irina è una psicologa a Sinea. Razionale, sola, non crede alla magia. Ma un paziente le racconta un sogno terribile, i quattro cavalieri dell’apocalisse, e quella stessa notte anche lei sogna la stessa cosa.\nPoi, in una sera di pioggia, alla sua porta bussa Pietro, un ricercatore timido con un ombrello rotto e una macchina per entrare nei sogni. Tra scacchiere viventi, una Sinea in rovina e un re con la corona di spine che vuole tornare dal mondo dei morti, Irina scopre di essere la chiave tra due mondi e che l’amore può nascere anche dove abitano gli incubi.\nUn romanzo in italiano di livello A2, con approfondimenti culturali, grammatica ed esercizi alla fine.",
       "chapters": [
         {
           "file": "01.md",
@@ -13303,12 +13303,12 @@
         },
         {
           "file": "11.md",
-          "title": "La battaglia di piazza Maggiore",
+          "title": "La battaglia di piazza Dante",
           "img": true
         },
         {
           "file": "12.md",
-          "title": "Il portico di San Luca",
+          "title": "Il portico di San Nicola",
           "img": true
         },
         {
@@ -13368,7 +13368,7 @@
       "sections": [
         {
           "file": "mappa.json",
-          "title": "La mappa di Bologna",
+          "title": "La mappa di Sinea",
           "icon": "🗺",
           "style": "map"
         }
