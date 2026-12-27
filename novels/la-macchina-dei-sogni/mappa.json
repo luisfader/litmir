@@ -1,20 +1,59 @@
 {
- "art": "city",
+ "art": "region",
  "theme": "carta",
- "intro": "Bologna dei portici, delle torri e delle colline, e la Bologna dei sogni, che a volte è in rovina. Tocca un luogo per sapere che cosa succede lì. I luoghi si aprono man mano che leggi.",
+ "sea": "south",
+ "mountains": [
+  [
+   640,
+   95,
+   1.0
+  ],
+  [
+   740,
+   120,
+   0.8
+  ],
+  [
+   545,
+   120,
+   0.7
+  ]
+ ],
+ "woods": [
+  [
+   95,
+   250,
+   50
+  ],
+  [
+   330,
+   250,
+   45
+  ]
+ ],
+ "rose": [
+  930,
+  90
+ ],
+ "intro": "Sinea dei portici, delle due torri e del mare, e la Sinea dei sogni, che a volte è in rovina. Tocca un luogo per sapere che cosa succede lì. I luoghi si aprono man mano che leggi.",
  "home": "studio",
  "legend": "Tutti i luoghi sulla mappa",
  "nowhere": "Nel mondo dei sogni",
  "labels": [
   {
-   "x": 520,
-   "y": 470,
+   "x": 640,
+   "y": 350,
    "t": "Centro"
   },
   {
-   "x": 120,
-   "y": 740,
-   "t": "Colli bolognesi"
+   "x": 95,
+   "y": 430,
+   "t": "Le colline"
+  },
+  {
+   "x": 420,
+   "y": 735,
+   "t": "Il mare"
   }
  ],
  "places": [
@@ -22,11 +61,11 @@
    "id": "studio",
    "icon": "🛋",
    "name": "Lo studio di Irina",
-   "x": 600,
+   "x": 560,
    "y": 420,
    "at": "01.md",
-   "sub": "Via Santo Stefano, secondo piano, sotto i portici",
-   "what": "Dalla finestra si vedono i tetti rossi e le colline. Il signor Gallo, un ferroviere in pensione, racconta un sogno: quattro cavalieri passano sotto i portici e il quarto lo guarda.",
+   "sub": "Via dei Limoni, secondo piano, sotto i portici",
+   "what": "Dalla finestra si vedono i tetti rossi, le colline e una striscia di mare. Il signor Gallo, un ferroviere in pensione, racconta un sogno: quattro cavalieri passano sotto i portici e il quarto lo guarda.",
    "who": "Irina Ricci, psicologa, e il signor Gallo.",
    "secrets": [
     {
@@ -40,11 +79,11 @@
    ]
   },
   {
-   "id": "barsantostefano",
+   "id": "barlungomare",
    "icon": "🍷",
-   "name": "Il bar di piazza Santo Stefano",
-   "x": 680,
-   "y": 520,
+   "name": "Il bar sul lungomare",
+   "x": 690,
+   "y": 610,
    "at": "03.md",
    "sub": "Un piccolo bar, il venerdì sera",
    "what": "Irina racconta i sogni strani dei pazienti alla sua amica Marina, psicologa anche lei, con i capelli rossi e gli orecchini grandi.",
@@ -54,10 +93,10 @@
    "id": "villa",
    "icon": "🏡",
    "name": "La villa gialla di Pietro",
-   "x": 170,
-   "y": 620,
+   "x": 180,
+   "y": 500,
    "at": "04.md",
-   "sub": "Sulle colline, sopra il Meloncello",
+   "sub": "Sulle colline, dopo l'ultima fermata dell'autobus",
    "what": "Una villa con le persiane verdi e un albero di cachi. Nella cantina c'è il laboratorio: computer, schermi e due poltrone con un casco. È la macchina dei sogni.",
    "who": "Pietro, Irina e il gatto Freud.",
    "secrets": [
@@ -74,28 +113,32 @@
   {
    "id": "ospedale",
    "icon": "🏥",
-   "name": "L'ospedale Maggiore",
-   "x": 300,
-   "y": 360,
+   "name": "L'ospedale di Sinea",
+   "x": 400,
+   "y": 300,
    "at": "10.md",
    "sub": "Un reparto speciale al terzo piano",
    "what": "Il signor Gallo e altri pazienti non si svegliano più. «Sono i suoi pedoni», dice Marina piano.",
    "who": "Irina, Pietro, Marina e i pazienti addormentati."
   },
   {
-   "id": "maggiore",
-   "icon": "⛪",
-   "name": "Piazza Maggiore",
+   "id": "dante",
+   "icon": "⛲",
+   "name": "Piazza Dante",
    "x": 480,
-   "y": 380,
+   "y": 540,
    "at": "11.md",
-   "sub": "Con San Petronio e il Nettuno",
-   "what": "Nel sogno la piazza è in rovina: San Petronio è nera di fumo, il Nettuno è caduto e i portici sono crollati. Qui si combatte la grande battaglia.",
+   "sub": "Con i portici e la fontana dei quattro cavalli di pietra",
+   "what": "Nel sogno la piazza è in rovina: i palazzi sono neri di fumo, i cavalli della fontana sono spariti e i portici sono crollati. Qui si combatte la grande battaglia.",
    "who": "Irina, Pietro, Marina, Davide, la signora Teresa e i quattro cavalieri.",
    "secrets": [
     {
      "at": "12.md",
-     "text": "Pietro diventa un gigante di pietra e lancia un cavaliere sopra i tetti di Bologna."
+     "text": "Pietro diventa un gigante di pietra e lancia un cavaliere sopra i tetti di Sinea."
+    },
+    {
+     "at": "14.md",
+     "text": "In una mattina di nebbia l'autista dell'autobus numero 13 vede passare in piazza quattro cavalli: uno bianco, uno rosso, uno nero e uno pallido. Senza cavalieri."
     },
     {
      "at": "14.md",
@@ -104,39 +147,49 @@
    ]
   },
   {
-   "id": "sanluca",
+   "id": "sannicola",
    "icon": "⛰",
-   "name": "Il portico di San Luca",
-   "x": 90,
-   "y": 470,
+   "name": "Il portico di San Nicola",
+   "x": 200,
+   "y": 350,
    "at": "12.md",
    "sub": "Quasi quattro chilometri di archi",
-   "what": "All'alba Irina e Pietro salgono verso il santuario sotto il portico più lungo del mondo.",
+   "what": "All'alba Irina e Pietro salgono verso il santuario sotto il portico più lungo della città.",
    "who": "Irina e Pietro.",
    "secrets": [
     {
      "at": "12.md",
-     "text": "Il nonno di Pietro diceva che gli archi di San Luca si contano solo una volta nella vita: se li conti due volte, non trovi mai lo stesso numero."
+     "text": "Il nonno di Pietro diceva che gli archi di San Nicola si contano solo una volta nella vita: se li conti due volte, non trovi mai lo stesso numero."
     }
    ]
   },
   {
-   "id": "rizzoli",
-   "icon": "🐎",
-   "name": "Via Rizzoli e le Due Torri",
-   "x": 560,
-   "y": 300,
-   "at": "14.md",
-   "sub": "Nella nebbia dell'alba",
-   "what": "L'autista dell'autobus numero 13 racconta al giornale di aver visto passare quattro cavalli nella nebbia.",
-   "who": "Un autista dell'autobus e i quattro cavalieri."
+   "id": "torri",
+   "icon": "🗼",
+   "name": "Le due torri",
+   "x": 760,
+   "y": 450,
+   "at": "11.md",
+   "sub": "La Torre Esperanza e la Torre dell'Amore",
+   "what": "Sono il simbolo della città. Nel sogno collettivo, però, sono spezzate a metà e dal cielo rosso cade la cenere.",
+   "who": "Irina, Pietro e il loro gruppo le vedono da lontano.",
+   "secrets": [
+    {
+     "at": "12.md",
+     "text": "All'alba, dall'alto di San Nicola, Irina e Pietro le guardano: sono al loro posto, intere."
+    },
+    {
+     "at": "17.md",
+     "text": "A Capodanno i fuochi d'artificio esplodono rossi, verdi e dorati proprio sopra le torri."
+    }
+   ]
   },
   {
    "id": "stazione",
    "icon": "🚉",
    "name": "La stazione",
-   "x": 520,
-   "y": 230,
+   "x": 650,
+   "y": 270,
    "at": "15.md",
    "sub": "Arrivi per la vigilia di Natale",
    "what": "Un abbraccio sul binario prima della cena di Natale alla villa gialla.",
