@@ -12699,6 +12699,28 @@
       ]
     },
     {
+      "slug": "maschera-di-venezia-alternativa",
+      "lang": "it",
+      "title": "Maschera di Venezia: Finale alternativo",
+      "author": "Roberto Fader",
+      "year": 2026,
+      "rating": "16+",
+      "description": "Un altro finale di «Maschera di Venezia», più breve. Da leggere dopo il capitolo «La Rivolta e il Ritorno della Maschera».\nMentre Venezia è in rivolta, Roberto, Natalia e Laura scendono nelle segrete della Loggia. La Maschera è vicina, e forse anche i genitori di Natalia.",
+      "chapters": [
+        {
+          "file": "01.md",
+          "title": "L'Assalto e la Purificazione",
+          "img": true
+        },
+        {
+          "file": "02.md",
+          "title": "La Chiamata di Roma"
+        }
+      ],
+      "cover": "novels/maschera-di-venezia-alternativa/cover.jpg",
+      "stars": 4
+    },
+    {
       "slug": "la-roma-sotterranea",
       "stars": 4.5,
       "lang": "it",
@@ -22214,6 +22236,7 @@
         "venecianskaya-maska",
         "venecianskaya-maska-alternativa",
         "maschera-di-venezia",
+        "maschera-di-venezia-alternativa",
         "la-roma-sotterranea",
         "dikij-chas-venecianskoe-koldovstvo",
         "ora-selvaggia-venezia",
