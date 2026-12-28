@@ -1588,8 +1588,8 @@
    ],
    "localizations": {
     "it": {
-     "name": "Il Duca",
-     "description": "Padre di Natalia e vero Duca di un antico lignaggio segreto veneziano."
+     "name": "Il Duca Antonio",
+     "description": "Padre di Natalia e Duca dei Custodi, l’antico lignaggio segreto di Venezia. Adora la scopa e arrossisce ogni volta che mente."
     },
     "ru": {
      "name": "Антонио",
@@ -4808,13 +4808,19 @@
    "id": "tatiana-venezia",
    "name": "Tatiana (Venecia)",
    "langs": [
-    "ru"
+    "ru",
+    "it"
    ],
    "role": "Madre de Natalia, la veneciana.",
    "novels": [
+    "maschera-di-venezia",
     "venecianskaya-maska"
    ],
    "localizations": {
+    "it": {
+     "name": "La Duchessa Tatiana",
+     "description": "Madre di Natalia e Duchessa dei Custodi. All’inizio guarda Roberto come un gioielliere guarda un anello falso; poi impara a cucire una fodera."
+    },
     "ru": {
      "name": "Татьяна",
      "description": "Мать Натальи. Вместе с Антонио правит скрытым народом острова-кладбища Сан-Микеле, который все считают умершим."
@@ -4825,13 +4831,19 @@
    "id": "pietro-venezia",
    "name": "Pietro",
    "langs": [
-    "ru"
+    "ru",
+    "it"
    ],
    "role": "Antiguo prometido de Natalia.",
    "novels": [
+    "maschera-di-venezia",
     "venecianskaya-maska"
    ],
    "localizations": {
+    "it": {
+     "name": "Pietro d’Aurelia",
+     "description": "Un nobile di duecento anni che un secolo fa chiese la mano di Natalia vicino al Ponte dei Sospiri. Lei disse di no, e lui non l’ha dimenticato."
+    },
     "ru": {
      "name": "Пьетро",
      "description": "Бывший жених Натальи, когда-то сделавший ей предложение у Моста Вздохов. Его появление спустя годы будит в ней старые воспоминания."

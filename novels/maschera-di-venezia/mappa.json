@@ -14,7 +14,8 @@
      "secrets": [
        {"at": "08.md", "text": "Durante il Volo dell'Angelo compare Natalia e lo guida fino a un canale laterale, dove li aspetta una gondola senza gondoliere."},
        {"at": "29.md", "text": "La notte della rivoluzione: a pochi passi dalla piazza, Alessio è al centro del caos: dietro la finta «processione del Sindaco del Popolo», con decine di gondolieri che cantano contro la Loggia, si scatena una pioggia di fuochi d'artificio."},
-       {"at": "30.md", "text": "All'alba gli uomini in nero vengono trovati addormentati, uno accanto all'altro, sui gradini di San Marco."}
+       {"at": "35.md", "text": "Davanti a tutti, un uomo con il viso d'oro fa ritirare l'acqua del bacino. Sotto appare una strada di pietra, e la gente corre a cercare tesori."},
+       {"at": "53.md", "text": "Roberto e Natalia sbucano al centro della piazza, coperti di polvere. «Non comandarla. Chiedile per favore», dice lei. E la vera Venezia risale."}
      ]},
     {"id": "campanile", "icon": "🔔", "name": "Campanile di San Marco", "x": 535, "y": 455, "at": "08.md",
      "sub": "La torre più alta della città",
@@ -22,7 +23,8 @@
      "who": "L'angelo e tutto il Carnevale col naso all'insù.",
      "secrets": [
        {"at": "18.md", "text": "Mentre la Loggia decide la sua trappola, le campane di San Marco cominciano a suonare a morto."},
-       {"at": "30.md", "text": "Venezia è salva: le campane del Campanile suonano una sinfonia di libertà."}
+       {"at": "49.md", "text": "Tra due travi, sotto le grandi campane, Roberto fissa il Re di Denari. Accanto c'è un canapo arrotolato con un cartellino: «Volo dell'Angelo. Non toccare»."},
+       {"at": "58.md", "text": "Al tramonto Natalia si mette la maschera d'argento, si avvolge il canapo intorno al polso e fa un passo nel vuoto."}
      ]},
     {"id": "basilica", "icon": "⛪", "name": "Basilica di San Marco", "x": 660, "y": 430, "at": "13.md",
      "sub": "L'ingresso del regno perduto",
@@ -50,13 +52,16 @@
      "sub": "Davanti alla finestra di Roberto",
      "what": "Il ponte che Roberto vede ogni sera, con le gondole che scivolano silenziose sotto le sue arcate.",
      "who": "Gondole e gondolieri.",
-     "secrets": []},
+     "secrets": [
+       {"at": "45.md", "text": "Roberto ci arriva strisciando sulla pancia e infila il Due di Spade sotto un mascherone di pietra. Un secolo prima, vicino a questo ponte, Natalia ha detto di no a un uomo."}
+     ]},
     {"id": "ducale", "icon": "🏛️", "name": "Palazzo Ducale", "x": 650, "y": 530, "at": "11.md",
      "sub": "Sull'acqua, accanto alla piazza",
      "what": "«Sono su una gondola, vicino a Palazzo Ducale». Dieci minuti dopo, un taxi acqueo con Alessio e Laura si affianca alla gondola.",
      "who": "Roberto, Alessio, Laura.",
      "secrets": [
-       {"at": "28.md", "text": "Natalia indica un punto sulla mappa: la vera Maschera è nelle segrete della Loggia, proprio sotto Palazzo Ducale, protetta da guardie e trappole."}
+       {"at": "28.md", "text": "Natalia indica un punto sulla mappa: la vera Maschera è nelle segrete della Loggia, proprio sotto Palazzo Ducale, protetta da guardie e trappole."},
+       {"at": "57.md", "text": "In una sala che dà sul balcone grande, tre prigionieri legati aspettano il tramonto. È qui che la parola «genero» diventa sincera."}
      ]},
     {"id": "rialto", "icon": "🧺", "name": "Rialto", "x": 470, "y": 325, "at": "28.md",
      "sub": "Il mercato sul Canal Grande",
@@ -70,16 +75,58 @@
      "secrets": [
        {"at": "15.md", "text": "Zancan confessa: «Un antico palazzo vicino a San Polo. È lì che si riuniscono»."},
        {"at": "22.md", "text": "Nella prigione della Loggia, Alessio si presenta come esperto di vini toscani e offre ai guardiani una «degustazione» di Chianti."},
-       {"at": "26.md", "text": "L'assalto al quartier generale: Natalia soffia una nuvola di polvere dorata contro gli uomini in nero."}
+       {"at": "26.md", "text": "L'assalto al quartier generale: Natalia soffia una nuvola di polvere dorata contro gli uomini in nero."},
+       {"at": "32.md", "text": "Una porta di quercia si chiude dall'esterno. Un filo d'acqua esce dalle crepe, poi un altro, poi dieci. La Loggia non esiste più."}
      ]},
     {"id": "lagoon", "icon": "🌊", "name": "La laguna", "x": 850, "y": 640, "at": "22.md",
      "sub": "Tutto intorno alla città",
      "what": "Fuga nella laguna: Alessio e Laura scappano su un barchino a motore rubato, mentre medici della peste e agenti pattugliano i canali in cerca di un argentino.",
      "who": "Alessio e Laura.",
      "secrets": [
-       {"at": "30.md", "text": "Il Provveditore viene arrestato mentre cerca di fuggire su un motoscafo carico di lingotti d'oro."}
+       {"at": "43.md", "text": "Tre moto d'acqua si fermano a metà strada, e i quattro amici si dividono le carte."},
+       {"at": "54.md", "text": "Su una chiatta piena d'oro, Alessio decide di tornare indietro. Laura resta sola con il tesoro."}
      ]},
 
+    {"id": "salute", "icon": "🏺", "name": "Santa Maria della Salute", "x": 440, "y": 610, "at": "44.md",
+     "sub": "La chiesa della fine della peste",
+     "what": "Tra due blocchi delle fondamenta, a pelo d'acqua, Alessio e Laura nascondono la Regina di Coppe: l'amore che cura.",
+     "who": "Alessio e Laura, che non hanno ancora deciso se restare.",
+     "secrets": []},
+    {"id": "sangiorgio", "icon": "🛥️", "name": "San Giorgio Maggiore", "x": 705, "y": 648, "at": "44.md",
+     "sub": "L'isola davanti alla piazza",
+     "what": "Dietro un vecchio pontile dove non vanno nemmeno i custodi, tre rapinatori chiedono i gioielli. Alessio risponde in napoletano.",
+     "who": "Alessio, Laura, tre uomini con una pistola sola.",
+     "secrets": [
+       {"at": "57.md", "text": "«Rapinare è un lavoro. Lasciare solo uno dei tuoi è peccato», dice Gennaro. Laura apre una cassa di monete e gli chiede quanto costa rimediare a tutto."}
+     ]},
+    {"id": "arsenale", "icon": "🦁", "name": "L'Arsenale", "x": 900, "y": 430, "at": "46.md",
+     "sub": "Dove si costruiva una nave al giorno",
+     "what": "Sotto la zampa di un leone di pietra, Alessio e Laura fissano l'Asso di Bastoni. E vedono arrivare una barca piena d'oro.",
+     "who": "Alessio, Laura, i leoni di marmo.",
+     "secrets": [
+       {"at": "51.md", "text": "Un medico della peste si chiama Giulio Tonelli. Alessio giura che rubavano insieme i cornetti al forno."}
+     ]},
+    {"id": "sanmichele", "icon": "🌲", "name": "San Michele", "x": 525, "y": 112, "at": "41.md",
+     "sub": "L'isola del cimitero",
+     "what": "Quattro paracadute scendono tra i cipressi. Al pontile dondolano le moto d'acqua della polizia.",
+     "who": "Roberto, Natalia, Alessio, Laura e due poliziotti che non capiscono il grammelot.",
+     "secrets": []},
+
+    {"id": "abisso", "layer": "under", "icon": "🎻", "name": "San Michele dell'Abisso", "x": 525, "y": 112, "at": "36.md",
+     "sub": "Sotto l'isola del cimitero",
+     "what": "In una grotta grande come una cattedrale c'è un palazzo di mattoni rosa e turchese. Dentro suonano Vivaldi.",
+     "who": "Chi ci abita, lo scopre chi conosce una ninna nanna.",
+     "secrets": [
+       {"at": "37.md", "text": "Su due troni, in mezzo a un ballo, ci sono i genitori di Natalia: Antonio e Tatiana."},
+       {"at": "38.md", "text": "Il Regolatore delle Acque non è una persona: è un mazzo di carte. Il Duca lo spiega giocando a scopa."}
+     ]},
+    {"id": "rotonda", "layer": "under", "icon": "🏵️", "name": "La sala dei cinque canali", "x": 570, "y": 480, "at": "52.md",
+     "sub": "Sotto Piazza San Marco",
+     "what": "Cinque canali battono insieme come un polso. Sul piedistallo c'è una conca rotonda, grande come una mano.",
+     "who": "Roberto, Natalia e, sotto uno degli archi, Zancan.",
+     "secrets": [
+       {"at": "52.md", "text": "Prima le carte, poi la chiave, aveva detto il Duca. I due medaglioni tornano uniti, e l'Asso di Coppe accende la rete."}
+     ]},
     {"id": "perduta", "layer": "under", "icon": "👑", "name": "La Venezia perduta", "x": 660, "y": 400, "at": "13.md",
      "sub": "Sotto la Basilica di San Marco",
      "what": "La porta si apre con un rombo di tuono: un mondo sotterraneo dorato. Sull'arco, in antico veneziano: *Solo l'omo dal cuor neto pol 'rivar a la Maschera.*",
@@ -92,10 +139,19 @@
      "what": "Ci si arriva solo dai tunnel sotterranei, un labirinto di pietra e d'acqua che conoscono solo i Custodi. Qui la Loggia tiene nascosta la vera Maschera di Venezia.",
      "who": "Roberto, Natalia e Laura.",
      "secrets": [
-       {"at": "29.md", "text": "Laura disattiva le trappole una dopo l'altra, Natalia apre la serratura con un antico canto veneziano."},
-       {"at": "30.md", "text": "Un codice nascosto in una filastrocca veneziana per bambini apre una cella: ne escono i genitori di Natalia, dopo dieci anni di prigionia."}
+       {"at": "29.md", "text": "Le celle sono aperte e vuote: nessuno ci dorme da un secolo. Nell'ultima sala Roberto si batte con Nicolò, e la Maschera Nera va in pezzi."}
      ]},
 
+    {"id": "cortile", "icon": "⛲", "name": "Il cortile del pozzo", "at": "30.md",
+     "what": "Un vecchio palazzo, un pozzo al centro, un arco che dà sul canale. Dai tetti spunta un elicottero senza luci.",
+     "who": "Roberto, Natalia, Nicolò. E l'uomo nel portellone.",
+     "secrets": [
+       {"at": "31.md", "text": "Sotto la pioggia, le lacrime di Natalia si accendono di una luce dorata. Sanno di miele."}
+     ]},
+    {"id": "negozio", "icon": "🃏", "name": "Il negozio di maschere", "at": "56.md",
+     "what": "Odore di colla e di polvere. In un vecchio baule c'è un abito a rombi rossi, blu e oro.",
+     "who": "Natalia e Alessio, con una corda e nessuna possibilità. Anzi, una.",
+     "secrets": []},
     {"id": "calle", "icon": "🌒", "name": "La calle dell'agguato", "at": "01.md",
      "what": "Lontano dalla folla, nelle calli più strette, un giovane in fuga stringe un oggetto avvolto in un panno scuro. Gli uomini in nero lo raggiungono; lo sparo è coperto dal rumore di una barca a motore.",
      "who": "Il giovane in fuga e gli uomini in nero.",
@@ -111,7 +167,8 @@
      "who": "Natalia e Roberto. Poi anche Alessio e Laura.",
      "secrets": [
        {"at": "21.md", "text": "Ci si arriva da un tunnel sommerso; le lanterne blu si accendono una dopo l'altra, e sopra la cupola di vetro passa la luna piena."},
-       {"at": "24.md", "text": "Natalia confessa che dieci anni fa la Loggia ha catturato i suoi genitori: non sa dove li tengano."}
+       {"at": "24.md", "text": "Natalia confessa che dieci anni fa la Loggia ha catturato i suoi genitori: non sa dove li tengano."},
+       {"at": "34.md", "text": "In fondo a un corridoio, su due binari che scendono nell'acqua nera, dorme un sottomarino del Settecento."}
      ]},
     {"id": "studio", "icon": "📺", "name": "Lo studio televisivo", "at": "20.md",
      "what": "Giancarlo Buffoni annuncia l'«emergenza sanitaria»: il Matevirus, e il paziente zero è un argentino.",
@@ -123,7 +180,7 @@
   "edges": [
     {"icon": "⬅", "name": "Firenze", "x": 30, "y": 470, "at": "04.md",
      "text": "Alessio e Laura partono per Firenze all'alba — «Ci vediamo tra un paio di giorni» — e lasciano Roberto solo a Venezia."},
-    {"icon": "⬇", "name": "Roma", "x": 120, "y": 760, "at": "30.md",
-     "text": "La Duchessa, la madre di Natalia, guarda verso sud: la radice del potere di Nicolò e della Loggia è a Roma. Roberto e Natalia dovranno andarci. «Roma la conosco come le mie tasche», dice Alessio, un po' troppo in fretta."}
+    {"icon": "⬇", "name": "Roma", "x": 120, "y": 760, "at": "61.md",
+     "text": "Un foglio macchiato d'acqua, un sigillo nero e due parole in latino: *Consortium Umbrarum*. «La Loggia era soltanto un ramo», dice la Duchessa. «L'albero è a Roma.» «Roma la conosco come le mie tasche», dice Alessio, un po' troppo in fretta."}
   ]
 }

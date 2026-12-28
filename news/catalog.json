@@ -409,17 +409,17 @@
   {
    "slug": "venezia-rivoluzione",
    "lang": "it",
-   "date": "2026-10-30",
-   "order": 30,
+   "date": "2026-12-28",
+   "order": 60,
    "section": "Venezia",
-   "title": "La rivolta popolare libera Venezia: Alessio acclamato sindaco",
-   "deck": "Arrestato il Provveditore della Loggia mentre fuggiva con lingotti d'oro. Nicolò Dandolo si è consegnato.",
+   "title": "Venezia ha di nuovo il suo sindaco: finisce la notte della Loggia, di Zancan e del falso principe",
+   "deck": "Luigi Rossini torna in ufficio. Pietro d'Aurelia sarà processato, il commissario Marcello Zancan è in fuga.",
    "novels": [
     "maschera-di-venezia"
    ],
    "ch": [
     28,
-    30
+    60
    ]
   },
   {
