@@ -12431,12 +12431,175 @@
         },
         {
           "file": "29.md",
-          "title": "L'Assalto e la Purificazione",
+          "title": "Il Duello per la Maschera",
           "img": true
         },
         {
           "file": "30.md",
-          "title": "La Chiamata di Roma"
+          "title": "Lo Sparo dal Cielo",
+          "img": true
+        },
+        {
+          "file": "31.md",
+          "title": "Lacrime Color Miele",
+          "img": true
+        },
+        {
+          "file": "32.md",
+          "title": "Il Prezzo del Potere",
+          "img": true
+        },
+        {
+          "file": "33.md",
+          "title": "Sott'Acqua",
+          "img": true
+        },
+        {
+          "file": "34.md",
+          "title": "Il Sottomarino",
+          "img": true
+        },
+        {
+          "file": "35.md",
+          "title": "La Rivolta dell'Acqua",
+          "img": true
+        },
+        {
+          "file": "36.md",
+          "title": "La Venezia Sommersa",
+          "img": true
+        },
+        {
+          "file": "37.md",
+          "title": "Un Incontro Inatteso",
+          "img": true
+        },
+        {
+          "file": "38.md",
+          "title": "Il Principe di Venezia",
+          "img": true
+        },
+        {
+          "file": "39.md",
+          "title": "Tra l'Amore e il Destino",
+          "img": true
+        },
+        {
+          "file": "40.md",
+          "title": "Il Diluvio",
+          "img": true
+        },
+        {
+          "file": "41.md",
+          "title": "Salto nel Vuoto",
+          "img": true
+        },
+        {
+          "file": "42.md",
+          "title": "Cinque Carte per Venezia",
+          "label": "Supplemento",
+          "img": true
+        },
+        {
+          "file": "43.md",
+          "title": "Il Sussurro dell'Acqua",
+          "img": true
+        },
+        {
+          "file": "44.md",
+          "title": "L'Isola tra la Luce e l'Acqua",
+          "img": true
+        },
+        {
+          "file": "45.md",
+          "title": "Il Due di Spade sul Ponte dei Sospiri",
+          "img": true
+        },
+        {
+          "file": "46.md",
+          "title": "L'Asso di Bastoni",
+          "img": true
+        },
+        {
+          "file": "47.md",
+          "title": "In Diretta",
+          "img": true
+        },
+        {
+          "file": "48.md",
+          "title": "Le Maschere della Quarantena",
+          "img": true
+        },
+        {
+          "file": "49.md",
+          "title": "Pizza, Maschere e un Campanile",
+          "img": true
+        },
+        {
+          "file": "50.md",
+          "title": "La Scelta",
+          "img": true
+        },
+        {
+          "file": "51.md",
+          "title": "Luci sull'Arsenale",
+          "img": true
+        },
+        {
+          "file": "52.md",
+          "title": "L'Asso di Coppe",
+          "img": true
+        },
+        {
+          "file": "53.md",
+          "title": "La Rinascita di Venezia",
+          "img": true
+        },
+        {
+          "file": "54.md",
+          "title": "Il Diritto delle Due Spade",
+          "img": true
+        },
+        {
+          "file": "55.md",
+          "title": "Sangue sulla Maschera",
+          "img": true
+        },
+        {
+          "file": "56.md",
+          "title": "Il Piano di Arlecchino",
+          "img": true
+        },
+        {
+          "file": "57.md",
+          "title": "Caro Genero",
+          "img": true
+        },
+        {
+          "file": "58.md",
+          "title": "Il Volo dell'Angelo",
+          "img": true
+        },
+        {
+          "file": "59.md",
+          "title": "Il Rischio dell'Amore",
+          "img": true
+        },
+        {
+          "file": "60.md",
+          "title": "La Giacca di Mendoza",
+          "img": true
+        },
+        {
+          "file": "61.md",
+          "title": "Una Sola Famiglia",
+          "img": true
+        },
+        {
+          "file": "62.md",
+          "title": "Roma",
+          "label": "Epilogo",
+          "img": true
         }
       ],
       "cover": "novels/maschera-di-venezia/cover.jpg",
