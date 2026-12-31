@@ -11977,6 +11977,11 @@
     },
     {
       "slug": "il-treno-fantasma",
+      "glossLangs": [
+        "RU",
+        "ES",
+        "EN"
+      ],
       "lang": "it",
       "title": "Il treno fantasma",
       "description": "Marco è un detective triste: cerca il treno fantasma che porta via le persone, e con lui la sua ragazza Alice. Romanzo per chi studia l'italiano, con vocabolario, grammatica ed esercizi.",
