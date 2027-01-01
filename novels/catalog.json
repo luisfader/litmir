@@ -1,6 +1,107 @@
 {
   "novels": [
     {
+      "slug": "zimnyaya-lyubov",
+      "lang": "ru",
+      "title": "Зимняя любовь",
+      "author": "Роберт Фадер",
+      "genre": "Фэнтези · Романтическая комедия · Приключения",
+      "year": 2027,
+      "rating": "12+",
+      "description": "У Мурата важное задание: охранять принцессу Нидию. Вот только Нидии телохранитель не нужен, зато у неё есть тысяча идей, как от него сбежать. Солёный чай, опасный лес и одна большая неожиданность — и оба узнают, что смелость и любовь могут изменить всё.",
+      "cover": "novels/zimnyaya-lyubov/cover.webp",
+      "translations": {
+        "it": "amore-d-inverno"
+      },
+      "chapters": [
+        {
+          "file": "01.md",
+          "title": "Простое задание",
+          "img": true
+        },
+        {
+          "file": "02.md",
+          "title": "Распорядок принцессы",
+          "img": true
+        },
+        {
+          "file": "03.md",
+          "title": "Очень холодное купание",
+          "img": true
+        },
+        {
+          "file": "04.md",
+          "title": "Ледяные кабаны",
+          "img": true
+        },
+        {
+          "file": "05.md",
+          "title": "Зимний цветок",
+          "img": true
+        },
+        {
+          "file": "06.md",
+          "title": "Две чашки и одно обещание",
+          "img": true
+        },
+        {
+          "file": "07.md",
+          "title": "Танец без правил",
+          "img": true
+        },
+        {
+          "file": "08.md",
+          "title": "Приказ короля",
+          "img": true
+        },
+        {
+          "file": "09.md",
+          "title": "Улыбка Джеймса",
+          "img": true
+        },
+        {
+          "file": "10.md",
+          "title": "Ночной звонок",
+          "img": true
+        },
+        {
+          "file": "11.md",
+          "title": "Голодный дракон",
+          "img": true
+        },
+        {
+          "file": "12.md",
+          "title": "Кровь Севера",
+          "img": true
+        },
+        {
+          "file": "13.md",
+          "title": "Песня в темнице",
+          "img": true
+        },
+        {
+          "file": "14.md",
+          "title": "Падение",
+          "img": true
+        },
+        {
+          "file": "15.md",
+          "title": "Белый медведь",
+          "img": true
+        },
+        {
+          "file": "16.md",
+          "title": "Тайна короля",
+          "img": true
+        },
+        {
+          "file": "17.md",
+          "title": "Весна подождёт",
+          "img": true
+        }
+      ]
+    },
+    {
       "slug": "amore-d-inverno",
       "lang": "it",
       "title": "Amore d'inverno",
@@ -97,7 +198,10 @@
           "title": "La primavera può aspettare",
           "img": true
         }
-      ]
+      ],
+      "translations": {
+        "ru": "zimnyaya-lyubov"
+      }
     },
     {
       "slug": "venecianskaya-maska-pesn-siren",

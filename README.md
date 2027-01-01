@@ -256,6 +256,8 @@ Añadir `"adult": true` a la novela en `catalog.json`: aparece la marca 18+ y se
 
 ## Traducciones
 
+*Зимняя любовь* (RU, 12+, `zimnyaya-lyubov`, 17 capítulos): traducción de *Amore d'inverno* (IT), narrada en pasado. El dragón Brina se llama Иней. Usa las ilustraciones de `novels/amore-d-inverno/img/`: no borrarlas ni moverlas.
+
 Si una novela existe en otro idioma, añadir `"translations": {"es": "slug-de-la-version-espanola"}`.
 
 ## Sin registro
