@@ -19,7 +19,8 @@
         },
         {
           "file": "02.md",
-          "title": "Il programma della principessa"
+          "title": "Il programma della principessa",
+          "img": true
         },
         {
           "file": "03.md",
@@ -28,15 +29,18 @@
         },
         {
           "file": "04.md",
-          "title": "I cinghiali di ghiaccio"
+          "title": "I cinghiali di ghiaccio",
+          "img": true
         },
         {
           "file": "05.md",
-          "title": "Il fiore dell'inverno"
+          "title": "Il fiore dell'inverno",
+          "img": true
         },
         {
           "file": "06.md",
-          "title": "Due tazze e una promessa"
+          "title": "Due tazze e una promessa",
+          "img": true
         },
         {
           "file": "07.md",
@@ -45,39 +49,48 @@
         },
         {
           "file": "08.md",
-          "title": "Un ordine del re"
+          "title": "Un ordine del re",
+          "img": true
         },
         {
           "file": "09.md",
-          "title": "Il sorriso di James"
+          "title": "Il sorriso di James",
+          "img": true
         },
         {
           "file": "10.md",
-          "title": "Una telefonata nella notte"
+          "title": "Una telefonata nella notte",
+          "img": true
         },
         {
           "file": "11.md",
-          "title": "Il drago affamato"
+          "title": "Il drago affamato",
+          "img": true
         },
         {
           "file": "12.md",
-          "title": "Il sangue del Nord"
+          "title": "Il sangue del Nord",
+          "img": true
         },
         {
           "file": "13.md",
-          "title": "La canzone nella prigione"
+          "title": "La canzone nella prigione",
+          "img": true
         },
         {
           "file": "14.md",
-          "title": "La caduta"
+          "title": "La caduta",
+          "img": true
         },
         {
           "file": "15.md",
-          "title": "L'orso bianco"
+          "title": "L'orso bianco",
+          "img": true
         },
         {
           "file": "16.md",
-          "title": "Il segreto del re"
+          "title": "Il segreto del re",
+          "img": true
         },
         {
           "file": "17.md",
