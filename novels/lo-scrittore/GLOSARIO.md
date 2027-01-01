@@ -24,6 +24,7 @@ Vocabulario de las 14 capítulos, ordenado alfabéticamente. Italiano → españ
 
 - **caccia** — caza
 - **caminetto** — chimenea
+- **calamaio** — tintero
 - **camminare** — caminar
 - **candela** — vela
 - **cantare** — cantar
