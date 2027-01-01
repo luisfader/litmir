@@ -84,6 +84,11 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-family:var(--san
 .mag-body p{margin:0;color:var(--muted);line-height:1.5}
 .mag-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:10px}
 .mag-btn{font-family:var(--sans);font-size:14px;font-weight:600;text-decoration:none;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;border:1px solid var(--accent)}
+.mag-card .reviews{grid-column:1/-1;min-width:0;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.mag-card .reviews h2{grid-column:1/-1;margin:0}
+.mag-card .review{margin:0;padding:16px 18px;box-shadow:none}
+.mag-card .review p,.mag-card .review blockquote{font-size:15px}
+.mag-card .review p{color:var(--ink)}
 .mag-btn.ghost{background:transparent;color:var(--accent)}
 .pod-card .mag-cover img{aspect-ratio:2/3}
 .pod-audio{width:100%;margin-top:8px}
@@ -2528,6 +2533,62 @@ const MAGAZINES = {
     {file: "magazine/al-chiaro-di-luna-2026-11.pdf", cover: "magazine/covers/al-chiaro-di-luna-2026-11.jpg", name: "Al chiaro di luna", issue: "Novembre 2026", pages: 20, desc: "La prima rivista dei romanzi italiani: intervista a Roberto Fader, Chiara della «Città triste», Sinea, la moda giudicata da Alessio."}
   ]}
 };
+/* Отзывы на журналы: ключ — имя PDF без .pdf; поля те же, что у n.reviews в catalog.json (см. REV_T). */
+const MAG_REVIEWS = {
+  "volny-lyubvi-2027-01": [
+    {"author": "Мурат", "avatar": "🐻‍❄️", "from": "zimnyaya-lyubov", "date": "январь 2027", "text": "Порядок хороший: содержание, номера страниц, рецепты в граммах.\n«Пять минут спустя Нидия показывает ему далёкую башню на горе, он оборачивается посмотреть, и принцессы уже нет.»\nПодтверждаю. С тех пор на башни не оборачиваюсь. Чай на две чашки заварил по инструкции, без соли. Жалобу Нидии на премию подписал как свидетель."},
+    {"author": "Марк", "avatar": "marcos", "from": "prizrachnyj-poezd", "date": "январь 2027", "text": "Про ключ под кактусом теперь знают все читатели журнала. Спасибо, братишка.\n«Колет всех одинаково, что редкость и для растений, и для охраны.»\nКактус получил «Растение года», так что прятать ключ в другое место как-то неудобно. А позицию из загадки узнал сразу: ферзя в ней отдал я."}
+  ],
+  "volny-lyubvi-2026-12": [
+    {"author": "Ната", "avatar": "nata", "from": "serdce-drakona", "date": "январь 2027", "text": "После интервью дракончик два дня просил называть его «наш собеседник».\n«Большие имена нужны тем, кому нечем больше похвастаться.»\nЗа эту фразу я простила ему даже рассказ про кухню. А про овощное рагу мы ещё поговорим. Отдельное спасибо за шоколад с чуррос: соседи прилетели на запах."},
+    {"author": "Алисия", "avatar": "alicia", "from": "znak", "date": "январь 2027", "text": "Журнал напомнил всему городу, что над моими «Четырьмя Водолеями» смеялся целый зал. Ничего, я привыкла. Загадка про знак без места мне понравилась: улики честные, а небо всё равно хитрее.\n«Все мои злодеи — вежливые люди.»\nРейтинг Василия прочитала на ночь. Теперь настораживаюсь, когда мне придерживают дверь."}
+  ],
+  "volny-lyubvi-2026-11-2": [
+    {"author": "Мариса", "avatar": "marisa", "from": "volny-lyubvi-gorod-bez-ulybok", "date": "январь 2027", "text": "Наш балкон описали точно: Лаура на складном стуле, я на перевёрнутом ящике.\n«Две женщины на двух балконах, остывший мате и спящий кот.»\nЗдесь я немного растрогалась. Пончик номер тоже одобрил: лёг на интервью с лисом и не вставал до вечера."},
+    {"author": "Луис", "avatar": "luis", "from": "dikij-chas", "date": "январь 2027", "text": "Рейтинг Наташи объективный, глубокий и очень обидный до последней строчки.\n«“Вне конкурса” — это философская категория.»\nЯ так сказал, и я на этом стою. Разбор «Предчувствия» прочитал два раза: о саге на двести глав коротко и по делу. Мотоцикла у меня всё ещё нет."}
+  ],
+  "volny-lyubvi-2026-11-1": [
+    {"author": "Наташа", "avatar": "natasha", "from": "dikij-chas", "date": "январь 2027", "text": "Луис поставил меня на первое место и тут же заверил всех, что это не конфликт интересов.\n«Она злится — и это красиво. Она смеётся — и это опасно.»\nХорошо написано, признаю. Потом я дочитала список и нашла в нём трёх Наталий. Разговор был долгий. Интервью с автором зато прекрасное, его я вырезала и сохранила."},
+    {"author": "Наталья, врач", "avatar": "natalia-rezonans", "from": "rezonans-lyubvi", "date": "январь 2027", "text": "Мои сырники на первом месте, выше асадо и миланесы. Справедливость существует.\n«Она любит Луиса, но хочет быть любимой именно как Наталья.»\nЛучше обо мне никто не говорил. Шпаргалку «Все Натальи» держу под рукой: нас на сайте столько, что я сама иногда сбиваюсь."}
+  ],
+  "literatura-pered-snom-2026-11": [
+    {"author": "Кьяра", "avatar": "chiara", "from": "grustnyj-gorod", "date": "январь 2027", "text": "«А песня — это когда ты стоишь без щита и всё равно открываешь рот.»\nНаташа сказала это обо мне, и я сидела с журналом, как будто мне спели. Девять страниц, ровно на один вечер. Постановление № 18 мы с Франко повесили на холодильник и соблюдаем все пять пунктов."},
+    {"author": "Наталья Фадер", "avatar": "natalia-fader", "from": "tajna-semi-fader", "date": "январь 2027", "text": "Медовуха изобретена в России. Приятно, что теперь это напечатано.\n«Я знаю, когда спор проигран заранее.»\nКарл сказал так при журналистке, назад уже не заберёт. Про корону Вендимии рассудили честно, обе стороны. А вот три с половиной звезды нашему роману я запомнила."}
+  ],
+  "aquella-vez-2026-12": [
+    {"author": "Jana", "avatar": "jana-reina", "from": "la-reina-de-la-vendimia", "date": "enero de 2027", "text": "Salí tercera y en la revista me citan igual que a una reina.\n«Ganaste porque hiciste lo que había que hacer. Sin que nadie te mirara»\nSe lo dije a Estela y lo repetiría. Del resto me quedo con la Nochebuena a treinta y cuatro grados: la leí con dos pulóveres puestos, en Praga, y por un rato hizo calor."},
+    {"author": "Sergio Fader", "avatar": "sergio-fader", "from": "el-misterio-de-los-fader", "date": "enero de 2027", "text": "El asado es de Heinrich y los chistes malos son míos. Está impreso, así que ya no se discute.\n«Prendé el fuego temprano y esperá las brasas»\nLa receta está muy bien. Lo único: donde dice «para 8 a 10 personas», si vienen los Fader, hagan el doble. El zorro leyó su entrevista tres veces y ahora pide que le digamos «señor»."}
+  ],
+  "aquella-vez-2026-11-2": [
+    {"author": "Marcos", "avatar": "marcos", "from": "el-tren-fantasma", "date": "enero de 2027", "text": "Puse una sola condición.\n«No me pregunten por la piscina»\nMe preguntaron por la piscina. Fuera de eso, el ranking de los vagones es riguroso y volvería a firmarlo. Como detective, recomiendo la página de los Thorne: un apellido, cuatro novelas y ninguna coartada."},
+    {"author": "Julieta", "avatar": "julieta", "from": "anomalia", "date": "enero de 2027", "text": "El mapa avisa que no está a escala y que no sirve para manejar. Lo usé para manejar. Llegué tarde, pero qué lindo.\n«No terminó bien para las medialunas.»\nEs el mejor resumen de Puente del Inca que leí. Hice el test de las heroínas de Mendoza y me salió Jana. Voy a pedir una revisión."}
+  ],
+  "al-chiaro-di-luna-2026-12": [
+    {"author": "Marcella", "avatar": "marcella", "from": "l-incubo-di-marcella", "date": "gennaio 2027", "text": "Un'intervista alla Contessa e la ricetta dei miei spaghetti nello stesso numero. Perdono la prima solo grazie alla seconda.\n«Il mio Gelato Eterno non si scioglie mai. Mai!»\nAppunto, Contessa: è una pietra. La ricetta invece è giusta, acqua salata come il mare e basilico alla fine. Il resto del numero è pieno di neve e di gente innamorata, perfetto sotto una coperta."},
+    {"author": "Pietro", "avatar": "pietro", "from": "la-macchina-dei-sogni", "date": "gennaio 2027", "text": "A chi viene a Bologna la rivista consiglia di portare «un ombrello intero». Messaggio ricevuto.\n«Irina pensa, Pietro sogna.»\nDue parole a testa e c'è tutto. Ho rifatto i tortellini seguendo la pagina di cucina: tre ore di brodo, farina dappertutto, Freud offeso come sempre."}
+  ],
+  "al-chiaro-di-luna-2026-11": [
+    {"author": "Franco", "avatar": "franco", "from": "la-citta-triste", "date": "gennaio 2027", "text": "Il ritratto di Chiara è bellissimo.\n«non sorride per ingenuità, sorride per scelta»\nIo ci ho messo un romanzo intero per capirlo, loro una riga. Poi arrivo alla pagina di lingua, cerco la parola «goffo» e l'esempio sono io. Giusto così. Chiara ha riso per dieci minuti."},
+    {"author": "Lucia", "avatar": "lucia", "from": "ti-amo-in-silenzio", "date": "gennaio 2027", "text": "Un ladro che giudica i vestiti, e a me dà otto.\n«Una composizione perfetta in tre colori.»\nSe è perfetta, Alessio, dove sono gli altri due punti? Rivista elegante, con una mappa di Sinea che mi ha fatto venire voglia di accendere la moto. L'intervista all'autore è la parte più sincera."}
+  ],
+  "luomo-oggi-2026-12": [
+    {"author": "Vasily", "avatar": "vasily", "from": "chi-ha-visto-sasha", "date": "gennaio 2027", "text": "Ho comprato un orologio in un'area di servizio. Adesso è in un saggio di filosofia, accanto a Marcel Mauss.\n«Perché così sai sempre quando sono le nove.»\nNon pensavo di aver detto una cosa profonda. Anche «Il male in grigio» è preciso: uomini educati, puntuali, senza volto. Li conosco. Ho riletto tutto con la porta chiusa."},
+    {"author": "Marisa", "avatar": "marisa", "from": "onde-d-amore-3", "date": "gennaio 2027", "text": "Io vendo vacanze, la filosofia di solito la lascio agli altri. Volevo leggere solo la pagina su ANIMA.\n«E abbiamo smesso di parlarci.»\nHo chiuso la rivista e ho telefonato a tre persone. Una era mia madre. Se una rivista ti fa fare questo, vale più di un contratto."}
+  ],
+  "luomo-oggi-2026-11": [
+    {"author": "Robert", "avatar": "robert", "from": "presentimento", "date": "gennaio 2027", "text": "Hanno preso la domanda che mi tiene sveglio e l'hanno stampata.\n«si può proteggere un ideale tradendolo?»\nNon danno una risposta, e li ringrazio: nemmeno io ce l'ho. Le sei domande finali le abbiamo discusse alla Nostra Utopia, tutti insieme. Alla quarta è calato il silenzio."},
+    {"author": "Fabrizio Orsini", "avatar": "orsini", "from": "ti-amo-in-silenzio", "date": "gennaio 2027", "text": "«Ventinove anni per una frase.»\nDetto così sembra che io sia lento. Lo sono. Il saggio sul silenzio mi ha capito meglio di molte interviste, forse perché non mi ha chiesto niente. Da leggere piano, un saggio per caffè."}
+  ],
+  "mistero-letterario-2026-12": [
+    {"author": "Natalia di Verdegrado", "avatar": "natalia-verdegrad", "from": "onde-d-amore", "date": "gennaio 2027", "text": "Scopro da una rivista che la mia volpe rilascia interviste in cambio di cornetti.\n«Certe cose si rovinano, se le spieghi.»\nFino a qui ridevo. Poi ho riletto la frase piano, due volte. Gli struffoli li abbiamo fatti davvero. Il miele, ufficialmente, è finito di nuovo."},
+    {"author": "Antonio", "avatar": "antonio", "from": "antonio-e-il-segreto-di-roma", "date": "gennaio 2027", "text": "Settimo posto tra le coppie più belle! Io e Larissa abbiamo festeggiato con una margherita.\n«Il primo appuntamento più impegnativo della storia.»\nMarisa esagera, ma di poco. La parte migliore è l'inchiesta su Napoli, con la mappa del sottosuolo: io i musei li evito, ma lì sotto ci andrei domani."}
+  ],
+  "mistero-letterario-2026-11": [
+    {"author": "Nonna Assunta", "avatar": "🍝", "from": "la-roma-sotterranea", "date": "gennaio 2027", "text": "«carbonara (senza panna)»\nFinalmente qualcuno che lo mette per iscritto. Lo schiaffetto a Roberto è tutto vero, e se lo chiede un'altra volta ne prende due. La rivista è fatta bene, ma tutti quei misteri a stomaco vuoto non si leggono: prima si mangia."},
+    {"author": "Maria, capitana delle Aquile", "avatar": "maria-aquile", "from": "la-squadra-invincibile", "date": "gennaio 2027", "text": "Fabio che ammette in pubblico che eravamo più brave: ho controllato due volte che fosse proprio lui.\n«se una ragazza ti fa gol, non cercare scuse»\nRitagliato e appeso nello spogliatoio. Poi mi sono persa nelle città sotto le città, e al cruciverba mi manca ancora una parola."}
+  ]
+};
+const magReviews = m => MAG_REVIEWS[m.file.replace(/^.*\/|\.pdf.*$/g, "")] || [];
 function magazinePage(){
   const M = MAGAZINES[lang];
   if (!M) { location.hash = "#/"; return; }
@@ -2549,6 +2610,7 @@ function magazinePage(){
         ${m.desc ? `<p>${esc(m.desc)}</p>` : ""}
         <div class="mag-btns"><a class="mag-btn" href="${esc(m.file)}" target="_blank" rel="noopener">${esc(M.open)}</a><a class="mag-btn ghost" href="${esc(m.file)}" download>⬇ ${esc(M.dl)}</a></div>
       </div>
+      ${reviewsHTML({lang, reviews: magReviews(m)}, "")}
     </article>`).join("")}</div></section>`;
   toTop();
 }
@@ -3083,7 +3145,7 @@ function revCount(n){ const k = (n.reviews || []).length, T = revT(n.lang);
   if (n.lang === "cs" || n.lang === "pl") return k + " " + (k === 1 ? T[1] : k >= 2 && k <= 4 ? T[2] : T[3]);
   if (["ru","sr","isv"].includes(n.lang)) { const a = k % 10, b = k % 100; return k + " " + (a === 1 && b !== 11 ? T[1] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? T[2] : T[3]); }
   return k + " " + (k === 1 ? T[1] : T[2]); }
-function reviewsHTML(n){
+function reviewsHTML(n, id = "reviews"){
   const R = (n.reviews || []).filter(r => r && r.text); if (!R.length) return "";
   const para = line => /^\s*[«"“„].+[»"”“]\s*$/.test(line) ? `<blockquote>${esc(line.trim())}</blockquote>` : `<p>${esc(line.trim())}</p>`;
   const from = r => { const o = r.from && catalog.novels.find(x => x.slug === r.from); return o ? `<a href="${novelHref(o.lang, o.slug)}">${esc(o.title)}</a>` : ""; };
@@ -3091,7 +3153,7 @@ function reviewsHTML(n){
     return /^[a-z][a-z0-9-]+$/.test(a) ? `<img class="review-av" src="characters/avatars/${a}.jpg" alt="" width="52" height="52" loading="lazy">` : `<span class="review-av" aria-hidden="true">${esc(a)}</span>`; };
   const by = r => { const sub = [from(r), r.date ? esc(r.date) : ""].filter(Boolean).join(" · ");
     return r.author || sub ? `<div class="review-by">${avatar(r)}<div>${r.author ? `<b>${esc(r.author)}</b>` : ""}${sub}</div></div>` : ""; };
-  return `<section class="reviews" id="reviews"><h2>${esc(revT(n.lang)[0])}</h2>${R.map(r => `<article class="review">
+  return `<section class="reviews"${id ? ` id="${id}"` : ""}><h2>${esc(revT(n.lang)[0])}</h2>${R.map(r => `<article class="review">
     ${by(r)}${r.text.split(/\n+/).filter(x => x.trim()).map(para).join("")}</article>`).join("")}</section>`;
 }
 function sagaHTML(n){
