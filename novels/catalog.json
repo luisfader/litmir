@@ -1,6 +1,92 @@
 {
   "novels": [
     {
+      "slug": "amore-d-inverno",
+      "lang": "it",
+      "title": "Amore d'inverno",
+      "author": "Roberto Fader",
+      "genre": "Fantasy · Commedia romantica · Avventura",
+      "year": 2027,
+      "rating": "12+",
+      "description": "Murat ha una missione: proteggere la principessa Nidia. Ma Nidia non vuole una guardia e ha mille idee per scappare. Tra un tè salato, un bosco pericoloso e una grande sorpresa, i due scoprono che il coraggio e l'amore possono cambiare tutto. Romanzo in italiano per lettori di livello A2.",
+      "cover": "novels/amore-d-inverno/cover.webp",
+      "study": true,
+      "chapters": [
+        {
+          "file": "01.md",
+          "title": "Una missione facile",
+          "img": true
+        },
+        {
+          "file": "02.md",
+          "title": "Il programma della principessa"
+        },
+        {
+          "file": "03.md",
+          "title": "Un bagno molto freddo",
+          "img": true
+        },
+        {
+          "file": "04.md",
+          "title": "I cinghiali di ghiaccio"
+        },
+        {
+          "file": "05.md",
+          "title": "Il fiore dell'inverno"
+        },
+        {
+          "file": "06.md",
+          "title": "Due tazze e una promessa"
+        },
+        {
+          "file": "07.md",
+          "title": "Un ballo senza regole",
+          "img": true
+        },
+        {
+          "file": "08.md",
+          "title": "Un ordine del re"
+        },
+        {
+          "file": "09.md",
+          "title": "Il sorriso di James"
+        },
+        {
+          "file": "10.md",
+          "title": "Una telefonata nella notte"
+        },
+        {
+          "file": "11.md",
+          "title": "Il drago affamato"
+        },
+        {
+          "file": "12.md",
+          "title": "Il sangue del Nord"
+        },
+        {
+          "file": "13.md",
+          "title": "La canzone nella prigione"
+        },
+        {
+          "file": "14.md",
+          "title": "La caduta"
+        },
+        {
+          "file": "15.md",
+          "title": "L'orso bianco"
+        },
+        {
+          "file": "16.md",
+          "title": "Il segreto del re"
+        },
+        {
+          "file": "17.md",
+          "title": "La primavera può aspettare",
+          "img": true
+        }
+      ]
+    },
+    {
       "slug": "venecianskaya-maska-pesn-siren",
       "lang": "ru",
       "title": "Венецианская маска: Песнь сирен",
