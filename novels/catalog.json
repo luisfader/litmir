@@ -2,6 +2,29 @@
   "novels": [
     {
       "slug": "zimnyaya-lyubov",
+      "reviews": [
+        {
+          "text": "Мурат составил расписание для принцессы и забыл спросить её, как она хочет жить. Нидия ответила ему солёным чаем. Я смеялась, пока они не поняли, что забота друг о друге не отменяет свободы. Особенно хороша сцена с двумя чашками чая: столько нежности и ни одного громкого обещания.",
+          "author": "Наташа",
+          "avatar": "natasha",
+          "from": "dikij-chas",
+          "date": "январь 2027"
+        },
+        {
+          "text": "Больше всего мне понравился танец во дворце. Мурат наконец перестал смотреть на часы. Иногда человеку, который привык всё контролировать, достаточно протянуть руку и довериться тому, кто рядом. Очень светлая зимняя сказка.",
+          "author": "Наталья, венецианка",
+          "avatar": "natalia-venice",
+          "from": "venecianskaya-maska",
+          "date": "январь 2027"
+        },
+        {
+          "text": "Дракон за печенье — разумный союзник. А вот ледяных кабанов я бы обходил стороной. У автора получилась добрая сказка, где смешное и страшное не мешают друг другу. Прочитал бы ещё одну историю из Вальневе, желательно с запасом печенья.",
+          "author": "Лис",
+          "avatar": "lis",
+          "from": "volny-lyubvi",
+          "date": "январь 2027"
+        }
+      ],
       "lang": "ru",
       "title": "Зимняя любовь",
       "author": "Роберт Фадер",
@@ -103,6 +126,29 @@
     },
     {
       "slug": "amore-d-inverno",
+      "reviews": [
+        {
+          "text": "Quando Murat ha smesso di guardare l'orologio durante il ballo, ho sorriso. Nidia non ha bisogno di qualcuno che decida per lei, ma di qualcuno che impari ad ascoltarla. Le due tazze di tè raccontano il loro amore meglio di tante dichiarazioni. Una fiaba dolce e piena di vita.",
+          "author": "Natalia, la veneziana",
+          "avatar": "natalia-venice",
+          "from": "maschera-di-venezia",
+          "date": "gennaio 2027"
+        },
+        {
+          "text": "Una missione, un programma perfetto e una principessa che non ha nessuna intenzione di rispettarlo. Capisco Murat, soprattutto quando deve ballare. L'avventura comincia con piccoli scherzi e diventa una storia di coraggio e fiducia. I dialoghi sono brevi e naturali: una lettura piacevole anche per chi sta imparando l'italiano.",
+          "author": "Roberto",
+          "avatar": "roberto-venezia",
+          "from": "maschera-di-venezia",
+          "date": "gennaio 2027"
+        },
+        {
+          "text": "Ho approvato Brina dal momento in cui sono comparsi i biscotti. Finalmente un drago con gusti sensati! Sotto la neve di Valneve c'è una storia più seria di quanto sembri: volersi bene significa anche saper chiedere aiuto. E adesso, per favore, qualcosa da mangiare.",
+          "author": "La Volpe",
+          "avatar": "lis",
+          "from": "onde-d-amore",
+          "date": "gennaio 2027"
+        }
+      ],
       "lang": "it",
       "title": "Amore d'inverno",
       "author": "Roberto Fader",
@@ -12941,6 +12987,29 @@
     },
     {
       "slug": "maschera-di-venezia-alternativa",
+      "reviews": [
+        {
+          "text": "Il momento in cui le acque rivelano la Venezia sommersa è l'immagine che mi resta di questo finale. La città non è soltanto il luogo della battaglia: finalmente mostra ciò che per secoli era rimasto nascosto. Due capitoli molto rapidi; avrei voluto qualche pagina in più per respirare dopo la rivolta.",
+          "author": "Fabrizio Orsini",
+          "avatar": "orsini",
+          "from": "ti-amo-in-silenzio",
+          "date": "gennaio 2027"
+        },
+        {
+          "text": "Mi è piaciuto che la liberazione della città non dipenda soltanto dalla Maschera: senza Laura, Natalia e Alessio la storia sarebbe ben diversa. Il passaggio dalla tensione delle segrete alla tenerezza del secondo capitolo funziona bene. E la conversazione sulla provenienza di Alessio vale da sola il viaggio verso Roma.",
+          "author": "Carla Sabatini",
+          "avatar": "carla-sabatini",
+          "from": "lo-scrittore",
+          "date": "gennaio 2027"
+        },
+        {
+          "text": "A me 'sta Venezia tutta illuminata è piaciuta assai. Ma quando Alessio s'è messo a parlà di Firenze ho cominciato a sospettà qualcosa. Un finale allegro, che lascia ancora strada da fa' a quei quattro. E a Roma, mi raccomando, nun se perdete!",
+          "author": "Nonna Assunta",
+          "avatar": "🍝",
+          "from": "la-roma-sotterranea",
+          "date": "gennaio 2027"
+        }
+      ],
       "lang": "it",
       "title": "Maschera di Venezia: Finale alternativo",
       "author": "Roberto Fader",
