@@ -254,6 +254,10 @@ Novelas en las que el lector elige el camino: `"gamebook": true` en `catalog.jso
 
 Añadir `"adult": true` a la novela en `catalog.json`: aparece la marca 18+ y se pide confirmación de edad antes de leer.
 
+## Ejercicios de «Amore d'inverno»
+
+Solo la edición italiana (`amore-d-inverno`) tiene material de estudio: dos apéndices, `18.md` (comprensión y vocabulario) y `19.md` (gramática y escritura), cada uno con su PDF para imprimir en `novels/amore-d-inverno/esercizi/`, con soluciones. Los PDF salen de los mismos `.md` con `python3 tools/esercizi_pdf.py <carpeta>` (las instrucciones están en el archivo): si se cambia un ejercicio, rehacerlos.
+
 ## Traducciones
 
 *Зимняя любовь* (RU, 12+, `zimnyaya-lyubov`, 17 capítulos): traducción de *Amore d'inverno* (IT), narrada en pasado. El dragón Brina se llama Иней. Usa las ilustraciones de `novels/amore-d-inverno/img/`: no borrarlas ni moverlas.
