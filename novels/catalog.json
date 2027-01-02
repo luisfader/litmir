@@ -9660,15 +9660,18 @@
       "chapters": [
         {
           "file": "01.md",
-          "title": "Una telefonata da Armonia"
+          "title": "Una telefonata da Armonia",
+          "img": true
         },
         {
           "file": "02.md",
-          "title": "Il treno per Armonia"
+          "title": "Il treno per Armonia",
+          "img": true
         },
         {
           "file": "03.md",
-          "title": "No, grazie"
+          "title": "No, grazie",
+          "img": true
         },
         {
           "file": "04.md",
@@ -9676,24 +9679,29 @@
         },
         {
           "file": "05.md",
-          "title": "Un giro in paese"
+          "title": "Un giro in paese",
+          "img": true
         },
         {
           "file": "06.md",
           "title": "Il sole resta a casa",
-          "ending": "tragic"
+          "ending": "tragic",
+          "img": true
         },
         {
           "file": "07.md",
-          "title": "Un milione di stelle"
+          "title": "Un milione di stelle",
+          "img": true
         },
         {
           "file": "08.md",
-          "title": "Le candele"
+          "title": "Le candele",
+          "img": true
         },
         {
           "file": "09.md",
-          "title": "La canzone in piazza"
+          "title": "La canzone in piazza",
+          "img": true
         },
         {
           "file": "10.md",
@@ -9701,20 +9709,24 @@
         },
         {
           "file": "11.md",
-          "title": "Il bar di Gino"
+          "title": "Il bar di Gino",
+          "img": true
         },
         {
           "file": "12.md",
-          "title": "Recinto"
+          "title": "Recinto",
+          "img": true
         },
         {
           "file": "13.md",
-          "title": "Il sindaco e l'uomo dei muri"
+          "title": "Il sindaco e l'uomo dei muri",
+          "img": true
         },
         {
           "file": "14.md",
           "title": "Mille commenti",
-          "ending": "tragic"
+          "ending": "tragic",
+          "img": true
         },
         {
           "file": "15.md",
@@ -9723,11 +9735,13 @@
         {
           "file": "16.md",
           "title": "I tecnici della città",
-          "ending": "neutral"
+          "ending": "neutral",
+          "img": true
         },
         {
           "file": "17.md",
-          "title": "Il quartiere del Cuore"
+          "title": "Il quartiere del Cuore",
+          "img": true
         },
         {
           "file": "18.md",
@@ -9736,15 +9750,18 @@
         {
           "file": "19.md",
           "title": "La festa dei bambini",
-          "ending": "neutral"
+          "ending": "neutral",
+          "img": true
         },
         {
           "file": "20.md",
-          "title": "Un gruppo per tutti"
+          "title": "Un gruppo per tutti",
+          "img": true
         },
         {
           "file": "21.md",
-          "title": "Il pane di Rosaria"
+          "title": "Il pane di Rosaria",
+          "img": true
         },
         {
           "file": "22.md",
@@ -9753,33 +9770,40 @@
         {
           "file": "23.md",
           "title": "Due voci",
-          "ending": "tragic"
+          "ending": "tragic",
+          "img": true
         },
         {
           "file": "24.md",
-          "title": "L'assemblea dei professori"
+          "title": "L'assemblea dei professori",
+          "img": true
         },
         {
           "file": "25.md",
-          "title": "Una cena con un ospite"
+          "title": "Una cena con un ospite",
+          "img": true
         },
         {
           "file": "26.md",
-          "title": "Il quartiere dei Sentimenti"
+          "title": "Il quartiere dei Sentimenti",
+          "img": true
         },
         {
           "file": "27.md",
           "title": "La commissione",
-          "ending": "neutral"
+          "ending": "neutral",
+          "img": true
         },
         {
           "file": "28.md",
-          "title": "Il quartiere delle Radici"
+          "title": "Il quartiere delle Radici",
+          "img": true
         },
         {
           "file": "29.md",
           "title": "Cinque piccoli paesi",
-          "ending": "tragic"
+          "ending": "tragic",
+          "img": true
         },
         {
           "file": "30.md",
@@ -9853,7 +9877,8 @@
         {
           "file": "46.md",
           "title": "Il ragazzo senza quartiere",
-          "ending": "good"
+          "ending": "good",
+          "img": true
         },
         {
           "file": "47.md",
@@ -9876,7 +9901,8 @@
         {
           "file": "51.md",
           "title": "Il suono del Diapason",
-          "ending": "good"
+          "ending": "good",
+          "img": true
         }
       ],
       "sections": [
