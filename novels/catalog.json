@@ -9850,25 +9850,30 @@
         },
         {
           "file": "40.md",
-          "title": "Il bambino senza colore"
+          "title": "Il bambino senza colore",
+          "img": true
         },
         {
           "file": "41.md",
-          "title": "La campana"
+          "title": "La campana",
+          "img": true
         },
         {
           "file": "42.md",
           "title": "La spina staccata",
-          "ending": "good"
+          "ending": "good",
+          "img": true
         },
         {
           "file": "43.md",
-          "title": "Il giardino del silenzio"
+          "title": "Il giardino del silenzio",
+          "img": true
         },
         {
           "file": "44.md",
           "title": "Le campane di Armonia",
-          "ending": "good"
+          "ending": "good",
+          "img": true
         },
         {
           "file": "45.md",
@@ -9887,7 +9892,8 @@
         },
         {
           "file": "48.md",
-          "title": "Sotto la quercia"
+          "title": "Sotto la quercia",
+          "img": true
         },
         {
           "file": "49.md",
@@ -9896,7 +9902,8 @@
         {
           "file": "50.md",
           "title": "Il discorso del sindaco",
-          "ending": "good"
+          "ending": "good",
+          "img": true
         },
         {
           "file": "51.md",
