@@ -11457,6 +11457,7 @@
     },
     {
       "slug": "venecianskaya-maska-alternativa",
+      "alternateEnding": true,
       "lang": "ru",
       "title": "Венецианская маска: Альтернативный финал",
       "author": "Роберт Фадер",
@@ -12997,6 +12998,7 @@
     },
     {
       "slug": "maschera-di-venezia-alternativa",
+      "alternateEnding": true,
       "reviews": [
         {
           "text": "Il momento in cui le acque rivelano la Venezia sommersa è l'immagine che mi resta di questo finale. La città non è soltanto il luogo della battaglia: finalmente mostra ciò che per secoli era rimasto nascosto. Due capitoli molto rapidi; avrei voluto qualche pagina in più per respirare dopo la rivolta.",

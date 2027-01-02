@@ -2181,7 +2181,7 @@ function renderChrome(){
 document.getElementById("langs").addEventListener("click", e => {
   const l = e.target.dataset && e.target.dataset.l; if (!l) return;
   setLang(l);
-  const home = location.hash.startsWith("#/magazine") && MAGAZINES[l] ? "#/magazine" : location.hash.startsWith("#/audionovelas") && AUDIOBOOKS[l] ? "#/audionovelas" : location.hash.startsWith("#/podcast") && PODCASTS[l] ? "#/podcast" : GAME_SECS.has(location.hash.replace(/^#\/?/, "").split("/")[0]) && hasGames(l) ? "#/juegos" : location.hash.startsWith("#/rasskazy") && SHORTS_T[l] ? "#/rasskazy" : location.hash.startsWith("#/blog") ? "#/blog" : location.hash.startsWith("#/news") && newsPaper(l) ? "#/news" : location.hash.startsWith("#/learn") && learnCat && learnCat.courses.some(c => c.lang === l) ? "#/learn" : "#/";
+  const home = location.hash.startsWith("#/magazine") && MAGAZINES[l] ? "#/magazine" : location.hash.startsWith("#/audionovelas") && AUDIOBOOKS[l] ? "#/audionovelas" : location.hash.startsWith("#/podcast") && PODCASTS[l] ? "#/podcast" : GAME_SECS.has(location.hash.replace(/^#\/?/, "").split("/")[0]) && hasGames(l) ? "#/juegos" : location.hash.startsWith("#/finales-alternativos") && alternateEndingsOf(l).length ? "#/finales-alternativos" : location.hash.startsWith("#/rasskazy") && SHORTS_T[l] ? "#/rasskazy" : location.hash.startsWith("#/blog") ? "#/blog" : location.hash.startsWith("#/news") && newsPaper(l) ? "#/news" : location.hash.startsWith("#/learn") && learnCat && learnCat.courses.some(c => c.lang === l) ? "#/learn" : "#/";
   if (location.hash && location.hash !== home) location.hash = home; else route();
 });
 
@@ -2376,7 +2376,7 @@ async function renderRec(){
   const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const md = String(today.getMonth()+1).padStart(2,"0") + "-" + String(today.getDate()).padStart(2,"0");
   const fromEaster = Math.round((today - easterOf(today.getFullYear())) / 864e5);
-  const ok = n => n && n.lang === lang && !n.hidden && !n.adult;
+  const ok = n => n && n.lang === lang && !n.hidden && !n.adult && !isAlternateEnding(n);
   const bySlug = s => catalog.novels.find(n => n.slug === s && ok(n));
   const pickOf = arr => arr.length ? arr[(today.getFullYear() + today.getDate()) % arr.length] : null;
   const ev = recCal.events || [];
@@ -2438,9 +2438,28 @@ function shortsBanner(){
     <div class="rec-k">✒ ${esc(shT("newSec"))}</div>
     <h3>${esc(shT("btn"))}</h3><p>${esc(shT("ann").replace("%s", n.title))}</p><span class="rec-go">${esc(shT("go"))} →</span></div></a></section>`;
 }
+/* Finales alternativos: sección común por idioma. Marcar alternateEnding en el catálogo;
+   los slugs históricos terminados en -alternativa se reconocen también. */
+const ALT_T = {"ru":"Альтернативные финалы","it":"Finali alternativi","es":"Finales alternativos","en":"Alternate endings","fr":"Fins alternatives","tr":"Alternatif sonlar","pt":"Finais alternativos","cs":"Alternativní konce","sr":"Алтернативни завршеци","eo":"Alternativaj finoj","isv":"Alternativne končiny","de":"Alternative Enden","pl":"Alternatywne zakończenia"};
+const isAlternateEnding = n => !!n && (n.alternateEnding === true || /-alternativa$/.test(n.slug));
+const alternateEndingsOf = l => catalog ? catalog.novels.filter(n => n.lang === l && !n.hidden && isAlternateEnding(n)) : [];
+const altTitle = l => ALT_T[l] || ALT_T.en;
+function alternateEndingsIndex(){
+  const list = alternateEndingsOf(lang);
+  if (!list.length) { location.hash = "#/"; return; }
+  document.title = altTitle(lang) + " — " + t("author");
+  app.innerHTML = `
+  <section class="hero wrap">
+    <h1>${esc(altTitle(lang))}</h1>
+    <div class="ornament">✦ ✦ ✦</div>
+  </section>
+  <section class="wrap"><div class="grid">${list.map(cardHTML).join("")}</div></section>`;
+  toTop();
+}
 function navItems(){
   const it = [["#/", "📚", st(0), ""], ["characters.html?lang=" + encodeURIComponent(lang), "✧", CHAR_LABELS[lang] || "Characters", "characters"]];
   if (shortsOf(lang).length) it.push(["#/rasskazy", "✒", shT("btn"), "rasskazy"]);
+  if (alternateEndingsOf(lang).length) it.push(["#/finales-alternativos", "↳", altTitle(lang), "finales-alternativos"]);
   it.push(["#/blog", "✎", bt("title"), "blog"]);
   if (newsPaper(lang)) it.push(["#/news", "📰", nt("btn"), "news"]);
   if (course()) it.push(["#/learn", "🎓", course().title[lang], "learn"]);
@@ -2460,8 +2479,8 @@ function navOpen(v){ document.body.classList.toggle("snav-open", !!v); const b =
 function renderSiteNav(){
   const box = document.getElementById("siteNav"); if (!box || !catalog) return;
   const sec = location.hash.replace(/^#\/?/, "").split("/")[0];
-  const known = new Set(["rasskazy","blog","news","learn","juegos","magazine","audionovelas","podcast","mis-lecturas"]);
-  const cur = GAME_SECS.has(sec) ? "juegos" : known.has(sec) ? sec : "";
+  const known = new Set(["rasskazy","finales-alternativos","blog","news","learn","juegos","magazine","audionovelas","podcast","mis-lecturas"]);
+  const cur = GAME_SECS.has(sec) ? "juegos" : known.has(sec) ? sec : isAlternateEnding(catalog.novels.find(n => n.slug === sec)) ? "finales-alternativos" : "";
   /* Se guarda para que characters.html muestre el mismo menú lateral (ver app/nav.json) */
   store.set("nav:" + lang, {h: st(1), items: navItems()});
   box.innerHTML = `<h2>${esc(st(1))}</h2>` + navItems().map(([h, i, l, k]) =>
@@ -2882,7 +2901,7 @@ function podcastPage(){
 }
 function home(){
   document.title = t("hero") + " — " + t("author");
-  const list = catalog.novels.filter(n => !n.hidden && !n.short && n.lang === lang).map((n,i)=>[n,i]).sort((a,b)=>(b[0].stars||0)-(a[0].stars||0)||a[1]-b[1]).map(x=>x[0]);
+  const list = catalog.novels.filter(n => !n.hidden && !n.short && !isAlternateEnding(n) && n.lang === lang).map((n,i)=>[n,i]).sort((a,b)=>(b[0].stars||0)-(a[0].stars||0)||a[1]-b[1]).map(x=>x[0]);
   app.innerHTML = `
   <section class="hero wrap">
     <div class="eyebrow">${esc(t("tag"))}</div>
@@ -3186,7 +3205,7 @@ function sagaHTML(n){
     const parallelUniverses = s.id === "predchuvstvie";
     const seen = new Set();
     const items = s.novels.map(m => {
-      let x = bySlug[m]; if (!x || (x.hidden && !mine.has(x.slug))) return null;
+      let x = bySlug[m]; if (!x || (x.hidden && !mine.has(x.slug)) || (isAlternateEnding(x) && !mine.has(x.slug))) return null;
       // Other sagas show the reader's language where a translation exists.
       // Turquoise Fortress novels are independent alternate universes, not duplicates.
       if (!parallelUniverses && x.lang !== n.lang && x.translations && x.translations[n.lang] && bySlug[x.translations[n.lang]]) x = bySlug[x.translations[n.lang]];
@@ -5144,7 +5163,7 @@ async function reader(n, idx, page){
   ${chapterGameNote(n, i)}
   ${n.gamebook ? gbFooter(n, c) : `<nav class="pager">
     ${i>1 ? `<a href="${chapterHref(n, i-1)}">← ${esc(t("prev"))}<b>${esc(titleOf(i-1))}</b></a>` : `<span style="flex:1"></span>`}
-    ${i<chs.length ? `<a class="next" href="${chapterHref(n, i+1)}">${esc(t("next"))} →<b>${esc(titleOf(i+1))}</b></a>` : (n.short && shortsOf(n.lang).length ? `<a class="next" href="#/rasskazy">${esc(shT("back"))} →<b>${esc(shT("btn"))}</b></a>` : `<a class="next" href="#/">${esc(t("back"))} →<b>${esc(t("hero"))}</b></a>`)}
+    ${i<chs.length ? `<a class="next" href="${chapterHref(n, i+1)}">${esc(t("next"))} →<b>${esc(titleOf(i+1))}</b></a>` : (isAlternateEnding(n) ? `<a class="next" href="#/finales-alternativos">${esc(altTitle(n.lang))} →<b>${esc(altTitle(n.lang))}</b></a>` : n.short && shortsOf(n.lang).length ? `<a class="next" href="#/rasskazy">${esc(shT("back"))} →<b>${esc(shT("btn"))}</b></a>` : `<a class="next" href="#/">${esc(t("back"))} →<b>${esc(t("hero"))}</b></a>`)}
   </nav>`}
   <section class="comments" id="comments"></section>` : ""}`;
   if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
@@ -6317,6 +6336,7 @@ function route(){
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (parts[0] === "news") { setSoundtrack(null); return parts[1] ? newsArticle(decodeURIComponent(parts[1])) : newsIndex(); }
   if (parts[0] === "rasskazy") { setSoundtrack(null); return shortsIndex(); }
+  if (parts[0] === "finales-alternativos") { setSoundtrack(null); return alternateEndingsIndex(); }
   if (parts[0] === "blog") { setSoundtrack(null); return parts[1] ? blogPost(decodeURIComponent(parts[1])) : blogIndex(); }
   if (parts[0] === "magazine") { setSoundtrack(null); return magazinePage(); }
   if (parts[0] === "audionovelas") { setSoundtrack(null); return audiobooksPage(); }
@@ -6334,6 +6354,7 @@ function route(){
     n = HIDDEN[sl] || null; }
   { let m = document.querySelector('meta[name="robots"]'); if (n && n.unlisted) { if (!m) { m = document.createElement("meta"); m.name = "robots"; document.head.appendChild(m); } m.content = "noindex,nofollow"; } else if (m) m.remove(); }
   if (ES_BLOCKED && (lang === "es" || (n && n.lang === "es"))) { setSoundtrack(null); if (n && lang !== "es") setLang("es"); return esBlocked(); }
+  if (isAlternateEnding(n) && lang !== n.lang) { setLang(n.lang); renderSiteNav(); }
   setSoundtrack(n && adultOk(n) ? n : null);
   if (!parts.length) return home();
   if (!n) { app.innerHTML = `<div class="empty">${esc(t("notFound"))}</div>`; return; }
