@@ -243,6 +243,16 @@
           "file": "17.md",
           "title": "La primavera può aspettare",
           "img": true
+        },
+        {
+          "file": "18.md",
+          "title": "Esercizi 1: Capire la storia",
+          "label": "Appendice"
+        },
+        {
+          "file": "19.md",
+          "title": "Esercizi 2: Grammatica e scrittura",
+          "label": "Appendice"
         }
       ],
       "translations": {
